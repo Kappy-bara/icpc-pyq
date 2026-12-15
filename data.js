@@ -47,29 +47,29 @@ window.ICPC_ARCHIVE_DATA = {
     "Constructive",
     "Coordinate Compression",
     "DAG / Topo Sort",
-    "DFS / BFS",
-    "DP",
-    "DSU",
     "Data Structures",
+    "DFS / BFS",
     "Digit DP",
     "Divide & Conquer",
-    "FFT / NTT",
+    "DP",
+    "DSU",
     "Fenwick Tree",
+    "FFT / NTT",
     "Flows / Min-Cut",
     "Game Theory",
     "Geometry",
     "Graphs",
     "Greedy",
-    "HLD",
     "Hashing",
+    "HLD",
     "Implementation",
     "Interactive",
     "LCA / Binary Lifting",
-    "MST",
     "Math",
     "Matrix / Grid",
     "Mo's / Sqrt Decomp",
     "Modular Arithmetic",
+    "MST",
     "Number Theory",
     "Observation",
     "Offline Queries",
@@ -466,13 +466,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/REMNSM",
       "topics": [
         "Strings",
-        "Greedy"
+        "Greedy",
+        "Math"
       ],
-      "cfRating": 900,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 800,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Minimum final length removing length-3 subsequences with both 0 and 1"
+      "notes": "Delete length-3 mixed subsequences: O(1) formula n - 3*min(n/3, c0, c1) when both 0 and 1 exist."
     },
     {
       "id": 18,
@@ -488,14 +489,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/MAXPRS",
       "topics": [
         "Trees",
-        "Greedy",
-        "Data Structures"
+        "DFS / BFS",
+        "Data Structures",
+        "Math"
       ],
-      "cfRating": 1200,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 1600,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Maximizing path pair values"
+      "notes": "Color 2 tree edges black to maximize hit pairs: minimize sum of squared component sizes via DFS + set."
     },
     {
       "id": 19,
@@ -510,14 +512,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Point Mirror",
       "url": "https://www.codechef.com/problems/MIRSWAP",
       "topics": [
-        "Geometry",
-        "Constructive"
+        "Math",
+        "Number Theory",
+        "Observation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 1700,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Point reflections / coordinate swaps"
+      "notes": "Swap or a_i := 2a_j - a_i: preserve g=gcd(diffs), multiset mod 2g, plus n=1/n=2 edge cases."
     },
     {
       "id": 20,
@@ -532,15 +535,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Preventative Measures",
       "url": "https://www.codechef.com/problems/PAIRKDIS",
       "topics": [
-        "Graphs",
-        "Shortest Paths",
-        "Greedy"
+        "Trees",
+        "Constructive",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 1800,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Distance-k pair preventive constraints"
+      "notes": "Sum of pairing distances parity equals # odd-subtree edges; reattach leaf to adjacent vertex to flip parity."
     },
     {
       "id": 21,
@@ -556,13 +560,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/RGG",
       "topics": [
         "Game Theory",
-        "DP"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 1000,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Red Green Game optimal strategy"
+      "notes": "x red & y green balls, flip on green: pure O(1) parity on y mod 4 (0 if y=0 or y%4=0, 1 if y odd, 2 if y%4=2)."
     },
     {
       "id": 22,
@@ -577,15 +582,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Score Queries",
       "url": "https://www.codechef.com/problems/SCQR",
       "topics": [
-        "Data Structures",
         "Segment Tree",
-        "Offline Queries"
+        "Coordinate Compression",
+        "Observation",
+        "Data Structures"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 1700,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Range/score query processing"
+      "notes": "Min ops decrementing distinct values equals max(v + count(>=v) - 1); maintain with lazy segtree."
     },
     {
       "id": 23,
@@ -601,13 +607,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/SEGELIM",
       "topics": [
         "Greedy",
-        "Data Structures"
+        "Sweep Line",
+        "Combinatorics",
+        "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 1900,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Segment elimination scheduling"
+      "notes": "Interval coloring M = max depth; check m=M-2, M-1, M and count subsets |s|<=2 covering depth-M/M-1 points."
     },
     {
       "id": 24,
@@ -623,13 +631,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/SEQDOM",
       "topics": [
         "DP",
-        "Combinatorics"
+        "Combinatorics",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 2200,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Sequence domination counting/optimization"
+      "notes": "Super-decreasing cone basis u_i = v_i - sum_{j>i} v_j reduces to prefix condition DP clamped at m."
     },
     {
       "id": 25,
@@ -644,15 +654,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Varied Subsequences",
       "url": "https://www.codechef.com/problems/ALLDSUB",
       "topics": [
-        "Strings",
-        "DP",
-        "Combinatorics"
+        "Arrays",
+        "Observation",
+        "Ad-Hoc"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 800,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Counting/optimizing distinct/varied subsequences"
+      "notes": "Not varied iff subsequence contains a duplicate (otherwise x=-1 makes all |b_i-x| distinct)."
     },
     {
       "id": 26,
@@ -669,13 +679,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "MST",
         "Bitwise / XOR",
-        "Strings"
+        "Math",
+        "Observation"
       ],
       "cfRating": 2500,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Minimum spanning tree with XOR product edge weights"
+      "notes": "Complete graph w(x,y)=x*y*xor(x..y); mod-4 prefix XOR structure + O(1) MST sum and small-n cases."
     },
     {
       "id": 27,
@@ -690,15 +701,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "X To Y",
       "url": "https://www.codechef.com/problems/MAKEXY",
       "topics": [
+        "Bitwise / XOR",
+        "Greedy",
         "Math",
-        "Constructive",
-        "Number Theory"
+        "Observation"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF Onsite Scale (Winner 11/11)",
+      "cfRating": 2100,
+      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Transforming X to Y via allowed operations"
+      "notes": "10^100-bit +1 and bit reshuffle: <=3 ops if pc(y)<=pc(x)+1, else careful popcount-gain casework."
     },
     {
       "id": 28,
@@ -714,13 +726,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
         "Two Pointers",
-        "Implementation"
+        "Arrays",
+        "Combinatorics"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "A - All Distinct You are given an array a of length n and an integer k. The array a contains at least one occurrence of each integer from 1 to k. All the elements of a are in the r"
+      "cfRating": 2100,
+      "ratingSource": "Manual Verified (PDF + 15/95 Official)",
+      "solves": 15,
+      "accuracy": 15.8,
+      "notes": "Count subarrays [l,r] whose shuffle creates a length-k permutation window (O(n) overlap casework)."
     },
     {
       "id": 29,
@@ -736,14 +749,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
         "Trees",
-        "Observation",
-        "Greedy"
+        "DFS / BFS",
+        "Math",
+        "Data Structures"
       ],
-      "cfRating": 1000,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "B - Connect 3 You are given a tree consisting of n vertices. The vertices are numbered from 1 to n. Each vertex i has a value ci associated with it, where ci ∈ {1, 2, 3}. It is gua"
+      "cfRating": 3000,
+      "ratingSource": "Manual Verified (PDF + 0/95 Official)",
+      "solves": 0,
+      "accuracy": 0,
+      "notes": "Min swaps to make 3 tree colors connected: 3x3 mismatch matrix linear-form optimization over 2-edge cuts."
     },
     {
       "id": 30,
@@ -762,11 +776,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Sorting"
       ],
-      "cfRating": 1200,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "C - Deletion Minimization An array c of length m is said to be k-good if it can be rearranged to get an array b such that gcd(|b1 − b2|,|b2 − b3|, . . . ,|bm−1 − bm|) = k That is, "
+      "cfRating": 1100,
+      "ratingSource": "Manual Verified (PDF + 86/95 Official)",
+      "solves": 86,
+      "accuracy": 90.5,
+      "notes": "Group by a_i mod k; keep largest class whose pairwise-difference gcd equals k (or 1 element)."
     },
     {
       "id": 31,
@@ -785,11 +799,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Number Theory"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "D - Game of Three Alice and Bob are playing a game with three positive integers a1, a2, and a3. The players take turns, with Alice moving first. On their turn, the current player c"
+      "cfRating": 1600,
+      "ratingSource": "Manual Verified (PDF + 48/95 Official)",
+      "solves": 48,
+      "accuracy": 50.5,
+      "notes": "Misere game replacing pair (a,b) with (|a-b|,|a-b|): scale by gcd and analyze winning/losing states."
     },
     {
       "id": 32,
@@ -804,15 +818,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mex and Max",
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
-        "Constructive",
-        "Data Structures",
-        "Greedy"
+        "Observation",
+        "Combinatorics",
+        "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "E - Mex and Max You are given a set S, consisting of n distinct non-negative integers. In one move, you can perform exactly one of the following two operations: • Insert mex(S) int"
+      "cfRating": 1800,
+      "ratingSource": "Manual Verified (PDF + 35/95 Official)",
+      "solves": 35,
+      "accuracy": 36.8,
+      "notes": "Insert mex(S) or delete max(S) in <=k moves: count distinct (deletes, inserts) states without overcounting."
     },
     {
       "id": 33,
@@ -827,15 +841,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimum Divides Maximum",
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
-        "Constructive",
-        "Number Theory",
-        "Combinatorics"
+        "Math",
+        "Observation",
+        "Constructive"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "F - Minimum Divides Maximum You are given an integer n. You want to find a permutation† p of the integers {1, 2, . . . , n} such that the number of indices i (1 ≤ i ≤ n) where max("
+      "cfRating": 800,
+      "ratingSource": "Manual Verified (PDF + 93/95 Official)",
+      "solves": 93,
+      "accuracy": 97.9,
+      "notes": "Permutation minimizing prefix min|max count: O(1) answer (1 for n=1, 2 for n=2 or odd, 3 for even n>=4)."
     },
     {
       "id": 34,
@@ -850,14 +864,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Palindrome and Permutation",
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
-        "Strings",
-        "Combinatorics"
+        "Combinatorics",
+        "DP",
+        "Graphs",
+        "Bipartite / Matching"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "G - Palindrome and Permutation Suppose you have an array b of length m. Your goal is to make b a palindrome. The array b of length m is said to be a palindrome if bi = bm+1−i for e"
+      "cfRating": 2700,
+      "ratingSource": "Manual Verified (PDF + 1/95 Official)",
+      "solves": 1,
+      "accuracy": 1.1,
+      "notes": "Sum min steps overwriting a[j]=p_i to form palindrome: graph orientation/matching DP over mismatched pairs."
     },
     {
       "id": 35,
@@ -873,14 +889,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
         "Greedy",
-        "Data Structures",
-        "Binary Search"
+        "Sorting",
+        "Observation"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "H - Robin Hood You are given an integer array a of length n. You can perform the following operation any number of times: • Choose an element x that is currently in the array. • Re"
+      "cfRating": 1500,
+      "ratingSource": "Manual Verified (PDF + 58/95 Official)",
+      "solves": 58,
+      "accuracy": 61.1,
+      "notes": "Remove x and increment all remaining y < x: sort and check gap-closing feasibility greedily."
     },
     {
       "id": 36,
@@ -895,14 +911,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Set Merging",
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
+        "Constructive",
         "DSU",
-        "Data Structures"
+        "Math",
+        "Bitwise / XOR"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "I - Set Merging You are given an integer n. You have n sets, denoted s1, s2, . . . , sn. Initially, si = {i}, that is, the i-th set contains the single element i. Your goal is to m"
+      "cfRating": 2400,
+      "ratingSource": "Manual Verified (PDF + 4/95 Official)",
+      "solves": 4,
+      "accuracy": 4.2,
+      "notes": "Merge n singletons costing min(|s_i|,|s_j|) to exact k (max sum popcount(0..n-1)) via recursive splitting."
     },
     {
       "id": 37,
@@ -918,14 +936,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
         "Graphs",
-        "Trees",
-        "DP"
+        "Constructive",
+        "Observation"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "J - Vertex Separation Consider an undirected graph. A pair of vertices (u, v) are said to be separated if the following condition holds: • There exist two simple paths, both from u"
+      "cfRating": 2300,
+      "ratingSource": "Manual Verified (PDF + 8/95 Official)",
+      "solves": 8,
+      "accuracy": 8.4,
+      "notes": "Construct connected graph (n,m) with exact k separable vertices using cactus of triangles and bridges."
     },
     {
       "id": 38,
@@ -940,15 +958,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "X Makes the Difference",
       "url": "https://icpc-iiitdm.vercel.app/Icpc%202025/ICPC_Chennai_2025_Problems.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Constructive",
-        "DP"
+        "Number Theory",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
-      "solves": null,
-      "accuracy": null,
-      "notes": "K - X Makes the Difference You are given an integer n. We call a positive integer x good with respect to n, if there exists a permutation† p of the integers {1, 2, . . . , n} such "
+      "cfRating": 800,
+      "ratingSource": "Manual Verified (PDF + 93/95 Official)",
+      "solves": 93,
+      "accuracy": 97.9,
+      "notes": "Count x with |p_i - p_{n+1-i}| = x for all i: 0 if n odd, else number of divisors of n/2."
     },
     {
       "id": 39,
@@ -963,15 +981,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Array Balancing",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Constructive",
+        "Greedy",
+        "Observation",
+        "Arrays"
       ],
       "cfRating": 1100,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (90/101)",
+      "ratingSource": "Manual Verified (PDF + 90/101 Official)",
       "solves": 90,
       "accuracy": 89.1,
-      "notes": "A - Array Balancing You are given two integer arrays a and b of the same even length n, where 0 ≤ ai ≤ n and 0 ≤ bi ≤ n for all i. You want to transform array a into array b using "
+      "notes": "Add +1 to n/2 indices and -1 to rest: check sum(a)==sum(b) and uniform (a_i-b_i) mod 2; greedy in <=2n ops."
     },
     {
       "id": 40,
@@ -986,15 +1005,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bicycle Coloring",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Trees",
         "Graphs",
-        "Bitwise / XOR"
+        "DFS / BFS",
+        "Constructive"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (10/101)",
+      "ratingSource": "Manual Verified (PDF + 10/101 Official)",
       "solves": 10,
       "accuracy": 9.9,
-      "notes": "B - Bicycle Coloring You are given a bicycle wheel graph. A bicycle wheel graph consists of the following components: • A simple cycle, i.e., a cycle with no repeated vertices exce"
+      "notes": "Identify unlabeled central hub v* & cycle in bicycle wheel graph, then find minimum 2/3/4-coloring."
     },
     {
       "id": 41,
@@ -1010,15 +1029,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
         "Trees",
-        "Graphs",
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (99/101)",
+      "ratingSource": "Manual Verified (PDF + 99/101 Official)",
       "solves": 99,
       "accuracy": 98,
-      "notes": "C - Edge Elimination You’re given a tree (a simple connected acyclic graph) on n vertices. The i-th edge of the tree is between vertices ui and vi, and has the value wi written on "
+      "notes": "Delete edge and keep one subtree until no edges: min weight among edges incident to a leaf."
     },
     {
       "id": 42,
@@ -1033,14 +1051,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Empty Intersection",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Observation",
+        "Math",
+        "Ad-Hoc"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (101/101)",
+      "ratingSource": "Manual Verified (PDF + 101/101 Official)",
       "solves": 101,
       "accuracy": 100,
-      "notes": "D - Empty Intersection You are given two arrays a and b, consisting of n and m integers respectively. You can perform the following operation: • Select an element e (e ≥ 2) from ei"
+      "notes": "Split any e>=2 into x+y: YES iff not both arrays contain 1."
     },
     {
       "id": 43,
@@ -1055,14 +1074,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Merging Maximum",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics"
+        "DP",
+        "Combinatorics",
+        "Observation"
       ],
       "cfRating": 2600,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (2/101)",
+      "ratingSource": "Manual Verified (PDF + 2/101 Official)",
       "solves": 2,
       "accuracy": 2,
-      "notes": "E - Merging Maximum You’re given a permutation p of {1, 2, . . . , n}. That is, p is an array of length n containing every integer from 1 to n exactly once each. You can perform th"
+      "notes": "Repeatedly replace length-3 window with max: count distinct reachable arrays from canonical odd partitions."
     },
     {
       "id": 44,
@@ -1077,16 +1097,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimize Minimum",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "DP",
-        "Game Theory"
+        "Data Structures",
+        "Two Pointers",
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (57/101)",
+      "ratingSource": "Manual Verified (PDF + 57/101 Official)",
       "solves": 57,
       "accuracy": 56.4,
-      "notes": "F - Minimize Minimum You are given an array a of length n, where n is even. You need to partition a into two disjoint subsequences† s1 and s2 of length n 2 each such that the minim"
+      "notes": "Partition into two n/2 subsequences minimizing min|s1[i]-s2[i]|: min |a_i-a_j| with j-i <= n/2 via multiset."
     },
     {
       "id": 45,
@@ -1101,16 +1121,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Penny Pinching",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Strings",
-        "Game Theory"
+        "Data Structures",
+        "Segment Tree",
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 2400,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (4/101)",
+      "ratingSource": "Manual Verified (PDF + 4/101 Official)",
       "solves": 4,
       "accuracy": 4,
-      "notes": "G - Penny Pinching For an array b = [b1, b2, . . . , bm] of length m and a binary string t of length p such that p < m, we define score(b, t) as follows. Iterate i = 1, 2, . . . , "
+      "notes": "Flip binary string (cost 1) to maximize min remaining - flips across all prefixes: segtree sweep."
     },
     {
       "id": 46,
@@ -1125,16 +1145,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Prefix Game",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
+        "Game Theory",
         "Bitwise / XOR",
-        "Combinatorics",
-        "Data Structures",
-        "Game Theory"
+        "Observation"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (44/101)",
+      "ratingSource": "Manual Verified (PDF + 44/101 Official)",
       "solves": 44,
       "accuracy": 43.6,
-      "notes": "H - Prefix Game Alice and Bob are playing a game. There are n piles of stones, with the piles satisfying the condition that a1 ≥ a2 ≥ ··· ≥ an (that is, the piles are arranged in n"
+      "notes": "Non-increasing prefix decrement game reduces directly to Nim on differences d_i = a_i - a_{i+1}."
     },
     {
       "id": 47,
@@ -1149,15 +1168,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Prefix MEX Equation",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Constructive"
+        "Data Structures",
+        "Graphs",
+        "Two Pointers",
+        "Observation"
       ],
       "cfRating": 3000,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (0/101)",
+      "ratingSource": "Manual Verified (PDF + 0/101 Official)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "I - Prefix MEX Equation Suppose you have two arrays x and y, both of length m. You can perform the following operation however many times you like: • Choose an index i (1 ≤ i ≤ m),"
+      "notes": "Count subarrays [l,r] swappable to match prefMEX: jump positions a_i=b_i=c plus bipartite balance constraints."
     },
     {
       "id": 48,
@@ -1172,13 +1192,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Recursion",
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "Math",
+        "Bitwise / XOR",
+        "Combinatorics",
+        "Digit DP"
       ],
       "cfRating": 2500,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (3/101)",
+      "ratingSource": "Manual Verified (PDF + 3/101 Official)",
       "solves": 3,
       "accuracy": 3,
-      "notes": "J - Recursion Let n be a non-negative integer power of 2. We define a recurrence relation as follows: fn(x) = { 1, if 1 ≤ x ≤ n,( fn(x − 1) + fn(x − n) ) mod 2, if x > n. Given n a"
+      "notes": "GF(2) recurrence [t^{m-1}] 1/(1+t+t^n) for n=2^k: binomial sum mod 2 via Lucas + carry Digit DP."
     },
     {
       "id": 49,
@@ -1194,15 +1217,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://kanpur.indiaicpc.in/2025/problem2025.pdf",
       "topics": [
         "Trees",
-        "Graphs",
-        "Bitwise / XOR",
-        "Combinatorics"
+        "DFS / BFS",
+        "Math",
+        "Observation"
       ],
       "cfRating": 1300,
-      "ratingSource": "CF IRT (101-team Onsite Ranklist) (81/101)",
+      "ratingSource": "Manual Verified (PDF + 81/101 Official)",
       "solves": 81,
       "accuracy": 80.2,
-      "notes": "K - Tree Hail Conjecture For a tree T with n vertices, we define the (3n + 1) operation as follows: • Set T1, T2, and T3 be copies of T , rename the nodes of T2 by adding n to each"
+      "notes": "Min (3n+1) tree tripling ops to yield an edge splitting vertices equally: subtree size check."
     },
     {
       "id": 50,
