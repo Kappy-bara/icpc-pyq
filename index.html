@@ -28,6 +28,11 @@
           <strong id="upsolvedCount">0 / 0</strong>
           <div class="upsolve-progress"><div id="upsolvedBar"></div></div>
         </div>
+        <button id="bookmarksQuickBtn" class="btn btn-ghost btn-icon-label" type="button" title="Jump to bookmarked problems">
+          <span class="star-accent">★</span> <span id="bookmarkedCount">0</span>
+        </button>
+        <button id="dataMenuBtn" class="btn btn-ghost" type="button" title="Backup, import, or reset local progress">Progress</button>
+        <button id="shortcutsBtn" class="btn btn-ghost btn-icon" type="button" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts">?</button>
         <button id="themeToggle" class="btn btn-ghost" type="button" title="Toggle Light / Dark Mode">☀️ Light</button>
       </div>
     </div>
@@ -39,7 +44,7 @@
       <div class="kpi-card">
         <span class="kpi-label">Compiled Problems</span>
         <strong class="kpi-value" id="kpiTotalProblems">0</strong>
-        <span class="kpi-sub">Across 2014–15 to 2026–27</span>
+        <span class="kpi-sub" id="kpiSubProblems">Across 2014–15 to 2026–27</span>
       </div>
       <div class="kpi-card">
         <span class="kpi-label">Regional &amp; Prelim Cutoffs</span>
@@ -63,8 +68,14 @@
       <button class="tab-btn active" data-tab="problems" role="tab" aria-selected="true">
         Problems Explorer <span class="tab-badge" id="badgeProblems">0</span>
       </button>
+      <button class="tab-btn" data-tab="contests" role="tab" aria-selected="false">
+        Contests <span class="tab-badge" id="badgeContests">0</span>
+      </button>
       <button class="tab-btn" data-tab="cutoffs" role="tab" aria-selected="false">
         Cutoffs &amp; Timings <span class="tab-badge" id="badgeCutoffs">0</span>
+      </button>
+      <button class="tab-btn" data-tab="progression" role="tab" aria-selected="false">
+        WF &amp; Asia West <span class="tab-badge" id="badgeProgression">13</span>
       </button>
       <button class="tab-btn" data-tab="analytics" role="tab" aria-selected="false">
         Topic &amp; Rating Analytics
@@ -74,10 +85,17 @@
     <!-- TAB 1: PROBLEMS EXPLORER -->
     <section id="tab-problems" class="tab-panel active">
       <div class="filters-card">
+        <!-- Primary Filter Row -->
         <div class="filters-row">
           <div class="filter-group filter-search">
-            <label for="searchInput">Search Problems</label>
-            <input id="searchInput" type="search" placeholder="Search title, code, topic, contest, or notes…" />
+            <label for="searchInput">
+              Search Problems
+              <span class="kbd-hint" title="Press / to focus search">/</span>
+            </label>
+            <div class="search-wrap">
+              <input id="searchInput" type="search" placeholder="Search title, code, topic, contest, site, or notes…" />
+              <button id="clearSearchBtn" class="input-clear" type="button" title="Clear search" aria-label="Clear search" hidden>×</button>
+            </div>
           </div>
           <div class="filter-group">
             <label for="seasonSelect">Year / Season</label>
@@ -104,106 +122,404 @@
             <label for="sortSelect">Sort By</label>
             <select id="sortSelect">
               <option value="year_desc">Newest Season First</option>
-              <option value="cf_asc">Difficulty: Easiest → Hardest (CF Rating)</option>
-              <option value="cf_desc">Difficulty: Hardest → Easiest (CF Rating)</option>
+              <option value="year_asc">Oldest Season First</option>
+              <option value="cf_asc">Difficulty: Easiest → Hardest (CF)</option>
+              <option value="cf_desc">Difficulty: Hardest → Easiest (CF)</option>
               <option value="solves_desc">Most Solved First</option>
+              <option value="solves_asc">Least Solved First</option>
+              <option value="accuracy_desc">Highest Accuracy First</option>
+              <option value="accuracy_asc">Lowest Accuracy First</option>
+              <option value="index_asc">Index (#): A → M</option>
+              <option value="index_desc">Index (#): M → A</option>
               <option value="region_asc">Region A → Z</option>
+              <option value="region_desc">Region Z → A</option>
               <option value="title_asc">Title A → Z</option>
+              <option value="title_desc">Title Z → A</option>
+              <option value="bookmarked_first">Bookmarked First</option>
+              <option value="todo_first">Unsolved First</option>
             </select>
           </div>
         </div>
 
+        <!-- Secondary Row: Rating Dual Slider, Status, Actions -->
         <div class="filters-row filters-secondary">
           <div class="filter-group filter-rating">
-            <label>Expected Codeforces Rating: <strong id="ratingRangeLabel">800 – 3000</strong></label>
-            <div class="range-inputs">
-              <input id="minRating" type="range" min="800" max="2800" step="100" value="800" />
-              <input id="maxRating" type="range" min="800" max="2800" step="100" value="2800" />
-              <div class="preset-pills">
-                <button class="pill-btn" data-min="800" data-max="1300" type="button">Newbie–Pupil (800–1300)</button>
-                <button class="pill-btn" data-min="1400" data-max="1800" type="button">Spec–Expert (1400–1800)</button>
-                <button class="pill-btn" data-min="1900" data-max="2100" type="button">CM (1900–2100)</button>
-                <button class="pill-btn" data-min="2200" data-max="2800" type="button">Master+ (2200+)</button>
-                <button class="pill-btn" data-min="800" data-max="2800" type="button">All</button>
+            <label>Expected Codeforces Rating: <strong id="ratingRangeLabel">800 – 3500</strong></label>
+            <div class="rating-control-row">
+              <input id="minRatingNum" class="num-input" type="number" min="800" max="3500" step="100" value="800" aria-label="Minimum CF rating" />
+              <div class="dual-range" id="dualRangeWrap">
+                <div class="dual-range-track"></div>
+                <div class="dual-range-fill" id="dualRangeFill"></div>
+                <input id="minRating" type="range" min="800" max="3500" step="100" value="800" aria-label="Minimum CF rating slider" />
+                <input id="maxRating" type="range" min="800" max="3500" step="100" value="3500" aria-label="Maximum CF rating slider" />
               </div>
+              <input id="maxRatingNum" class="num-input" type="number" min="800" max="3500" step="100" value="3500" aria-label="Maximum CF rating" />
+            </div>
+            <div class="preset-pills">
+              <button class="pill-btn" data-min="800" data-max="1100" type="button">Newbie (800–1100)</button>
+              <button class="pill-btn" data-min="1200" data-max="1300" type="button">Pupil (1200–1300)</button>
+              <button class="pill-btn" data-min="1400" data-max="1800" type="button">Spec–Expert (1400–1800)</button>
+              <button class="pill-btn" data-min="1900" data-max="2000" type="button">CM (1900–2000)</button>
+              <button class="pill-btn" data-min="2100" data-max="2300" type="button">Master (2100–2300)</button>
+              <button class="pill-btn" data-min="2400" data-max="2900" type="button">GM–IGM (2400–2900)</button>
+              <button class="pill-btn" data-min="3000" data-max="3500" type="button">LGM (3000+)</button>
+              <button class="pill-btn active" data-min="800" data-max="3500" type="button">All</button>
             </div>
           </div>
 
           <div class="filter-group filter-status">
-            <label for="upsolveFilter">Upsolve Filter</label>
+            <label for="upsolveFilter">Progress / Status</label>
             <select id="upsolveFilter">
               <option value="ALL">All Problems</option>
               <option value="TODO">Unsolved Only</option>
               <option value="DONE">Upsolved Only</option>
+              <option value="BOOKMARKED">Bookmarked / Starred Only</option>
+              <option value="NOTED">With Personal Notes</option>
             </select>
           </div>
 
           <div class="filter-actions">
-            <button id="resetFiltersBtn" class="btn btn-ghost" type="button">Reset Filters</button>
-            <button id="exportCsvBtn" class="btn btn-primary" type="button">Export Filtered CSV</button>
+            <button id="toggleAdvancedBtn" class="btn btn-ghost" type="button" aria-expanded="false" aria-controls="advancedFiltersPanel">
+              More Filters <span id="advFilterBadge" class="inline-count" hidden>0</span>
+            </button>
+            <button id="randomProblemBtn" class="btn btn-ghost" type="button" title="Pick a random problem matching filters (R)">🎲 Random</button>
+            <button id="resetFiltersBtn" class="btn btn-ghost" type="button">Reset</button>
+            <div class="dropdown-wrap">
+              <button id="exportMenuBtn" class="btn btn-primary" type="button" aria-haspopup="menu" aria-expanded="false">Export ▾</button>
+              <div id="exportMenu" class="popover-menu" role="menu" hidden>
+                <button id="exportCsvBtn" class="menu-item" type="button" role="menuitem">Export Filtered CSV</button>
+                <button id="exportJsonBtn" class="menu-item" type="button" role="menuitem">Export Filtered JSON</button>
+                <button id="copyLinkBtn" class="menu-item" type="button" role="menuitem">Copy Shareable Filter Link</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible Advanced Filters Panel -->
+        <div id="advancedFiltersPanel" class="advanced-panel" hidden>
+          <div class="advanced-grid">
+            <div class="filter-group">
+              <label for="searchScopeSelect">Search Scope</label>
+              <select id="searchScopeSelect">
+                <option value="ALL">All Fields</option>
+                <option value="TITLE">Title &amp; Contest Code</option>
+                <option value="CONTEST">Contest Title / Site</option>
+                <option value="NOTES">Archive &amp; Personal Notes</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="contestSelect">Specific Contest</label>
+              <select id="contestSelect">
+                <option value="ALL">All Contests</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="platformSelect">Platform / Host</label>
+              <select id="platformSelect">
+                <option value="ALL">All Platforms</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="ratingSourceSelect">Rating Calibration</label>
+              <select id="ratingSourceSelect">
+                <option value="ALL">All Calibration Types</option>
+                <option value="RANKLIST">CF IRT / Solve-Calibrated</option>
+                <option value="CODECHEF">CodeChef → CF Anchored</option>
+                <option value="STATEMENT">CF Onsite / AWF Scale</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label>Year Span (Inclusive)</label>
+              <div class="pair-inputs">
+                <select id="yearFromSelect" aria-label="Start year"></select>
+                <span class="pair-sep">to</span>
+                <select id="yearToSelect" aria-label="End year"></select>
+              </div>
+            </div>
+            <div class="filter-group">
+              <label>Solves Range</label>
+              <div class="pair-inputs">
+                <input id="minSolvesInput" type="number" min="0" placeholder="Min" aria-label="Minimum solves" />
+                <span class="pair-sep">–</span>
+                <input id="maxSolvesInput" type="number" min="0" placeholder="Max" aria-label="Maximum solves" />
+              </div>
+              <label class="toggle-inline compact-check">
+                <input type="checkbox" id="hasSolvesOnly" /> Has solve count only
+              </label>
+            </div>
+            <div class="filter-group">
+              <label>Accuracy % Range</label>
+              <div class="pair-inputs">
+                <input id="minAccuracyInput" type="number" min="0" max="100" step="1" placeholder="Min %" aria-label="Minimum accuracy" />
+                <span class="pair-sep">–</span>
+                <input id="maxAccuracyInput" type="number" min="0" max="100" step="1" placeholder="Max %" aria-label="Maximum accuracy" />
+              </div>
+              <label class="toggle-inline compact-check">
+                <input type="checkbox" id="hasAccuracyOnly" /> Has accuracy % only
+              </label>
+            </div>
+            <div class="filter-group filter-index-group">
+              <label>Problem Index (#) <button id="clearIndexBtn" class="btn-link" type="button">Clear</button></label>
+              <div class="preset-pills index-presets">
+                <button class="pill-btn index-preset" data-indices="A,A*,B,B*,C,C*" type="button">Early (A–C)</button>
+                <button class="pill-btn index-preset" data-indices="D,D*,E,F,G" type="button">Mid (D–G)</button>
+                <button class="pill-btn index-preset" data-indices="H,I,J,K,L,M" type="button">Hard (H–M)</button>
+              </div>
+              <div id="indexChips" class="index-chips"></div>
+            </div>
           </div>
         </div>
 
         <!-- Topic Filter Pills -->
         <div class="topic-bar">
           <div class="topic-bar-header">
-            <span>Filter by Topics <small id="topicMatchInfo">(Click multiple topics to match any; toggle mode)</small></span>
+            <div class="topic-header-left">
+              <span>Filter by Topics</span>
+              <small id="topicMatchInfo">(Click to include · Shift-click or Exclude mode to exclude)</small>
+            </div>
             <div class="topic-controls">
-              <label class="toggle-inline">
-                <input type="checkbox" id="topicMatchAll" /> Match ALL selected topics
-              </label>
+              <input id="topicSearchInput" class="mini-search" type="search" placeholder="Find topic…" aria-label="Filter topic tags" />
+              <div class="segmented segmented-sm" role="group" aria-label="Topic click mode">
+                <button type="button" class="seg-btn active" data-topic-click-mode="include">Include</button>
+                <button type="button" class="seg-btn" data-topic-click-mode="exclude">Exclude</button>
+              </div>
+              <div class="segmented segmented-sm" role="group" aria-label="Include topic match logic">
+                <button type="button" class="seg-btn active" data-topic-logic="OR">Any</button>
+                <button type="button" class="seg-btn" data-topic-logic="AND">All</button>
+              </div>
+              <select id="topicSortSelect" class="mini-select" aria-label="Sort topics">
+                <option value="freq">Most Used</option>
+                <option value="alpha">A–Z</option>
+              </select>
+              <button id="toggleTopicsExpandBtn" class="btn-link" type="button">Expand all</button>
               <button id="clearTopicsBtn" class="btn-link" type="button">Clear topics</button>
             </div>
           </div>
           <div id="topicPills" class="topic-pills"></div>
         </div>
+
+        <!-- Saved Filter Presets -->
+        <div class="presets-bar">
+          <span class="presets-label">Saved Presets:</span>
+          <div id="savedPresetsList" class="saved-presets-list"></div>
+          <button id="savePresetBtn" class="btn btn-sm btn-ghost" type="button">+ Save Current</button>
+        </div>
+      </div>
+
+      <!-- Active Filter Chips Bar -->
+      <div id="activeFiltersBar" class="active-filters-bar" hidden>
+        <span class="active-label">Active:</span>
+        <div id="activeChips" class="active-chips"></div>
+        <button id="clearAllChipsBtn" class="btn-link" type="button">Clear all</button>
       </div>
 
       <!-- Results Toolbar -->
       <div class="results-toolbar">
-        <span id="resultsSummary">Showing 0 problems</span>
+        <div class="results-left">
+          <span id="resultsSummary">Showing 0 problems</span>
+          <span id="filteredStatsPill" class="stats-inline"></span>
+        </div>
+        <div class="toolbar-right">
+          <div class="segmented" role="group" aria-label="View mode">
+            <button type="button" class="seg-btn active" data-view="table" title="Table view">Table</button>
+            <button type="button" class="seg-btn" data-view="cards" title="Card grid view">Cards</button>
+            <button type="button" class="seg-btn" data-view="grouped" title="Grouped by contest">Grouped</button>
+          </div>
+          <button id="densityToggleBtn" class="btn btn-sm btn-ghost" type="button" title="Toggle table row density">Compact</button>
+          <div class="dropdown-wrap" id="columnsDropdownWrap">
+            <button id="columnsBtn" class="btn btn-sm btn-ghost" type="button" aria-haspopup="true" aria-expanded="false">Columns ▾</button>
+            <div id="columnsMenu" class="popover-menu menu-wide" hidden>
+              <div class="menu-title">Toggle Columns</div>
+              <div id="columnsChecklist" class="menu-checklist"></div>
+            </div>
+          </div>
+          <div class="dropdown-wrap">
+            <button id="batchBtn" class="btn btn-sm btn-ghost" type="button" aria-haspopup="menu" aria-expanded="false">Batch ▾</button>
+            <div id="batchMenu" class="popover-menu" role="menu" hidden>
+              <button id="batchMarkDoneBtn" class="menu-item" type="button">Mark visible page upsolved</button>
+              <button id="batchMarkTodoBtn" class="menu-item" type="button">Mark visible page unsolved</button>
+              <button id="batchBookmarkBtn" class="menu-item" type="button">Bookmark visible page</button>
+              <button id="batchUnbookmarkBtn" class="menu-item" type="button">Remove bookmarks on page</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination Top -->
+      <div class="pagination-bar" id="paginationTop">
         <div class="pagination-controls">
           <label for="pageSizeSelect">Per page:</label>
           <select id="pageSizeSelect">
+            <option value="25">25</option>
             <option value="50" selected>50</option>
             <option value="100">100</option>
             <option value="250">250</option>
             <option value="9999">All</option>
           </select>
+        </div>
+        <div class="pagination-controls" id="groupedControls" hidden>
+          <button id="expandAllGroupsBtn" class="btn btn-sm btn-ghost" type="button">Expand All</button>
+          <button id="collapseAllGroupsBtn" class="btn btn-sm btn-ghost" type="button">Collapse All</button>
+        </div>
+        <div class="pagination-controls" id="pagerControls">
+          <button id="firstPageBtn" class="btn btn-sm" type="button" title="First page">«</button>
           <button id="prevPageBtn" class="btn btn-sm" type="button">← Prev</button>
-          <span id="pageIndicator">Page 1 / 1</span>
+          <span class="page-jump">
+            Page <input id="pageJumpInput" class="page-jump-input" type="number" min="1" value="1" aria-label="Jump to page" /> / <span id="totalPagesLabel">1</span>
+          </span>
           <button id="nextPageBtn" class="btn btn-sm" type="button">Next →</button>
+          <button id="lastPageBtn" class="btn btn-sm" type="button" title="Last page">»</button>
         </div>
       </div>
 
-      <!-- Problems Table -->
-      <div class="table-wrap">
+      <!-- Table View -->
+      <div id="tableViewWrap" class="table-wrap">
         <table class="data-table" id="problemsTable">
           <thead>
             <tr>
-              <th class="col-done">Done</th>
-              <th class="sortable" data-sort="year">Season</th>
-              <th class="sortable" data-sort="region">Region / Round</th>
-              <th class="sortable" data-sort="index">#</th>
-              <th class="sortable" data-sort="title">Problem Name</th>
-              <th class="sortable" data-sort="cf">Expected CF Rating</th>
-              <th>Topics</th>
-              <th class="sortable" data-sort="solves">Solves</th>
-              <th>Link / Notes</th>
+              <th class="col-done" data-col="done">Done</th>
+              <th class="col-star" data-col="star" title="Bookmark">★</th>
+              <th class="sortable" data-sort="year" data-col="season">Season <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="region" data-col="region">Region / Round <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="index" data-col="index"># <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="title" data-col="title">Problem Name <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="cf" data-col="cf">Expected CF Rating <span class="sort-ind"></span></th>
+              <th data-col="topics">Topics</th>
+              <th class="sortable" data-sort="solves" data-col="solves">Solves <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="accuracy" data-col="accuracy">AC % <span class="sort-ind"></span></th>
+              <th data-col="notes">Link / Notes</th>
             </tr>
           </thead>
           <tbody id="problemsTbody"></tbody>
         </table>
       </div>
+
+      <!-- Cards View -->
+      <div id="cardsViewWrap" class="problems-cards-grid" hidden></div>
+
+      <!-- Grouped View -->
+      <div id="groupedViewWrap" class="grouped-list" hidden></div>
+
+      <!-- Bottom Pagination -->
+      <div class="pagination-bar pagination-bottom" id="paginationBottom">
+        <span id="bottomResultsInfo" class="bottom-info"></span>
+        <div class="pagination-controls">
+          <button id="prevPageBottomBtn" class="btn btn-sm" type="button">← Prev</button>
+          <span id="pageIndicatorBottom">Page 1 / 1</span>
+          <button id="nextPageBottomBtn" class="btn btn-sm" type="button">Next →</button>
+        </div>
+      </div>
     </section>
 
-    <!-- TAB 2: CUTOFFS & TIMINGS -->
+    <!-- TAB 2: CONTESTS DIRECTORY (Online Qualifiers vs Offline Regionals) -->
+    <section id="tab-contests" class="tab-panel">
+      <!-- Contests Overview Split Directory -->
+      <div id="contestsDirectoryView">
+        <div class="contest-split-kpis" id="contestSplitKpis">
+          <button type="button" class="split-kpi-card active" data-contest-cat="ALL">
+            <span class="split-kpi-label">All Contests</span>
+            <strong class="split-kpi-val" id="ckpiAllCount">0</strong>
+            <span class="split-kpi-sub" id="ckpiAllSub">—</span>
+          </button>
+          <button type="button" class="split-kpi-card kpi-online" data-contest-cat="Online Prelims">
+            <span class="split-kpi-label">Online Qualifiers</span>
+            <strong class="split-kpi-val" id="ckpiOnlineCount">0</strong>
+            <span class="split-kpi-sub" id="ckpiOnlineSub">—</span>
+          </button>
+          <button type="button" class="split-kpi-card kpi-onsite" data-contest-cat="Onsite Regional">
+            <span class="split-kpi-label">Offline Regionals</span>
+            <strong class="split-kpi-val" id="ckpiOnsiteCount">0</strong>
+            <span class="split-kpi-sub" id="ckpiOnsiteSub">—</span>
+          </button>
+          <button type="button" class="split-kpi-card kpi-final" data-contest-cat="Continent / India Final">
+            <span class="split-kpi-label">India / Asia West Finals</span>
+            <strong class="split-kpi-val" id="ckpiFinalCount">0</strong>
+            <span class="split-kpi-sub" id="ckpiFinalSub">—</span>
+          </button>
+        </div>
+
+        <div class="filters-card">
+          <div class="filters-row contests-filters-row">
+            <div class="filter-group filter-search">
+              <label for="contestSearchInput">Search Contests</label>
+              <div class="search-wrap">
+                <input id="contestSearchInput" type="search" placeholder="Search contest title, code, site, season, topic, or winner…" />
+                <button id="clearContestSearchBtn" class="input-clear" type="button" title="Clear search" aria-label="Clear search" hidden>×</button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <label for="contestSeasonSelect">Year / Season</label>
+              <select id="contestSeasonSelect">
+                <option value="ALL">All Seasons</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="contestRegionSelect">Site / Region</label>
+              <select id="contestRegionSelect">
+                <option value="ALL">All Sites</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="contestSortSelect">Sort By</label>
+              <select id="contestSortSelect">
+                <option value="year_desc">Newest Season First</option>
+                <option value="year_asc">Oldest Season First</option>
+                <option value="problems_desc">Most Problems First</option>
+                <option value="cf_asc">Avg CF: Easiest → Hardest</option>
+                <option value="cf_desc">Avg CF: Hardest → Easiest</option>
+                <option value="progress_desc">Most Upsolved First</option>
+                <option value="progress_asc">Least Upsolved First</option>
+                <option value="region_asc">Site A → Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="filters-row contests-secondary-row">
+            <div class="control-inline">
+              <span class="control-label">Category:</span>
+              <div class="segmented segmented-sm" role="group" aria-label="Contest category">
+                <button type="button" class="seg-btn active" data-contest-cat-btn="ALL">All</button>
+                <button type="button" class="seg-btn" data-contest-cat-btn="Online Prelims">Online Qualifiers</button>
+                <button type="button" class="seg-btn" data-contest-cat-btn="Onsite Regional">Offline Regionals</button>
+                <button type="button" class="seg-btn" data-contest-cat-btn="Continent / India Final">Finals</button>
+              </div>
+            </div>
+            <div class="control-inline">
+              <span class="control-label">Layout:</span>
+              <div class="segmented segmented-sm" role="group" aria-label="Contests layout">
+                <button type="button" class="seg-btn active" data-contest-layout="split">Split Sections</button>
+                <button type="button" class="seg-btn" data-contest-layout="grid">Unified Grid</button>
+                <button type="button" class="seg-btn" data-contest-layout="table">Table</button>
+              </div>
+            </div>
+            <div class="filter-actions">
+              <button id="resetContestsBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+              <button id="exportContestsCsvBtn" class="btn btn-sm btn-primary" type="button">Export Contests CSV</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-toolbar">
+          <span id="contestsSummary">Showing 0 contests</span>
+          <span id="contestsSplitStats" class="stats-inline"></span>
+        </div>
+
+        <div id="contestsListContainer"></div>
+      </div>
+
+      <!-- Dedicated Single Contest Viewer -->
+      <div id="contestDetailView" hidden></div>
+    </section>
+
+    <!-- TAB 3: CUTOFFS & TIMINGS -->
     <section id="tab-cutoffs" class="tab-panel">
       <div class="filters-card">
-        <div class="filters-row">
+        <div class="filters-row cutoffs-filters-row">
           <div class="filter-group filter-search">
             <label for="cutoffSearch">Search Cutoffs</label>
-            <input id="cutoffSearch" type="search" placeholder="Search site, team winner, or notes…" />
+            <div class="search-wrap">
+              <input id="cutoffSearch" type="search" placeholder="Search site, team winner, rank, or notes…" />
+              <button id="clearCutoffSearchBtn" class="input-clear" type="button" title="Clear search" aria-label="Clear search" hidden>×</button>
+            </div>
           </div>
           <div class="filter-group">
             <label for="cutoffSeasonSelect">Year / Season</label>
@@ -226,19 +542,255 @@
               <option value="Continent / India Final">Continent / India Final</option>
             </select>
           </div>
+          <div class="filter-group">
+            <label for="cutoffTypeSelect">Verification Type</label>
+            <select id="cutoffTypeSelect">
+              <option value="ALL">All Types</option>
+              <option value="EXACT">Exact (Official Ranklist / PDF)</option>
+              <option value="PARTIAL">Partial / Official Winner</option>
+              <option value="EXPECTED">Expected / Benchmark</option>
+            </select>
+          </div>
+        </div>
+        <div class="filters-row cutoffs-secondary-row">
+          <div class="filter-group">
+            <label for="cutoffDurationSelect">Contest Duration</label>
+            <select id="cutoffDurationSelect">
+              <option value="ALL">All Durations</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="cutoffSortSelect">Sort By</label>
+            <select id="cutoffSortSelect">
+              <option value="year_desc">Newest Season First</option>
+              <option value="year_asc">Oldest Season First</option>
+              <option value="problems_desc">Most Problems First</option>
+              <option value="problems_asc">Fewest Problems First</option>
+              <option value="region_asc">Region A → Z</option>
+              <option value="duration_desc">Longest Duration First</option>
+            </select>
+          </div>
+          <div class="filter-actions">
+            <div class="segmented" role="group" aria-label="Cutoff view mode">
+              <button type="button" class="seg-btn active" data-cutoff-view="cards">Cards</button>
+              <button type="button" class="seg-btn" data-cutoff-view="table">Table</button>
+            </div>
+            <button id="resetCutoffsBtn" class="btn btn-ghost" type="button">Reset</button>
+            <button id="exportCutoffsCsvBtn" class="btn btn-primary" type="button">Export CSV</button>
+          </div>
         </div>
         <p class="cutoff-legend">
-          <span class="badge badge-exact">Exact (Official Ranklist)</span> Parsed directly from published official ranklists/PDFs.
-          <span class="badge badge-expected">Expected / Benchmark</span> Derived from official winner counts, editorial AC distributions, or historical Indian ICPC slot rules.
+          <span class="badge badge-exact">Exact (Official)</span> Parsed directly from published official ranklists/PDFs.
+          <span class="badge badge-partial">Partial / Official Winner</span> Official winner or partial report combined with benchmarks.
+          <span class="badge badge-expected">Expected / Benchmark</span> Derived from editorial AC distributions or historical slot rules.
           <br /><small>Note: ICPC cumulative time is reported in <code>HH:MM:SS</code> across all solved problems (including 20-minute WA penalties).</small>
         </p>
       </div>
 
+      <div class="results-toolbar">
+        <span id="cutoffsSummary">Showing 0 cutoff records</span>
+        <span id="cutoffsBreakdown" class="stats-inline"></span>
+      </div>
+
+      <div class="info-banner">
+        <span>Looking for how many teams qualified and the qualification cutoff for <strong>Asia West Continent Final</strong> and <strong>ICPC World Finals</strong>?</span>
+        <button type="button" id="jumpToProgressionBtn" class="btn btn-sm btn-primary">Open WF &amp; Asia West Tracker →</button>
+      </div>
+
       <div id="cutoffsGrid" class="cutoffs-grid"></div>
+      <div id="cutoffsTableWrap" class="table-wrap" hidden>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Season</th>
+              <th>Site / Round</th>
+              <th>Type</th>
+              <th>Problems</th>
+              <th>Duration</th>
+              <th>Cutoff Solved</th>
+              <th>Cutoff Time</th>
+              <th>Winner / Top</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="cutoffsTbody"></tbody>
+        </table>
+      </div>
     </section>
 
-    <!-- TAB 3: ANALYTICS -->
+    <!-- TAB 4: WORLD FINALS & ASIA WEST QUALIFICATION -->
+    <section id="tab-progression" class="tab-panel">
+      <div class="kpi-grid prog-kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Peak AWCC Field Size</span>
+          <strong class="kpi-value">101</strong>
+          <span class="kpi-sub">Teams (60 schools) in 2025–26 AWCC</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">India WF Teams (Recent)</span>
+          <strong class="kpi-value">6 – 9</strong>
+          <span class="kpi-sub">2024 Astana (6) · 2025 Baku (7 verified / ~9 reported)</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Core World Finals Rule</span>
+          <strong class="kpi-value">1 / Univ</strong>
+          <span class="kpi-sub">Site champions + top AWC teams (max 1 per institute)</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Typical WF Cutoff (AWF)</span>
+          <strong class="kpi-value">7 – 9 Probs</strong>
+          <span class="kpi-sub">Top 5–10 overall (varies by set &amp; global slots)</span>
+        </div>
+      </div>
+
+      <div class="filters-card">
+        <div class="filters-row prog-filters-row">
+          <div class="filter-group filter-search">
+            <label for="progSearchInput">Search Seasons, Teams &amp; Cutoffs</label>
+            <div class="search-wrap">
+              <input id="progSearchInput" type="search" placeholder="Search season, WF host (Baku, Astana, Dubai), institute, or team…" />
+              <button id="clearProgSearchBtn" class="input-clear" type="button" title="Clear search" aria-label="Clear search" hidden>×</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label for="progStageSelect">Qualification Format</label>
+            <select id="progStageSelect">
+              <option value="ALL">All Formats</option>
+              <option value="AWF">Asia West Continent Era (2019–27)</option>
+              <option value="INDIA_FINAL">India Final (2016–17)</option>
+              <option value="DIRECT">Direct Regional → WF (2014–19)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="progStatusSelect">Data Verification</label>
+            <select id="progStatusSelect">
+              <option value="ALL">All Statuses</option>
+              <option value="VERIFIED">Verified / Official Standings</option>
+              <option value="PARTIAL">Partial / Pandemic Disrupted</option>
+              <option value="UPCOMING">Upcoming / TBD</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="progSortSelect">Sort By</label>
+            <select id="progSortSelect">
+              <option value="year_desc">Newest Season First</option>
+              <option value="year_asc">Oldest Season First</option>
+              <option value="wf_desc">Most India WF Teams First</option>
+              <option value="awc_desc">Largest AWC Field First</option>
+            </select>
+          </div>
+        </div>
+        <div class="prog-toolbar-row">
+          <p class="cutoff-legend" style="margin:0">
+            <span class="badge badge-exact">Verified (Official / CPHOF)</span> Confirmed from official ICPC standings or CPHOF rosters.
+            <span class="badge badge-partial">Partial / Rule-Based</span> Confirmed top teams / rules; exact per-site quotas are not publicly fixed by ICPC.
+            <span class="badge badge-expected">Upcoming / TBD</span> Season in progress or unrecorded publicly.
+          </p>
+          <div class="filter-actions">
+            <div class="segmented segmented-sm" role="group" aria-label="Progression view mode">
+              <button type="button" class="seg-btn active" data-prog-view="cards">Cards</button>
+              <button type="button" class="seg-btn" data-prog-view="table">Table</button>
+            </div>
+            <button id="exportProgCsvBtn" class="btn btn-sm btn-primary" type="button">Export CSV</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-toolbar">
+        <span id="progSummary">Showing 13 seasons</span>
+        <span class="stats-inline">1 team per university max at ICPC World Finals · Exact per-site WF quotas vary yearly</span>
+      </div>
+
+      <div id="progCardsGrid" class="prog-cards-grid"></div>
+      <div id="progTableWrap" class="table-wrap" hidden>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Season</th>
+              <th>Format / Status</th>
+              <th>Asia West / India Final Field</th>
+              <th>Asia West Qualification Cutoff</th>
+              <th>World Finals Host &amp; Cycle</th>
+              <th>India Teams at WF</th>
+              <th>WF Qualification Cutoff / Rule</th>
+              <th>Sources</th>
+            </tr>
+          </thead>
+          <tbody id="progTbody"></tbody>
+        </table>
+      </div>
+
+      <div class="rules-card">
+        <h3>How ICPC Qualification Works in India (Online → Onsite → Asia West → World Finals)</h3>
+        <div class="rules-grid">
+          <div class="rule-box">
+            <span class="rule-step">Stage 1</span>
+            <h4>Online Prelims → Onsite Regionals</h4>
+            <p>Common India Online Preliminary Round feeds onsite regional sites (historically Amritapuri, Kanpur, Chennai, Kharagpur, Gwalior-Pune, Kolkata; 2026–27 adds Mathura). Onsite slots combine top overall ranks + 1 per institute + diversity/all-female slots.</p>
+          </div>
+          <div class="rule-box">
+            <span class="rule-step">Stage 2</span>
+            <h4>Onsite Regionals → Asia West Continent</h4>
+            <p>Top teams from every Asia West regional site (India, Bangladesh, Iran, Pakistan, Afghanistan, Sri Lanka) advance to the Asia West Continent Final / Championship (61–101 total teams in recent seasons). Exact per-site quotas are not fixed publicly and adjust annually.</p>
+          </div>
+          <div class="rule-box">
+            <span class="rule-step">Stage 3</span>
+            <h4>Asia West → World Finals</h4>
+            <p>Official regional site champions receive direct World Finals eligibility, while additional global Asia West slots go to the highest-ranked eligible teams at the Asia West Continent Championship — strictly capped at <strong>1 team per university</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: ANALYTICS -->
     <section id="tab-analytics" class="tab-panel">
+      <div class="filters-card analytics-controls-card">
+        <div class="analytics-controls-row">
+          <div class="control-inline">
+            <span class="control-label">Scope:</span>
+            <div class="segmented segmented-sm" role="group" aria-label="Analytics dataset scope">
+              <button type="button" class="seg-btn active" data-analytics-scope="all">All Archive</button>
+              <button type="button" class="seg-btn" data-analytics-scope="filtered">Current Filtered (<span id="analyticsFilteredCount">0</span>)</button>
+            </div>
+          </div>
+          <div class="control-inline">
+            <label class="control-label" for="analyticsRoundSelect">Round:</label>
+            <select id="analyticsRoundSelect" class="mini-select">
+              <option value="ALL">All Rounds</option>
+              <option value="Online Prelims">Online Prelims</option>
+              <option value="Onsite Regional">Onsite Regional</option>
+              <option value="Continent / India Final">Continent / India Final</option>
+            </select>
+          </div>
+          <div class="control-inline">
+            <label class="control-label" for="analyticsTopicMetric">Topic Metric:</label>
+            <select id="analyticsTopicMetric" class="mini-select">
+              <option value="count">Problem Count</option>
+              <option value="avgRating">Avg CF Rating</option>
+              <option value="solvedPct">Upsolved %</option>
+            </select>
+          </div>
+          <div class="control-inline">
+            <label class="control-label" for="analyticsTopicLimit">Show Topics:</label>
+            <select id="analyticsTopicLimit" class="mini-select">
+              <option value="12">Top 12</option>
+              <option value="16" selected>Top 16</option>
+              <option value="25">Top 25</option>
+              <option value="99">All</option>
+            </select>
+          </div>
+          <div class="control-inline">
+            <label class="control-label" for="analyticsMatrixMode">Matrix:</label>
+            <select id="analyticsMatrixMode" class="mini-select">
+              <option value="count">Problem Count</option>
+              <option value="avgRating">Avg CF Rating</option>
+              <option value="upsolved">Upsolved / Total</option>
+            </select>
+          </div>
+        </div>
+        <div id="analyticsSummaryStrip" class="analytics-summary-strip"></div>
+      </div>
+
       <div class="analytics-grid">
         <div class="analytics-card">
           <h3>Top Algorithmic Topics Across Indian Regionals</h3>
@@ -247,12 +799,17 @@
         </div>
         <div class="analytics-card">
           <h3>Expected Codeforces Difficulty Distribution</h3>
-          <p class="analytics-sub">Problem spread across Codeforces rating tiers (Online Prelims vs Onsite Regionals).</p>
+          <p class="analytics-sub">Click any rating tier to jump straight to those problems.</p>
           <div id="ratingChart" class="bar-chart"></div>
         </div>
         <div class="analytics-card analytics-wide">
-          <h3>Season × Region Problem Coverage Matrix</h3>
-          <p class="analytics-sub">Click any cell count to jump straight to that Season &amp; Site in the Problems Explorer.</p>
+          <h3>Problems &amp; Average CF Rating by Season</h3>
+          <p class="analytics-sub">Click any season bar to filter the Problems Explorer by that season.</p>
+          <div id="seasonChart" class="bar-chart bar-chart-compact"></div>
+        </div>
+        <div class="analytics-card analytics-wide">
+          <h3>Season × Region Coverage Heatmap</h3>
+          <p class="analytics-sub">Click any cell to jump straight to that Season &amp; Site in the Problems Explorer.</p>
           <div id="matrixContainer" class="matrix-wrap"></div>
         </div>
       </div>
@@ -264,6 +821,67 @@
       <p>Compiled from CodeChef official ICPC archives, <code>m-e-r-l-i-n/icpc-india</code>, official ICPC Kanpur / Chennai / India Prelims portals &amp; ranklists, and Codeforces community blogs. Expected Codeforces ratings are calibrated from CodeChef ratings, official solve counts, and problem difficulty tags.</p>
     </div>
   </footer>
+
+  <!-- Problem Detail Slide-Over Drawer -->
+  <div id="drawerBackdrop" class="modal-backdrop" hidden></div>
+  <aside id="problemDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-header">
+      <div>
+        <div id="drawerMetaTop" class="drawer-eyebrow"></div>
+        <h2 id="drawerTitle" class="drawer-title">Problem</h2>
+      </div>
+      <button id="drawerCloseBtn" class="btn btn-ghost btn-icon" type="button" aria-label="Close drawer">✕</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <button id="drawerPrevBtn" class="btn btn-sm" type="button">← Prev</button>
+      <button id="drawerRandomBtn" class="btn btn-sm btn-ghost" type="button">🎲 Random</button>
+      <button id="drawerNextBtn" class="btn btn-sm" type="button">Next →</button>
+    </div>
+  </aside>
+
+  <!-- Progress / Backup Modal -->
+  <div id="dataModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="dataModalTitle" hidden>
+    <div class="modal-header">
+      <h3 id="dataModalTitle">Local Progress &amp; Data</h3>
+      <button id="dataModalCloseBtn" class="btn btn-ghost btn-icon" type="button" aria-label="Close modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-desc">Your upsolved checkboxes, bookmarks, personal notes, saved presets, and column preferences are stored locally in your browser.</p>
+      <div id="progressStatsBox" class="progress-stats-box"></div>
+      <div class="modal-actions-grid">
+        <button id="exportProgressBtn" class="btn btn-primary" type="button">Export Backup JSON</button>
+        <label class="btn btn-ghost file-btn">
+          Import Backup JSON
+          <input id="importProgressInput" type="file" accept="application/json,.json" hidden />
+        </label>
+        <button id="resetProgressBtn" class="btn btn-danger" type="button">Reset All Progress</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div id="shortcutsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="shortcutsModalTitle" hidden>
+    <div class="modal-header">
+      <h3 id="shortcutsModalTitle">Keyboard Shortcuts</h3>
+      <button id="shortcutsCloseBtn" class="btn btn-ghost btn-icon" type="button" aria-label="Close modal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="shortcut-list">
+        <div class="shortcut-row"><kbd>/</kbd><span>Focus problem search box</span></div>
+        <div class="shortcut-row"><kbd>R</kbd><span>Open a random problem matching filters</span></div>
+        <div class="shortcut-row"><kbd>1</kbd>–<kbd>5</kbd><span>Switch tabs: Problems, Contests, Cutoffs, WF &amp; Asia West, Analytics</span></div>
+        <div class="shortcut-row"><kbd>A</kbd><span>Toggle Advanced Filters panel</span></div>
+        <div class="shortcut-row"><kbd>←</kbd> <kbd>→</kbd><span>Previous / next problem (when detail drawer is open)</span></div>
+        <div class="shortcut-row"><kbd>Esc</kbd><span>Close open drawer, modal, or popover menu</span></div>
+        <div class="shortcut-row"><kbd>?</kbd><span>Show or hide this shortcuts guide</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top & Toast -->
+  <button id="backToTopBtn" class="back-to-top" type="button" title="Back to top" aria-label="Back to top" hidden>↑</button>
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
   <script src="data.js"></script>
   <script src="app.js"></script>

@@ -106,7 +106,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (3878/3883)",
       "solves": 3878,
       "accuracy": 86.9,
       "notes": "Charging cycles simulation / basic math"
@@ -128,10 +128,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 900,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (2913/3883)",
       "solves": 2913,
-      "accuracy": 53.0,
+      "accuracy": 53,
       "notes": "Cyclic shifts and array/string alignment"
     },
     {
@@ -150,8 +150,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Sorting"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 1100,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (2137/3883)",
       "solves": 2137,
       "accuracy": 69.5,
       "notes": "Optimal farming scheduling / prefix greedy"
@@ -173,10 +173,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Math"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 1100,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (2271/3883)",
       "solves": 2271,
-      "accuracy": 62.0,
+      "accuracy": 62,
       "notes": "Packing curio boxes optimally"
     },
     {
@@ -195,8 +195,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Greedy"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (779/3883)",
       "solves": 779,
       "accuracy": 46.9,
       "notes": "Maximizing profit with side-hustle constraints"
@@ -218,10 +218,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Ad-Hoc"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (827/3883)",
       "solves": 827,
-      "accuracy": 39.0,
+      "accuracy": 39,
       "notes": "L-shape grid / constructive game moves"
     },
     {
@@ -242,7 +242,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics"
       ],
       "cfRating": 2100,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (63/3883)",
       "solves": 63,
       "accuracy": 40.2,
       "notes": "Team formation tactics / constrained counting"
@@ -264,7 +264,7 @@ window.ICPC_ARCHIVE_DATA = {
         "DP"
       ],
       "cfRating": 2200,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (36/3883)",
       "solves": 36,
       "accuracy": 83.3,
       "notes": "Random merging expected value"
@@ -286,10 +286,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Segment Tree"
       ],
-      "cfRating": 2600,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 3100,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (1/3883)",
       "solves": 1,
-      "accuracy": 54.0,
+      "accuracy": 54,
       "notes": "Only 1 team solved in selection pool"
     },
     {
@@ -309,8 +309,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Game Theory"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Selection Pool Solve-Calibrated (3,883 teams)",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT (3,883-team Selection Pool) (2/3883)",
       "solves": 2,
       "accuracy": 28.6,
       "notes": "Only 2 teams solved in selection pool"
@@ -332,9 +332,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "Ranklist Solve-Calibrated (2930/2930 teams)",
+      "ratingSource": "CF IRT (2,930-team Official Ranklist) (2930/2930)",
       "solves": 2930,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "A - How many? A college club is going to host an ICPC-style contest for its college students. Each team participating in the contest should have exactly three participants. There a"
     },
     {
@@ -354,8 +354,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Constructive"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Ranklist Solve-Calibrated (2137/2930 teams)",
+      "cfRating": 900,
+      "ratingSource": "CF IRT (2,930-team Official Ranklist) (2137/2930)",
       "solves": 2137,
       "accuracy": 72.9,
       "notes": "B - Pseudo Palindrome You are given an array a of length n and a non-negative integer d. Is it possible to rearrange a in such a way that |ai − an+1−i| ≤ d for all i (1 ≤ i ≤ n)? H"
@@ -377,8 +377,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Constructive"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Ranklist Solve-Calibrated (1727/2930 teams)",
+      "cfRating": 1100,
+      "ratingSource": "CF IRT (2,930-team Official Ranklist) (1727/2930)",
       "solves": 1727,
       "accuracy": 58.9,
       "notes": "C - XOR LCM You are given a positive integer c (1 ≤ c ≤ 107). You need to find any two positive integers a and b such that: • 1 ≤ a, b ≤ 1017 • (a ⊕ c) + (b ⊕ c) = lcm(a, c) + lcm("
@@ -400,8 +400,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Ranklist Solve-Calibrated (677/2930 teams)",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT (2,930-team Official Ranklist) (677/2930)",
       "solves": 677,
       "accuracy": 23.1,
       "notes": "D - Make Empty You are given a permutation p of [1, 2, . . . , n]. It is guaranteed that n is even. You can perform the following operation on it: • Select a subsequence † (say t) "
@@ -423,10 +423,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "DP"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Ranklist Solve-Calibrated (89/2930 teams)",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT (2,930-team Official Ranklist) (89/2930)",
       "solves": 89,
-      "accuracy": 3.0,
+      "accuracy": 3,
       "notes": "E - Counting is Fun You are given a tree with n nodes and a positive integer c. The i-th edge connects the nodes ui and vi. Before the traversal begins, you must choose a permutati"
     },
     {
@@ -446,8 +446,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Data Structures"
       ],
-      "cfRating": 2600,
-      "ratingSource": "Ranklist Solve-Calibrated (2/2930 teams)",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT (2,930-team Official Ranklist) (2/2930)",
       "solves": 2,
       "accuracy": 0.1,
       "notes": "F - Non Unique You are given an array a of length n. Let f(a, i) denote the number of indices j such that 1 ≤ j < i and aj > ai. Let F (a) be the set of indices i having the maximu"
@@ -468,8 +468,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Greedy"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 900,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Minimum final length removing length-3 subsequences with both 0 and 1"
@@ -491,8 +491,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Data Structures"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 1200,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Maximizing path pair values"
@@ -513,8 +513,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Constructive"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Point reflections / coordinate swaps"
@@ -536,8 +536,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Greedy"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Distance-k pair preventive constraints"
@@ -558,8 +558,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "DP"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Red Green Game optimal strategy"
@@ -581,8 +581,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Segment Tree",
         "Offline Queries"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Range/score query processing"
@@ -603,8 +603,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Data Structures"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Segment elimination scheduling"
@@ -625,8 +625,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Combinatorics"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Sequence domination counting/optimization"
@@ -649,7 +649,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics"
       ],
       "cfRating": 2300,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Counting/optimizing distinct/varied subsequences"
@@ -671,8 +671,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Strings"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Minimum spanning tree with XOR product edge weights"
@@ -694,8 +694,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Number Theory"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Problem Statement & Onsite Progression Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF Onsite Scale (Winner 11/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Transforming X to Y via allowed operations"
@@ -716,8 +716,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Two Pointers",
         "Implementation"
       ],
-      "cfRating": 1000,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 800,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "A - All Distinct You are given an array a of length n and an integer k. The array a contains at least one occurrence of each integer from 1 to k. All the elements of a are in the r"
@@ -739,8 +739,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Greedy"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 1000,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "B - Connect 3 You are given a tree consisting of n vertices. The vertices are numbered from 1 to n. Each vertex i has a value ci associated with it, where ci ∈ {1, 2, 3}. It is gua"
@@ -762,8 +762,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Sorting"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 1200,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "C - Deletion Minimization An array c of length m is said to be k-good if it can be rearranged to get an array b such that gcd(|b1 − b2|,|b2 − b3|, . . . ,|bm−1 − bm|) = k That is, "
@@ -785,8 +785,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Number Theory"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 1400,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "D - Game of Three Alice and Bob are playing a game with three positive integers a1, a2, and a3. The players take turns, with Alice moving first. On their turn, the current player c"
@@ -808,8 +808,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Greedy"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 1600,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "E - Mex and Max You are given a set S, consisting of n distinct non-negative integers. In one move, you can perform exactly one of the following two operations: • Insert mex(S) int"
@@ -831,8 +831,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Combinatorics"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 1800,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "F - Minimum Divides Maximum You are given an integer n. You want to find a permutation† p of the integers {1, 2, . . . , n} such that the number of indices i (1 ≤ i ≤ n) where max("
@@ -853,8 +853,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Combinatorics"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 1900,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "G - Palindrome and Permutation Suppose you have an array b of length m. Your goal is to make b a palindrome. The array b of length m is said to be a palindrome if bi = bm+1−i for e"
@@ -877,7 +877,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search"
       ],
       "cfRating": 2100,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "H - Robin Hood You are given an integer array a of length n. You can perform the following operation any number of times: • Choose an element x that is currently in the array. • Re"
@@ -898,8 +898,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DSU",
         "Data Structures"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 2300,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "I - Set Merging You are given an integer n. You have n sets, denoted s1, s2, . . . , sn. Initially, si = {i}, that is, the i-th set contains the single element i. Your goal is to m"
@@ -921,8 +921,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees",
         "DP"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 2500,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "J - Vertex Separation Consider an undirected graph. A pair of vertices (u, v) are said to be separated if the following condition holds: • There exist two simple paths, both from u"
@@ -944,8 +944,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "DP"
       ],
-      "cfRating": 2600,
-      "ratingSource": "Statement & Ranklist Calibrated (95 teams)",
+      "cfRating": 2800,
+      "ratingSource": "CF Onsite Scale (95-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "K - X Makes the Difference You are given an integer n. We call a positive integer x good with respect to n, if there exists a permutation† p of the integers {1, 2, . . . , n} such "
@@ -967,8 +967,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Game Theory"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Onsite Ranklist Calibrated (90/101 teams)",
+      "cfRating": 1100,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (90/101)",
       "solves": 90,
       "accuracy": 89.1,
       "notes": "A - Array Balancing You are given two integer arrays a and b of the same even length n, where 0 ≤ ai ≤ n and 0 ≤ bi ≤ n for all i. You want to transform array a into array b using "
@@ -990,8 +990,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bitwise / XOR"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Onsite Ranklist Calibrated (10/101 teams)",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (10/101)",
       "solves": 10,
       "accuracy": 9.9,
       "notes": "B - Bicycle Coloring You are given a bicycle wheel graph. A bicycle wheel graph consists of the following components: • A simple cycle, i.e., a cycle with no repeated vertices exce"
@@ -1014,10 +1014,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 900,
-      "ratingSource": "Onsite Ranklist Calibrated (99/101 teams)",
+      "cfRating": 800,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (99/101)",
       "solves": 99,
-      "accuracy": 98.0,
+      "accuracy": 98,
       "notes": "C - Edge Elimination You’re given a tree (a simple connected acyclic graph) on n vertices. The i-th edge of the tree is between vertices ui and vi, and has the value wi written on "
     },
     {
@@ -1036,10 +1036,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 900,
-      "ratingSource": "Onsite Ranklist Calibrated (101/101 teams)",
+      "cfRating": 800,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (101/101)",
       "solves": 101,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "D - Empty Intersection You are given two arrays a and b, consisting of n and m integers respectively. You can perform the following operation: • Select an element e (e ≥ 2) from ei"
     },
     {
@@ -1059,9 +1059,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics"
       ],
       "cfRating": 2600,
-      "ratingSource": "Onsite Ranklist Calibrated (2/101 teams)",
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (2/101)",
       "solves": 2,
-      "accuracy": 2.0,
+      "accuracy": 2,
       "notes": "E - Merging Maximum You’re given a permutation p of {1, 2, . . . , n}. That is, p is an array of length n containing every integer from 1 to n exactly once each. You can perform th"
     },
     {
@@ -1083,7 +1083,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory"
       ],
       "cfRating": 1600,
-      "ratingSource": "Onsite Ranklist Calibrated (57/101 teams)",
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (57/101)",
       "solves": 57,
       "accuracy": 56.4,
       "notes": "F - Minimize Minimum You are given an array a of length n, where n is even. You need to partition a into two disjoint subsequences† s1 and s2 of length n 2 each such that the minim"
@@ -1107,9 +1107,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory"
       ],
       "cfRating": 2400,
-      "ratingSource": "Onsite Ranklist Calibrated (4/101 teams)",
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (4/101)",
       "solves": 4,
-      "accuracy": 4.0,
+      "accuracy": 4,
       "notes": "G - Penny Pinching For an array b = [b1, b2, . . . , bm] of length m and a binary string t of length p such that p < m, we define score(b, t) as follows. Iterate i = 1, 2, . . . , "
     },
     {
@@ -1130,8 +1130,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Game Theory"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Onsite Ranklist Calibrated (44/101 teams)",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (44/101)",
       "solves": 44,
       "accuracy": 43.6,
       "notes": "H - Prefix Game Alice and Bob are playing a game. There are n piles of stones, with the piles satisfying the condition that a1 ≥ a2 ≥ ··· ≥ an (that is, the piles are arranged in n"
@@ -1153,10 +1153,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Constructive"
       ],
-      "cfRating": 2800,
-      "ratingSource": "Onsite Ranklist Calibrated (0/101 teams)",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (0/101)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "I - Prefix MEX Equation Suppose you have two arrays x and y, both of length m. You can perform the following operation however many times you like: • Choose an index i (1 ≤ i ≤ m),"
     },
     {
@@ -1174,10 +1174,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Onsite Ranklist Calibrated (3/101 teams)",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (3/101)",
       "solves": 3,
-      "accuracy": 3.0,
+      "accuracy": 3,
       "notes": "J - Recursion Let n be a non-negative integer power of 2. We define a recurrence relation as follows: fn(x) = { 1, if 1 ≤ x ≤ n,( fn(x − 1) + fn(x − n) ) mod 2, if x > n. Given n a"
     },
     {
@@ -1198,8 +1198,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Onsite Ranklist Calibrated (81/101 teams)",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT (101-team Onsite Ranklist) (81/101)",
       "solves": 81,
       "accuracy": 80.2,
       "notes": "K - Tree Hail Conjecture For a tree T with n vertices, we define the (3n + 1) operation as follows: • Set T1, T2, and T3 be copies of T , rename the nodes of T2 by adding n to each"
@@ -1219,8 +1219,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Number Theory"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Contest Report Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF Estimate (Online Prelim Report)",
       "solves": null,
       "accuracy": null,
       "notes": "Rejudged after removing problematic test cases (Nov 2024)."
@@ -1242,7 +1242,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Backtracking"
       ],
       "cfRating": 1700,
-      "ratingSource": "Contest Report Calibrated",
+      "ratingSource": "CF Estimate (Online Prelim Report)",
       "solves": null,
       "accuracy": null,
       "notes": "Excluded from final evaluation per Kanpur RCD Report due to test data issues."
@@ -1264,8 +1264,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "DP"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 1100,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Partitioning into 3 balanced groups"
@@ -1287,8 +1287,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Data Structures"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 1500,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Optimizing cache hits/evictions"
@@ -1309,8 +1309,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Math"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Composite number properties"
@@ -1331,8 +1331,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Greedy"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 800,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Deleting equal adjacent/matching elements"
@@ -1353,8 +1353,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "DP"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 2100,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Expected value calculation over rain events"
@@ -1377,7 +1377,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 1900,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Parity/flipping operations on cycles"
@@ -1399,8 +1399,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation",
         "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 1600,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Limiting behavior of repeated operations"
@@ -1421,8 +1421,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bipartite / Matching"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 2300,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Bipartite graph structure & matching"
@@ -1445,7 +1445,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Prefix Sums"
       ],
       "cfRating": 1800,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Partitioning subarrays with majority element"
@@ -1466,8 +1466,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Modular Arithmetic"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 2500,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Equating values modulo M"
@@ -1489,8 +1489,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 2700,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Maximizing modular remainders"
@@ -1512,8 +1512,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Flows / Min-Cut",
         "DP"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Onsite Problem List & Winner Score Calibrated (Max 10/12)",
+      "cfRating": 2900,
+      "ratingSource": "CF Onsite Scale (Winner 10/12)",
       "solves": null,
       "accuracy": null,
       "notes": "Revenue maximization under capacity constraints"
@@ -1535,8 +1535,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Constructive"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: ABCSTAMP"
@@ -1558,8 +1558,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Two Pointers"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 1100,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: APSUB"
@@ -1581,8 +1581,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Greedy"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: BALSUBSEQ"
@@ -1605,7 +1605,7 @@ window.ICPC_ARCHIVE_DATA = {
         "DP"
       ],
       "cfRating": 1800,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: BINPACKRNG"
@@ -1627,7 +1627,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 1700,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: CASCADE"
@@ -1648,8 +1648,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Math"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: EASYCOUNT"
@@ -1671,8 +1671,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Arrays",
         "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: GOODSEQU"
@@ -1694,8 +1694,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Observation"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: ODDCOMP"
@@ -1716,8 +1716,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Data Structures"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: MEX_IS_FUN"
@@ -1739,8 +1739,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Recursion",
         "Combinatorics"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: RECUR"
@@ -1762,8 +1762,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "DP"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: PERFECTTOUR"
@@ -1783,8 +1783,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Problem Statement & Onsite Difficulty Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
       "solves": null,
       "accuracy": null,
       "notes": "Official CodeChef problem code: XOR123"
@@ -1807,8 +1807,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Strings"
       ],
-      "cfRating": 1000,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem A AB to C Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You are given a string consisting only of characters A, B, or C. You can do the following ope"
@@ -1831,8 +1831,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Game Theory"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem B Bob Learns to Read Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description Bob is just learning to read. He has difficulty reading some complex words, so you"
@@ -1855,8 +1855,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Constructive"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem C Check Good Time limit: 5 seconds Memory limit: 1.5 Gigabytes Problem Description An array B of length M is considered good if there exists a permutation P of [1, 2, . . ."
@@ -1876,8 +1876,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem D Hard Counting Problem Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description Alice had an array A of N elements, but for no reason whatsoever, a monster has"
@@ -1899,8 +1899,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Constructive"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem E Largest K Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You have N 0’s and N 1’s with you. You want to construct a set of non-empty binary strings "
@@ -1924,7 +1924,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 2000,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem F Lexicographic Raffle Time limit: 2 seconds Memory limit: 1.5 Gigabytes Problem Description You have a string S of length N consisting of lower-case English characters. Th"
@@ -1946,8 +1946,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Game Theory"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 1100,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem G Majority Voters Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description There are N voters in a line numbered from 1 to N. They are voting in an election bet"
@@ -1969,8 +1969,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Game Theory"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem H P to Q Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You are given 2 permutations P and Q of the integers 1 to N. Your score S is initialized as in"
@@ -1993,8 +1993,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Game Theory"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem I Prime Difference Graph Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description An array A consisting of N integers is said to be good if it satisfies each of"
@@ -2015,8 +2015,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem J Score Sum Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description Suppose we have an array A of N elements. We will define a score function on the array A in"
@@ -2039,8 +2039,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Probability & EV"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem K Stalin Sort Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You: Mom, can we have Stalin Sort? Mom: We have Stalin Sort at home. Stalin Sort at home:"
@@ -2063,8 +2063,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "MST"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Statement & 113-Team Ranklist Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem L Yet Another MST Problem Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You are given a connected undirected graph G with N nodes and M edges. Each e"
@@ -2086,8 +2086,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "DP"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Statement Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF Estimate (Statement Calibrated)",
       "solves": null,
       "accuracy": null,
       "notes": "Hexadecimal digit-only 'based' decomposition; winner DunderMifflin solved 7 problems overall."
@@ -2108,8 +2108,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees",
         "Bitwise / XOR"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 1000,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "A - End of Evolution In the beginning Bob created the heavens and the earth. And Bob said, \"Let there be species\", and there was a species. Initially, there was just one species: t"
@@ -2129,8 +2129,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 1600,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "B - Generalized Collatz Conjecture You are a bright-eyed young undergrad who has watched a Youtube video about done extensive research into the Collatz conjecture, and have been st"
@@ -2150,8 +2150,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "C - Lost Luggage You've just landed at Kanpur Airport, ready to rumble. You're now waiting to collect your check- in luggage at the airport carousel, but you have a problem: you fo"
@@ -2172,8 +2172,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 2400,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "D - Mod Messages This problem is a tribute to all the moderators who are working tirelessly to keep the trolls and bullies at bay, and to make sure that the internet is a friendly "
@@ -2195,8 +2195,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Geometry"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 2100,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "E - Pairwise Perfect Two distinct points on the Cartesian plane are said to form a perfect pair if the axis-aligned rectangle with those two points as opposite corners has an area "
@@ -2218,8 +2218,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Constructive"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 2900,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "F - Palindromic Polygon There are n points on the Cartesian plane. The ith point has coordinates (x , y ) and value V . No two points are at the same location, that is, for any 1 ≤"
@@ -2242,7 +2242,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings"
       ],
       "cfRating": 1800,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "G - Protracted Parenthesization You are given a string S of length n consisting of parenthesis characters ( or ). It has an equal number of ( and ). The string S may or may not be "
@@ -2263,8 +2263,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 2700,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "H - Slothful Secretary A school has n classrooms, labeled 1 to n. Each pair of rooms has exactly one corridor directly connecting them, but for ease of traffic, these corridors are"
@@ -2287,8 +2287,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "Greedy"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Statement & Winner Calibrated (Max 6/9 solved)",
+      "cfRating": 3100,
+      "ratingSource": "CF Onsite Scale (Winner 6/9)",
       "solves": null,
       "accuracy": null,
       "notes": "I - Swirly Sort You're given an array A containing n integers, and an integer k (1 ≤ k ≤ n). You would like to transform it into a sorted array. You can perform the following opera"
@@ -2310,7 +2310,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 800,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Cricket last-ball win check (6 runs max per ball). Author: Janmansh"
@@ -2331,8 +2331,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 1000,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "MEX of all subarray medians reduces to MEX of array. Author: Aryan"
@@ -2354,8 +2354,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Greedy"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Construct array matching prefix LIS lengths (try a = b). Author: Aryan"
@@ -2377,7 +2377,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 1700,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Minimum upsets in tournament bracket via subtree sizes & ordered set."
@@ -2398,8 +2398,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Geometry"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Construct N rectangles with exactly K intersecting pairs."
@@ -2421,8 +2421,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bipartite / Matching",
         "Geometry"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Model adjacent sightlines as graph components; min(x,y) per component."
@@ -2444,8 +2444,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Subtracting x from elements >= x to clear highest set bit."
@@ -2466,8 +2466,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bipartite / Matching"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "2N-vertex preference graph; directed cycles yield valid partner swaps."
@@ -2489,8 +2489,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Segment Tree",
         "Range Queries"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Range queries with segment tree over largest bit <= r."
@@ -2511,8 +2511,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Divide & Conquer",
         "Data Structures"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Mandatory edges in permutation reachability graph via CDQ D&C in O(N log^2 N)."
@@ -2533,8 +2533,8 @@ window.ICPC_ARCHIVE_DATA = {
         "SCC / 2-SAT",
         "Segment Tree"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Interval conflict 2-SAT with segment-tree edge optimization."
@@ -2556,8 +2556,8 @@ window.ICPC_ARCHIVE_DATA = {
         "FFT / NTT",
         "Combinatorics"
       ],
-      "cfRating": 2600,
-      "ratingSource": "Official Solution Editorial & Difficulty Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "Quadratic residues mod prime p; polynomial/legendre symbol counting."
@@ -2578,8 +2578,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 900,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem A Binary Digit Escaping Let F be a procedure that transforms a binary number X to Y. In F we go through digits from the Most Significant Bit (MSB) of X to its Least Signifi"
@@ -2602,8 +2602,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Game Theory"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 2100,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem B Little Seherish and Tree Little Seheris was travelling to visit her grandfather's place Jashore from Dhaka. Meanwhile, she was bored because of the long journey. To overc"
@@ -2626,8 +2626,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Game Theory"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 1900,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem C Magic vs Geometry Dr Strange is in a plane in a different dimension whose length is L and width is W. Now he wants to post some magical circular cast in the plane but can"
@@ -2649,8 +2649,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem D K-th Number In data structure, different sorting techniques are used for arranging and manipulating data in an organised way. Different sorting techniques are used in dif"
@@ -2673,8 +2673,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 2200,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem E Diameter Division The country of Treeland consists of n cities and n-1 roads. Each road is bidirectional and connects two distinct cities. You can travel between any pair"
@@ -2695,8 +2695,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Matrix / Grid"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 1500,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem F Robot and the Doors You are given a N×N grid. A robot is currently at the cell (1, 1) of the grid. Your task is to assist the robot in reaching the cell (N, N) using a re"
@@ -2717,8 +2717,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 1100,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem G Marriage vs Gym Mr. X is going to marry Miss Y. Miss Y wants to have good photos in the ceremony so she asks Mr. X to go to the gym to have a good body. The marriage is a"
@@ -2742,7 +2742,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory"
       ],
       "cfRating": 1700,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem H Factorization Game Alice and Bob play a factorization game. Initially, an integer X is given in the game. Alice starts the game and tries to factorise X into two integers"
@@ -2762,8 +2762,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 2700,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem I Boring Mode You are given an array A of N integers. You have to divide the integers into K (≤ N) non-empty subsets such that the sum of the Mode of K subsets is maximised"
@@ -2784,8 +2784,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 2400,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem J Road Trip In our world, countries follow either the left-hand or the right-hand traffic rule. That means, all vehicles on the roads must stick to a specific side while dr"
@@ -2806,8 +2806,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Statement & Winner Calibrated (Top teams solved 9/11)",
+      "cfRating": 2900,
+      "ratingSource": "CF Onsite Scale (Top 9/11)",
       "solves": null,
       "accuracy": null,
       "notes": "Problem K Gotta Catch 'Em All Alice and Bob are two young trainers who are passionate about the world of Pokémon. They have been training and battling with their Pokémon for years,"
@@ -2830,8 +2830,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Geometry"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "A. Disk Tree You are given a set of n disks in the plane. The disks can have different radii. No two disks intersect or touch each other. Your job is to draw n-1 straight line segm"
@@ -2854,8 +2854,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "DP"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "B. Perfect Strings Consider a character set 𝜎 of size c. There are 𝑐(2𝑛) strings of length 2𝑛, each of whose characters lies in 𝜎. Let’s call such a string perfect if the set of it"
@@ -2877,8 +2877,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Matrix / Grid"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "C. Red Black Grid Given integers N and K, construct an 𝑁 × 𝑁 grid, each of whose cells is colored either red or black, such that there are exactly K unordered pairs of oppositely c"
@@ -2900,8 +2900,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "Greedy"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "D. Minimize Median You are given an array A containing N integers, each between 1 and M. N is odd. You are also given an array cost of length M. In one move, you can do the followi"
@@ -2922,8 +2922,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Strings"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 1200,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "E. Same Sum You are given a binary string S of length N. Find four distinct indices 1 ≤ 𝑖, 𝑗, 𝑘, 𝑙 ≤ 𝑁 such that • 𝑆𝑖 = 𝑆𝑗 = 0, • 𝑆𝑘 = 𝑆𝑙 = 1, and • 𝑖 + 𝑗 = 𝑘 + 𝑙. If no such indic"
@@ -2944,8 +2944,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees",
         "Bitwise / XOR"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "F. Treelection The company X has N employees numbered from 1 through N. For every 2 ≤ 𝑢 ≤ 𝑁, the employee numbered 𝑃𝑢 (1 ≤ 𝑃𝑢 < 𝑢) is the manager of the employee numbered u. Employ"
@@ -2968,8 +2968,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Bitwise / XOR"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "G. Intersecting Paths You’re given a tree with 𝑁 nodes numbered 1, 2, ..., 𝑁. Initially you have an empty set 𝑆 of simple paths. There will be 𝑄 queries, each containing two intege"
@@ -2992,8 +2992,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Game Theory"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "H. Strange Keyboard You have a strange keyboard with N regular keys and one backspace key. You start with an empty string. At any instant, you can press any of the N + 1 keys. Pres"
@@ -3014,8 +3014,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "I. Coworkers There is a large company with n employees working there. All employees are numbered from 1 to n. There are m pairs of coworkers in the company, the i-th pair is formed"
@@ -3037,8 +3037,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Game Theory"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "J. (1, 2) Nim Sprague and Grundy are playing a game. There are N piles of stones numbered 1, 2, ..., N. The i-th pile contains A[i] stones. The following is defined as a move: • Ch"
@@ -3059,8 +3059,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2600,
-      "ratingSource": "Continent Final Statement Calibrated",
+      "cfRating": 3100,
+      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
       "notes": "K. XOR Dice You are given two integers N and D. Find N six-sided dice with faces labelled with nonnegative integers not more than 106 such that: • for each die, the six numbers wri"
@@ -3082,8 +3082,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "DP"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF Blog Discussion Estimate (CodeDrills archive offline)",
+      "cfRating": 1600,
+      "ratingSource": "CF Estimate (Selected Onsite Problems)",
       "solves": null,
       "accuracy": null,
       "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
@@ -3105,8 +3105,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Implementation"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Blog Discussion Estimate (CodeDrills archive offline)",
+      "cfRating": 1800,
+      "ratingSource": "CF Estimate (Selected Onsite Problems)",
       "solves": null,
       "accuracy": null,
       "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
@@ -3129,7 +3129,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF Blog Discussion Estimate (CodeDrills archive offline)",
+      "ratingSource": "CF Estimate (Selected Onsite Problems)",
       "solves": null,
       "accuracy": null,
       "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
@@ -3151,8 +3151,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Segment Tree"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF Blog Discussion Estimate (CodeDrills archive offline)",
+      "cfRating": 2300,
+      "ratingSource": "CF Estimate (Selected Onsite Problems)",
       "solves": null,
       "accuracy": null,
       "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
@@ -3174,7 +3174,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics"
       ],
       "cfRating": 800,
-      "ratingSource": "Official Editorial AC Count Calibrated (3248 ACs)",
+      "ratingSource": "CF IRT Prelim (3248 ACs)",
       "solves": 3248,
       "accuracy": null,
       "notes": "Author: Ajinkya Parab"
@@ -3195,7 +3195,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 1100,
-      "ratingSource": "Official Editorial AC Count Calibrated (1918 ACs)",
+      "ratingSource": "CF IRT Prelim (1918 ACs)",
       "solves": 1918,
       "accuracy": null,
       "notes": "Author: Vichitr"
@@ -3218,8 +3218,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Game Theory"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Official Editorial AC Count Calibrated (1069 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Prelim (1069 ACs)",
       "solves": 1069,
       "accuracy": null,
       "notes": "Author: Ajinkya Parab"
@@ -3243,7 +3243,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 1700,
-      "ratingSource": "Official Editorial AC Count Calibrated (255 ACs)",
+      "ratingSource": "CF IRT Prelim (255 ACs)",
       "solves": 255,
       "accuracy": null,
       "notes": "Author: Vichitr, Prepared by: Ajinkya Parab"
@@ -3266,8 +3266,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Strings"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Official Editorial AC Count Calibrated (56 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Prelim (56 ACs)",
       "solves": 56,
       "accuracy": null,
       "notes": "Author: Divyansh Verma"
@@ -3290,8 +3290,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Official Editorial AC Count Calibrated (0 ACs)",
+      "cfRating": 3100,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
       "accuracy": null,
       "notes": "Author: Udit Sanghi"
@@ -3312,8 +3312,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 900,
-      "ratingSource": "Official Editorial AC Count Calibrated (721 ACs)",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (721 ACs)",
       "solves": 721,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3334,7 +3334,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 1100,
-      "ratingSource": "Official Editorial AC Count Calibrated (539 ACs)",
+      "ratingSource": "CF IRT Mirror (539 ACs)",
       "solves": 539,
       "accuracy": null,
       "notes": "Author: Vichitr"
@@ -3357,7 +3357,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory"
       ],
       "cfRating": 1300,
-      "ratingSource": "Official Editorial AC Count Calibrated (391 ACs)",
+      "ratingSource": "CF IRT Mirror (391 ACs)",
       "solves": 391,
       "accuracy": null,
       "notes": "Author: Ajinkya Parab"
@@ -3380,8 +3380,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Geometry"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Official Editorial AC Count Calibrated (137 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (137 ACs)",
       "solves": 137,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3402,8 +3402,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "DP"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Official Editorial AC Count Calibrated (81 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (81 ACs)",
       "solves": 81,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3425,8 +3425,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "DP"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Official Editorial AC Count Calibrated (16 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": null,
       "notes": "Author: Ajinkya Parab"
@@ -3448,8 +3448,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Matrix / Grid"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Official Editorial AC Count Calibrated (12 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (12 ACs)",
       "solves": 12,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3471,8 +3471,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bitwise / XOR"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Official Editorial AC Count Calibrated (3 ACs)",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3494,8 +3494,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Data Structures"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Official Editorial AC Count Calibrated (1 ACs)",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3518,8 +3518,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "Game Theory"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Official Editorial AC Count Calibrated (0 ACs)",
+      "cfRating": 3200,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
       "accuracy": null,
       "notes": "Author: Vaibhav Tulsyan"
@@ -3542,8 +3542,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Official Editorial AC Count Calibrated (0 ACs)",
+      "cfRating": 3100,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3563,8 +3563,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 900,
-      "ratingSource": "Official Editorial AC Count Calibrated (509 ACs)",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (509 ACs)",
       "solves": 509,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3585,8 +3585,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Greedy"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Official Editorial AC Count Calibrated (456 ACs)",
+      "cfRating": 900,
+      "ratingSource": "CF IRT Mirror (456 ACs)",
       "solves": 456,
       "accuracy": null,
       "notes": "Author: Vaibhav Tulsyan"
@@ -3609,7 +3609,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory"
       ],
       "cfRating": 1200,
-      "ratingSource": "Official Editorial AC Count Calibrated (368 ACs)",
+      "ratingSource": "CF IRT Mirror (368 ACs)",
       "solves": 368,
       "accuracy": null,
       "notes": "Author: Saarang Srinivasan"
@@ -3631,7 +3631,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Matrix / Grid"
       ],
       "cfRating": 1600,
-      "ratingSource": "Official Editorial AC Count Calibrated (141 ACs)",
+      "ratingSource": "CF IRT Mirror (141 ACs)",
       "solves": 141,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3655,7 +3655,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory"
       ],
       "cfRating": 1400,
-      "ratingSource": "Official Editorial AC Count Calibrated (229 ACs)",
+      "ratingSource": "CF IRT Mirror (229 ACs)",
       "solves": 229,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3677,8 +3677,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Combinatorics"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Official Editorial AC Count Calibrated (16 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3700,8 +3700,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Geometry"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Official Editorial AC Count Calibrated (1 ACs)",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3721,8 +3721,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Official Editorial AC Count Calibrated (7 ACs)",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (7 ACs)",
       "solves": 7,
       "accuracy": null,
       "notes": "Author: Vichitr Gandas"
@@ -3745,8 +3745,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "Matrix / Grid"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Official Editorial AC Count Calibrated (0 ACs)",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3769,8 +3769,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "DP"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Official Editorial AC Count Calibrated (0 ACs)",
+      "cfRating": 3100,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3793,8 +3793,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Bitwise / XOR"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Official Editorial AC Count Calibrated (0 ACs)",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
       "accuracy": null,
       "notes": "Author: Jatin Yadav"
@@ -3816,8 +3816,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Matrix / Grid"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Official Editorial AC Count Calibrated (2 ACs)",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": null,
       "notes": "Author: Kevin Charles Atienza"
@@ -3839,8 +3839,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "DP"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "A. LIS Count CPU: 1s, Memory: 2048MB Given a permutation, you can easily find its LIS (Longest Increasing Subsequence). You can also find the number of subsequences which is a LIS "
@@ -3862,8 +3862,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "B. Colorful Graph Counting CPU: 1s, Memory: 2048MB You are given three numbers N, K and L. You have to calculate the number of graphs such that - ● The graph is an undirected, simp"
@@ -3887,7 +3887,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry"
       ],
       "cfRating": 1700,
-      "ratingSource": "Statement Complexity Calibrated",
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "C. Rock and Roll CPU: 1s, Memory: 2048MB A ball is dropped from point P on an inclined surface with an inclination angle of θ degrees. At first the ball hits the surface on point A"
@@ -3908,8 +3908,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "D. A Splash of Rain CPU: 1s, Memory: 2048MB You have an array A (1-indexed) of N integers. You can perform any number of operations on this array. An operation goes like this, (1) "
@@ -3931,8 +3931,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Game Theory"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "E. Shelter Home CPU: 4s, Memory: 1024MB Batman protects the people of Gotham from various superhuman villains. Apart from superhuman villains, another problem arose in Gotham. Too "
@@ -3952,8 +3952,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "F. Loba's Revenge CPU: 2s, Memory: 2048MB Revenant, a robot assassin, killed Loba's parents when she was just a child, and since then she has been meticulously hunting down Revenan"
@@ -3976,8 +3976,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "G. K-ary Game CPU: 1s, Memory: 2048MB Alice and Bob will play a game on a perfect K-ary rooted tree of depth D, where K is even. This means - ● Each non-leaf node has exactly K chi"
@@ -4000,8 +4000,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Game Theory"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 1100,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "H. At Least Once CPU: 1s, Memory: 2048MB Given a string S consisting of lowercase english letters, find a subsequence of S which contains each letter present in S at least once. If"
@@ -4022,8 +4022,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "I. Caching Research CPU: 2s, Memory: 1024MB Ted, the great computer scientist was recently doing some serious research on caching mechanism. He had some data, which can be represen"
@@ -4044,8 +4044,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Statement Complexity Calibrated",
+      "cfRating": 900,
+      "ratingSource": "CF Onsite Scale (Statement Ordering)",
       "solves": null,
       "accuracy": null,
       "notes": "J. Sorting Again CPU: 1s, Memory: 1024MB You are given an array A (1-indexed) of n non-negative integers. In one operation, you pick two indices i, j such that 1 ≤ i, j ≤ n and i +"
@@ -4067,8 +4067,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Constructive"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CodeChef Rating (2260) → CF",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT + CC 2260 (12 ACs)",
       "solves": 12,
       "accuracy": 1.8,
       "notes": "A palindrome is a string that is identical to its reverse. For example, \"aba\", \"abba\", \"a\" and \"aa\" are palindromes, while \"ab\", \"abb\" and \"xyz\" are not. A string $X$ is called a s..."
@@ -4089,8 +4089,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitmask DP",
         "DP"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CodeChef Rating (2470) → CF",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT + CC 2470 (264 ACs)",
       "solves": 264,
       "accuracy": 14.8,
       "notes": "There are $K$ magical pens (numbered $1$ through $K$). You are given strings $P_1, P_2, \\ldots, P_K$ (each of which consists of characters from **'a', 'b', ..., 't'**) ; for each v..."
@@ -4113,8 +4113,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Implementation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CodeChef Rating (1300) → CF",
+      "cfRating": 800,
+      "ratingSource": "CF IRT + CC 1300 (3683 ACs)",
       "solves": 3683,
       "accuracy": 46.5,
       "notes": "I have a habit of asking for discounts when I'm buying something. Before you rush to call me a miser, let me tell you that I only ask for discounts if I have to pay at least 10 Rs,..."
@@ -4135,8 +4135,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Prefix Sums"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CodeChef Rating (2510) → CF",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT + CC 2510 (60 ACs)",
       "solves": 60,
       "accuracy": 7.5,
       "notes": "Sidaga calls a sequence *beautiful* if the sum of elements of this sequence is strictly positive. Kaspers gave Sidaga a sequence $A_1, A_2, \\ldots, A_N$ and asked him to partition ..."
@@ -4158,9 +4158,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting"
       ],
       "cfRating": 1700,
-      "ratingSource": "CodeChef Rating (1940) → CF",
+      "ratingSource": "CC 1940 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "$N$ line segments (numbered $1$ through $N$) are placed on the $x$-axis. For each valid $i$, the $i$-th segment starts at $x = L_i$ and ends at $x = R_i$. At the time $t = 0$, all ..."
     },
     {
@@ -4181,7 +4181,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 2300,
-      "ratingSource": "CodeChef Rating (2470) → CF",
+      "ratingSource": "CF IRT + CC 2470 (25 ACs)",
       "solves": 25,
       "accuracy": 31.5,
       "notes": "You are given a square grid $G$ with $N$ rows (numbered $1$ through $N$) and $N$ columns (numbered $1$ through $N$). Let's denote the element in the $i$-th row and $j$-th column by..."
@@ -4202,8 +4202,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Greedy"
       ],
-      "cfRating": 1200,
-      "ratingSource": "CodeChef Rating (1400) → CF",
+      "cfRating": 800,
+      "ratingSource": "CF IRT + CC 1400 (3220 ACs)",
       "solves": 3220,
       "accuracy": 59.6,
       "notes": "You are given a dataset consisting of $N$ items. Each item is a pair of a word and a boolean denoting whether the given word is a spam word or not. We want to use this dataset for ..."
@@ -4225,8 +4225,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Game Theory"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CodeChef Rating (2050) → CF",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT + CC 2050 (97 ACs)",
       "solves": 97,
       "accuracy": 12.8,
       "notes": "You are given a sequence $A_1, A_2, \\ldots, A_N$. You want to remove all $N$ elements of this sequence, one by one, in any order you choose. You have a value indicating how happy y..."
@@ -4247,7 +4247,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CodeChef Rating (1010) → CF",
+      "ratingSource": "CF IRT + CC 1010 (348 ACs)",
       "solves": 348,
       "accuracy": 30.6,
       "notes": "Back in 2015, Usain Bolt announced that he'll be retiring after the 2017 World Championship. Though his final season did not end gloriously, we all know that he is a true legend an..."
@@ -4269,8 +4269,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Graphs"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (8 ACs)",
       "solves": 8,
       "accuracy": 26.7,
       "notes": "Bob has created $N$ convex polygons on a $2-D$ plane, which are numbered from $1$ to $N$. He wants Alice to pick a maximum subset of these polygons such that no two polygons, $i, j..."
@@ -4291,8 +4291,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Data Structures"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 10.5,
       "notes": "You are given a simple polygon (that is, its edges don't intersect with each other, apart from touching at the vertices) with $n$ vertices. The vertices are numbered, in clockwise ..."
@@ -4315,9 +4315,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive"
       ],
       "cfRating": 1800,
-      "ratingSource": "CodeChef Rating (2050) → CF",
+      "ratingSource": "CF IRT + CC 2050 (35 ACs)",
       "solves": 35,
-      "accuracy": 36.0,
+      "accuracy": 36,
       "notes": "You are given $n$ intervals on the $X$ axis. Each interval $i$ is specified by its ends $[L_i, R_i]$. You want to color each interval either blue or yellow. After coloring all the ..."
     },
     {
@@ -4338,8 +4338,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Constructive"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CodeChef Rating (1520) → CF",
+      "cfRating": 1200,
+      "ratingSource": "CF IRT + CC 1520 (208 ACs)",
       "solves": 208,
       "accuracy": 31.6,
       "notes": "You are teaching students to generate strings consisting of _unique_ lowercase latin characters (a-z). You give an example reference string $s$ to the students. You notice that you..."
@@ -4362,8 +4362,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Ad-Hoc"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CodeChef Rating (2510) → CF",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT + CC 2510 (19 ACs)",
       "solves": 19,
       "accuracy": 26.4,
       "notes": "Suppose that we have a rooted tree $T$ with vertices $1, \\ldots, n$. We construct an undirected ancestor graph $G$ of $T$ with the same set of vertices. A pair of distinct vertices..."
@@ -4386,9 +4386,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 2500,
-      "ratingSource": "CodeChef Rating (2690) → CF",
+      "ratingSource": "CC 2690 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "A **mobile** is a rooted tree with weighted leaves that satisfies the following property: each non-leaf vertex $v$ has exactly two children $L(v)$ and $R(v)$, and the total weight ..."
     },
     {
@@ -4409,8 +4409,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Number Theory"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 15.2,
       "notes": "Alexey is buying a new apartment! To pay for it, he is going to take one or more loans. There are $n$ banks in the city. The $i$-th bank offers loans up to $s_i$ rupees with a dail..."
@@ -4433,8 +4433,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Prefix Sums"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 7.7,
       "notes": "Consider a permutation $P = (p_1, p_2, ..., p_n)$ of numbers $\\{1, 2, ... , n\\}$. Let us construct a graph $G(P)$ with $n$ vertices as follows: if $i, j \\in \\{1, ..., n\\}$ and $i A..."
@@ -4457,10 +4457,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "SCC / 2-SAT"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "A **weighted directed graph** consists of a set $V$ of **vertices** and a collection $E$ of **edges**. Each edge $e \\in E$ is an ordered triple $e = (x, y, w)$ where $x \\in V$ and ..."
     },
     {
@@ -4479,10 +4479,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Matrix / Grid"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "My ant used to live in Paris. But now, he lives in La La Land, because of lower rents. There's only one disadvantage in living there: traveling in La La Land is a nightmare. La La ..."
     },
     {
@@ -4502,8 +4502,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "DP"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CodeChef Rating (1940) → CF",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT + CC 1940 (43 ACs)",
       "solves": 43,
       "accuracy": 12.1,
       "notes": "There are two friends Alice and Bob. They have a packet of $n$ candies. They want to split the candies between them, and to do so, they kept them all in a single line. The $i^{\\tex..."
@@ -4526,8 +4526,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "DP"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 10.5,
       "notes": "Chef's father has bought three cakes for him, his brother and sister. Unfortunately, one of the cakes is larger than the other two and so they need to decide who the lucky person i..."
@@ -4549,10 +4549,10 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Binary Search"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (60 ACs)",
       "solves": 60,
-      "accuracy": 25.0,
+      "accuracy": 25,
       "notes": "You are given $N$ and there exists an array of $N$ items, which only the Chef knows. The i-th item of the array will have a weight ($W_i$) and a profit ($P_i$) value associated wit..."
     },
     {
@@ -4571,8 +4571,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Flows / Min-Cut",
         "Graphs"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 18.2,
       "notes": "There are $n$ friends. The $i^{\\text{th}}$ friend has $A_i$ coins. You are also given an integer $R$ Define a transaction as transfer of one coin from one friend to another. They c..."
@@ -4595,10 +4595,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are writing in your favourite editor starting with a blank editor. In each operation you can either type a binary digit (i.e a $0$ or $1$) or type backspace which removes the r..."
     },
     {
@@ -4620,7 +4620,7 @@ window.ICPC_ARCHIVE_DATA = {
         "DP"
       ],
       "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": 30.2,
       "notes": "Chefland consists of $n$ cities numbered $1$, $2$, $\\ldots n$. The cities numbered $1$, $2$, $\\ldots k$ are special cities. For each unordered pair $i, j$, there exists a bidirecti..."
@@ -4642,8 +4642,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (38 ACs)",
       "solves": 38,
       "accuracy": 26.9,
       "notes": "A balanced parenthesis string is defined as follows: - The empty string is balanced - If P is balanced, (P) is also - If P and Q are balanced, PQ is also balanced You are given two..."
@@ -4665,10 +4665,10 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Graphs"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given a directed graph with $n$ vertices and $m$ edges. A walk is defined as a sequence of vertices, such that there is an edge from every vertex in the walk to the next ve..."
     },
     {
@@ -4689,8 +4689,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Game Theory"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (43 ACs)",
       "solves": 43,
       "accuracy": 37.2,
       "notes": "You are given a tree with $n$ vertices numbered $1, 2, \\ldots, n$. There are two players Alice and Bob who play a game on this tree, taking turns alternatively. Alice starts. In th..."
@@ -4712,10 +4712,10 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Implementation"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (99 ACs)",
       "solves": 99,
-      "accuracy": 39.0,
+      "accuracy": 39,
       "notes": "The mayor of Townsville City wants to build a telephone network in the city. The city is represented as a square grid of size $N$ x $N$. Rows and columns of the grid are numbered f..."
     },
     {
@@ -4736,8 +4736,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Math"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (70 ACs)",
       "solves": 70,
       "accuracy": 46.5,
       "notes": "You are given a convex polygon $P$ with vertices $P_0, P_1, \\ldots, P_{n-1}$, each having integer coordinates. On each edge $P_{i} P_{(i+1) \\% n}$ of the polygon, choose a point $R..."
@@ -4758,8 +4758,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Prefix Sums",
         "Data Structures"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Mirror (127 ACs)",
       "solves": 127,
       "accuracy": 18.5,
       "notes": "You are given a sequence $a$ and its first $n$ elements. The $i$-th element of the sequence, where $i > n$ is generated by the following formula. The $i$-th element $i > n$ would b..."
@@ -4780,8 +4780,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (305 ACs)",
       "solves": 305,
       "accuracy": 51.3,
       "notes": "There are two robots, one belonging to Alice, and the other to Bob. These robots are currently standing in a lane. You are given this information by a string $s$, whose characters ..."
@@ -4804,8 +4804,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (25 ACs)",
       "solves": 25,
       "accuracy": 9.6,
       "notes": "You are given two integer sequences $A_1, A_2, \\ldots, A_N$ and $B_1, B_2, \\ldots, B_M$. For any two sequences $U_1, U_2, \\ldots, U_p$ and $V_1, V_2, \\ldots, V_q$, we define $$Scor..."
@@ -4826,8 +4826,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Geometry"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 33.3,
       "notes": "Let’s define a function score: $$Score(p[1...m], q[1...m]) = \\sum_{i = 1}^{m} (m - i + 1) * p[i] + q[i]$$ Let’s define Beauty of an array: $$Beauty(p[1...n], q[1...n]) = max_{1 \\le..."
@@ -4850,8 +4850,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Math"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (7 ACs)",
       "solves": 7,
       "accuracy": 8.4,
       "notes": "We have a graph with $N$ nodes (numbered $1$ through $N$). For each valid $u$ and $v$, there is an undirected edge between nodes $u$ and $v$ if $v$ is a prime divisor of $u$ or $u$..."
@@ -4873,8 +4873,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Math"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1100,
+      "ratingSource": "CF IRT Mirror (56 ACs)",
       "solves": 56,
       "accuracy": 17.1,
       "notes": "You are given two integers $l$ and $r$. You have to choose $k$ **real** numbers in the interval $[ l, r ]$ uniform randomly. What is the expected count of distinct numbers chosen b..."
@@ -4896,10 +4896,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Offline Queries"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "In a city called *Nick's Landing*, there are $N$ people (numbered $1$ through $N$). For each valid $i$, the $i$-th person has beauty $B_i$ and politeness $P_i$; no two people are e..."
     },
     {
@@ -4920,9 +4920,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 2100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
-      "accuracy": 50.0,
+      "accuracy": 50,
       "notes": "You are given $K$ different colors of beads. A bead of the $i$-th color has a weight $w_i$. You have infinitely many beads of each color. All the beads of the same color have the s..."
     },
     {
@@ -4943,8 +4943,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Math"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 46.1,
       "notes": "This year $p$ footballers and $q$ cricketers have been invited to participate in IPL (Indian Programming League) as guests. You have to accommodate them in $r$ rooms such that- - N..."
@@ -4965,9 +4965,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given two line segments $\\mathsf{AB}$ and $\\mathsf{CD}$ in $N$-dimensional space. Find the minimum distance between them, i.e. the minimum distance $\\mathsf{|PQ|}$ over all..."
     },
     {
@@ -4986,8 +4986,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bitwise / XOR"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 83.3,
       "notes": "You are given a weighted undirected graph consisting of $n$ nodes and $m$ edges. The nodes are numbered from $1$ to $n$. The graph does not contain any multiple edges or self loops..."
@@ -5011,7 +5011,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings"
       ],
       "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 26.3,
       "notes": "You are given a string $S$ of length $n$ and an integer $K$. We will define $F(L)$ here. Let's choose $K$ random sub-strings of length $L$ from $S$. Then $F(L)$ equals the probabil..."
@@ -5033,7 +5033,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (106 ACs)",
       "solves": 106,
       "accuracy": 49.3,
       "notes": "There are $n$ red balls kept on the positive $X$ axis, and $m$ blue balls kept on the positive $Y$ axis. You are given the positions of the balls. For each $i$ from $1$ to $n$, the..."
@@ -5053,8 +5053,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Constructive"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 22.2,
       "notes": "If you are not familiar with graph theory terminology, please visit the end of the problem to see definitions. You are in the graph construction business. A client of yours has ask..."
@@ -5076,10 +5076,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Sorting"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
-      "accuracy": 10.0,
+      "accuracy": 10,
       "notes": "You are given $n$ sets $S_1, S_2, \\ldots, S_n$. For each $i$, you want to choose $x_i \\in S_i$, such that the variance of the multiset $\\{x_1, x_2, \\ldots, x_n\\}$ is minimized. The..."
     },
     {
@@ -5100,7 +5100,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive"
       ],
       "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 9.8,
       "notes": "There is an array $A$ of length $10^5$, consisting of zeroes and ones. You can ask queries about subarray sums. On a query $1 \\leq l \\leq r \\leq 10^5$, you get the sum $A_l + A_{l ..."
@@ -5121,10 +5121,10 @@ window.ICPC_ARCHIVE_DATA = {
         "FFT / NTT",
         "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
-      "accuracy": 28.0,
+      "accuracy": 28,
       "notes": "It's Alan's birthday. He is looking for balloons to decorate his house. He visits a shop which has many coloured balloons numbered $1$ to $n$ arranged in a row. The colour of each ..."
     },
     {
@@ -5144,8 +5144,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (45 ACs)",
       "solves": 45,
       "accuracy": 38.5,
       "notes": "You are teaching a class of $N$ students. Today, during the morning prayer, all the students are standing in a line. You are given a string $s$ with length $N$; for each valid $i$,..."
@@ -5165,8 +5165,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (139 ACs)",
       "solves": 139,
       "accuracy": 33.7,
       "notes": "Chefland has all the cities on a straight line. There are $N$ cities in Chefland numbered $1$ to $N$. City $i$ is located at coordinate $x_i$ on the x-axis. Guru wants to travel fr..."
@@ -5188,8 +5188,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Math"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 33.3,
       "notes": "$N$ line segments (numbered $1$ through $N$) are placed on the $2D$-plane. For each valid $i$, the $i$-th segment starts at $\\vec{A_i} = (x_i, y_i)$ and ends at $\\vec{B_i} = (X_i, ..."
@@ -5212,9 +5212,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Hashing"
       ],
       "cfRating": 2400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
-      "accuracy": 20.0,
+      "accuracy": 20,
       "notes": "You are given a string $T$ and $n$ (not necessarily distinct) strings $S_1, S_2, \\ldots, S_n$. What is the maximum length of a substring of $T$ that can be formed by choosing some ..."
     },
     {
@@ -5236,9 +5236,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive"
       ],
       "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (102 ACs)",
       "solves": 102,
-      "accuracy": 42.0,
+      "accuracy": 42,
       "notes": "You are given an array $A$. The diversity of the array $A$ is defined as number of pairs $i, j, i All submissions for this problem are available."
     },
     {
@@ -5258,7 +5258,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (69 ACs)",
       "solves": 69,
       "accuracy": 43.7,
       "notes": "Our Chef who was a renouned mathematician has recently got into diamonds' business. She has accidentally misplaced $Q$ diamonds into a jar which already had $N$ chocolates. She the..."
@@ -5279,7 +5279,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (28 ACs)",
       "solves": 28,
       "accuracy": 36.4,
       "notes": "You are given $N$ events for your events-pipeline that writes the events in your system to various tables, depending on the event. Each event has two parameters, the index of the t..."
@@ -5303,7 +5303,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (2320 ACs)",
       "solves": 2320,
       "accuracy": 38.5,
       "notes": "You've built some robots and placed them on an one dimensional grid with $n$ cells. Their arrangement is given by a string $s$ of length $n$. Each character of the string is either..."
@@ -5324,8 +5324,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Prelim (2 ACs)",
       "solves": 2,
       "accuracy": 0.3,
       "notes": "Robert Angier and his assistant are back in town for another magic trick (nothing as fancy as “The Transported Man”, but it’s still good). **The Setup**: The audience is shown two ..."
@@ -5347,8 +5347,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Prelim (4 ACs)",
       "solves": 4,
       "accuracy": 2.6,
       "notes": "In this problem, we study about Range Graphs - a special family of bipartite graphs. A bipartite graph with $n$ vertices on the left part (numbered from 1 to $n$) and $m$ on the ri..."
@@ -5370,8 +5370,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Game Theory"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Prelim (291 ACs)",
       "solves": 291,
       "accuracy": 2.7,
       "notes": "You are playing a game called the Reduction Game. This game is played on an array $a$ with $n$ integers. You also have another integer $k$ with you. The following operation will be..."
@@ -5394,8 +5394,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Constructive"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Prelim (23 ACs)",
       "solves": 23,
       "accuracy": 8.1,
       "notes": "You are given a set of $n$ words, each of length 4. All characters are uppercase English alphabets. You have to construct a 4x4 grid of letters such that each of the $n$ words appe..."
@@ -5416,10 +5416,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Implementation"
       ],
-      "cfRating": 1000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (91 ACs)",
       "solves": 91,
-      "accuracy": 9.0,
+      "accuracy": 9,
       "notes": "It's year 2018 and it's Christmas time! Before going for vacations, students of Hogwarts School of Witchcraft and Wizardry had their end semester exams. $N$ students attended the s..."
     },
     {
@@ -5438,8 +5438,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Math"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (38 ACs)",
       "solves": 38,
       "accuracy": 5.2,
       "notes": "Civil war is brewing in the kingdom of NaturalLand again, and this time, the rebels have adopted guerilla warfare. There are $N$ rebel soldiers and they are represented by the numb..."
@@ -5461,10 +5461,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "DP"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given an undirected graph $G$ with $N$ vertices and $M$ edges. The vertices are numbered from 1 to $N$. Each edge has associated with it, a character (a lowercase english a..."
     },
     {
@@ -5483,8 +5483,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (380 ACs)",
       "solves": 380,
       "accuracy": 62.6,
       "notes": "Estimating the difficulty of cakewalk problem is a hard task. Our Chef Hasan has prepared a problem which he thinks is a cakewalk level problem. There are 100 participants in the c..."
@@ -5504,8 +5504,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DP"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 11.1,
       "notes": "A balanced parenthesis string is defined as follows: - The empty string is balanced - If `P` is balanced, `(P)` is also balanced - If `P` and `Q` are balanced `PQ` is also balanced..."
@@ -5527,8 +5527,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 28.6,
       "notes": "Hermione, Harry and Ron are at the entrance of the locked door in the flying key room. Ofcourse, they try the age old spell \"Alohomora\" but the door won't open. To open the door th..."
@@ -5549,10 +5549,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees",
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Evil aliens from Alpha Centauri are planning to invade the Earth. They thought of invading New York City first, but that is a pretty popular target, and their colleagues from Proxi..."
     },
     {
@@ -5571,10 +5571,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Graphs"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "The king of Berland wants to revise his road system. Again. This time the kingdom of Berland consists of $n$ cities and $m$ one-way roads. The cities are numbered from 1 to $n$. Ea..."
     },
     {
@@ -5593,8 +5593,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Sorting"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 8.6,
       "notes": "Max is an avid sauna visitor. Today he's chilling in the sauna with $n$ friends. Max knows that each friend is going to visit the steam room exactly once, and the $i$-th friend is ..."
@@ -5615,10 +5615,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Geometry"
       ],
-      "cfRating": 2600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Squarectiland is a 2 dimensional plane which can be assumed to infinitely extend in all directions. There is a universal Cartesian coordinate system in Squarectiland, and thus each..."
     },
     {
@@ -5637,10 +5637,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Interactive",
         "Binary Search"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "There are $N$ kids labeled $1$, $2$, ..., $N$ sitting in a circle such that $1$ and $N$ are adjacent to each other. $i^{th}$ kid has $A_i$ chocolates with him. Also, kids sitting a..."
     },
     {
@@ -5659,8 +5659,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 33.3,
       "notes": "You are playing a game called _Martingale_. The rules of the game are as follows: ``` 1. At the beginning of the game, you are given $N$ as input. 2. Set $V = N$, and set $X = 1$ 3..."
@@ -5680,8 +5680,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 30.3,
       "notes": "You are scheduling a phone call with a friend who lives in another timezone. You are located in timezone $0$, and your friend is located in timezone $T$ $(0 \\leq T All submissions ..."
@@ -5703,8 +5703,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (14 ACs)",
       "solves": 14,
       "accuracy": 19.4,
       "notes": "Alice and Bob love playing games, and this time they are playing with an array of $N$ integers. They take turns alternatively, with Alice having the first turn. In a player's turn ..."
@@ -5724,8 +5724,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DP"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (85 ACs)",
       "solves": 85,
       "accuracy": 41.1,
       "notes": "You are given an array $a$ of length $n$. A subsequence of this array is valid, if it satisfies these two conditions: - There shouldn't be any two even numbers within a distance of..."
@@ -5748,8 +5748,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Trees"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 22.2,
       "notes": "The Fibonacci numbers is the series of numbers: 1, 1, 2, 3, 5, 8, 13, 21, 34, ... The next number is found by adding up the two numbers before it. A fibonacci polygon is polygon wh..."
@@ -5772,8 +5772,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Strings"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 35.7,
       "notes": "You are given a list of $n$ points $p_0, p_1, ..., p_{n-1}$ in convex position (ie. all of the points are vertices of their convex hull), such that no three points are collinear an..."
@@ -5794,8 +5794,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (389 ACs)",
       "solves": 389,
       "accuracy": 57.7,
       "notes": "Recently the company Life Ltd created a new logo for themselves. You are asked to test the design of the logo. The logo is a 3 * 3 square grid with 9 cells. Each cell contains some..."
@@ -5816,9 +5816,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (24 ACs)",
       "solves": 24,
-      "accuracy": 32.0,
+      "accuracy": 32,
       "notes": "You are in the future. It's the time of autonomous cars. Switching lanes is a pretty difficult task for autonomous cars, and you have the logs from an experiment you had run with t..."
     },
     {
@@ -5839,8 +5839,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Graphs"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (41 ACs)",
       "solves": 41,
       "accuracy": 56.8,
       "notes": "Chef found a rooted tree with $N$ nodes. The nodes are labelled from $1$ to $N$. Node with label $1$ was marked as the root. $R$ is the adjacency list representing the tree, which ..."
@@ -5861,8 +5861,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bitwise / XOR"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (20 ACs)",
       "solves": 20,
       "accuracy": 47.6,
       "notes": "The country of Siruseri has $A*B$ districts. You want to create $A$ states from these districts, such that each state has exactly $B$ districts, and each district is part of exactl..."
@@ -5883,8 +5883,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Math"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (95 ACs)",
       "solves": 95,
       "accuracy": 38.8,
       "notes": "Nature photographing may be fun for tourists, but it is one of the most complicated things for photographers. To capture all the facets of a bird, you might need more than one came..."
@@ -5904,8 +5904,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Strings"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (36 ACs)",
       "solves": 36,
       "accuracy": 17.1,
       "notes": "You are given three strings $A, B, C$. You want to find a string $Z$ (possibly empty) such that the string $A + Z + B$ contains $C$ as a substring. Find out the smallest possible l..."
@@ -5927,8 +5927,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Modular Arithmetic",
         "Math"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (73 ACs)",
       "solves": 73,
       "accuracy": 8.7,
       "notes": "You are given two positive integers $x, y$. Find the smallest positive integer $z$ such that $z$ contains $x$ as a prefix (in base 10) and $z$ is divisible by $y$. If the smallest ..."
@@ -5951,10 +5951,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Segment Tree",
         "DFS / BFS"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 10.0,
+      "accuracy": 10,
       "notes": "There is a tree with $N$ nodes, numbered from 1 to $N$. The tree is rooted at node 1. The tree represents the structure of a big mafia syndicate, and each node represents a crimina..."
     },
     {
@@ -5975,8 +5975,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Math"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (36 ACs)",
       "solves": 36,
       "accuracy": 52.2,
       "notes": "You are given two squares A and B. The square A has a side length of $a$ and B has a side length of $b$. The left-bottom point of square A is at $(0, 0)$ and the top-right at $(a, ..."
@@ -5997,8 +5997,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Math"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (61 ACs)",
       "solves": 61,
       "accuracy": 38.4,
       "notes": "A positive integer $n$ is said to be periodic if satisfies the following property: Take the binary representation of $n$ without leading zeros. Then create an array which contains ..."
@@ -6022,9 +6022,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 2500,
-      "ratingSource": "CodeChef Rating (2690) → CF",
+      "ratingSource": "CC 2690 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given two integers, $n$ and $m$. You want to make $m$ equal to $0$. You decide to keep repeating the following operation until $m$ becomes $0$ : - Choose an integer $r$, un..."
     },
     {
@@ -6043,10 +6043,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Constructive"
       ],
-      "cfRating": 1000,
-      "ratingSource": "CodeChef Rating (1180) → CF",
+      "cfRating": 800,
+      "ratingSource": "CC 1180 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Two sisters, A and B, play the piano every day. During the day, they can play in any order. That is, A might play first and then B, or it could be B first and then A. But each one ..."
     },
     {
@@ -6066,8 +6066,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Constructive"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (15 ACs)",
       "solves": 15,
       "accuracy": 38.5,
       "notes": "There are two players $P_1$, $P_2$ playing a game on an array $A$ which has $n$ positive integers: $A_1, A_2, \\ldots, A_n$. Both the players takes turns alternatively, and $P_1$ go..."
@@ -6090,10 +6090,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Constructive"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (27 ACs)",
       "solves": 27,
-      "accuracy": 25.0,
+      "accuracy": 25,
       "notes": "Chef has devised a new algorithm which works as follows. It takes an array $a$ with $n$ integers ($a_0, a_1, \\ldots, a_{n-1}$), and returns another array $b$. pseudo_sort($a$): - A..."
     },
     {
@@ -6114,8 +6114,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Two Pointers"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (153 ACs)",
       "solves": 153,
       "accuracy": 54.9,
       "notes": "You are given an array with $N$ integers: $A[1], A[2], \\ldots, A[N]$ (where $N$ is even). You are allowed to permute the elements however you want. Say, after permuting the element..."
@@ -6138,8 +6138,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 17.6,
       "notes": "You are given a sequence $A$ of $N$ integers: $(A_1, A_2, \\ldots, A_N)$. From this sequence, you create another sequence of size $N$: $B = (B_1, B_2, \\ldots, B_N)$, where $B_i = 2^..."
@@ -6161,8 +6161,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Math"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 9.1,
       "notes": "In 1970, John Conway created a cellular automaton, the Game of Life. In this problem we will consider a modified version of the Game of Life called VastoLorde's Game of Life, and w..."
@@ -6182,8 +6182,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 28.6,
       "notes": "You are given an integer $k$. You want to choose $n$ points on the plane and join some pairs of those points with line segments (let us call them edges), such that : - $n \\lt 510$ ..."
@@ -6206,8 +6206,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Data Structures"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (12 ACs)",
       "solves": 12,
       "accuracy": 34.2,
       "notes": "You are given an undirected graph with $n$ nodes and $m$ edges. The nodes are numbered from 1 to $n$. Each edge $e$ of the graph has two integers associated with it, cost($c_e$) an..."
@@ -6229,8 +6229,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Geometry"
       ],
-      "cfRating": 2400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 28.6,
       "notes": "In CSE courses we frequently cite the Tower of Hanoi problem to make the concept of recursive procedures clear. In an ordinary Tower of Hanoi problem there are three pegs $S_1, S_2..."
@@ -6253,8 +6253,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Implementation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (53 ACs)",
       "solves": 53,
       "accuracy": 62.4,
       "notes": "Naruto has become the seventh Hokage of Konoha. He is now devoted to making Konoha a developed city. In order to do so, he is going to establish some city centers and connect them ..."
@@ -6274,8 +6274,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Binary Search"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (85 ACs)",
       "solves": 85,
       "accuracy": 37.9,
       "notes": "A straight river $R$ is flowing nearby. Your house $H$ is located on the same side of river as your piece of land $L$ where you would like to supply a bucket of water taken from th..."
@@ -6297,9 +6297,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (20 ACs)",
       "solves": 20,
-      "accuracy": 42.0,
+      "accuracy": 42,
       "notes": "On a snowy afternoon, your friend Ajay came to your house with a large pile of snowballs. You both were bored and it was freezing outside. So, you two decided to play a game. Suppo..."
     },
     {
@@ -6319,10 +6319,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Constructive"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CodeChef Rating (1720) → CF",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT + CC 1720 (35 ACs)",
       "solves": 35,
-      "accuracy": 33.0,
+      "accuracy": 33,
       "notes": "There is a universal library, where there is a big waiting room with seating capacity for maximum $m$ people, each of whom completes reading $n$ books sequentially. Reading each bo..."
     },
     {
@@ -6342,8 +6342,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation",
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 8.8,
       "notes": "Perhaps you know about the famous Josephus problem where some hapless people are standing in a circle waiting to be executed. Here, our problem is a little bit different in which c..."
@@ -6366,7 +6366,7 @@ window.ICPC_ARCHIVE_DATA = {
         "DP"
       ],
       "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 14.3,
       "notes": "Little Sajal went to school and learned how to calculate score of an integer. Score of an integer is defined as the sum of absolute value of difference of all pair of digits in thi..."
@@ -6389,8 +6389,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Data Structures"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (10 ACs)",
       "solves": 10,
       "accuracy": 19.6,
       "notes": "You are given an undirected graph $G$ with $N$ nodes and $M$ edges. Each edge $e$ has a color $c_e$. Define the cost of a path as the number of times the edge color changes. Formal..."
@@ -6413,8 +6413,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 27.3,
       "notes": "You are given a matrix $A$ having $N$ rows and $M$ columns. You are also given an integer $K$. Initially all rows and columns are unprocessed. You initialize a variable `ans` to be..."
@@ -6437,8 +6437,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 16.7,
       "notes": "Chef has a rectangular field of dimensions $N \\times M$ which contains grass all over it. $(0,0)$ is made the bottom left corner of the field. $(N, M)$ is made the top right corner..."
@@ -6459,8 +6459,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Probability & EV"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (34 ACs)",
       "solves": 34,
       "accuracy": 18.5,
       "notes": "Kajaria has an empty bag and 2 types of tiles - tiles of type $1$ have the number $X$ written and those of type $2$ have the number $Y$ written on them. He has an infinite supply o..."
@@ -6480,10 +6480,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "CodeChef Rating (1080) → CF",
+      "cfRating": 800,
+      "ratingSource": "CC 1080 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You have a stack which is initially empty. You receive instructions of the form 1 or 0. 1 denotes that you have to push in an element, and 0 denotes that you have to pop out an ele..."
     },
     {
@@ -6504,8 +6504,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Prefix Sums"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Prelim (268 ACs)",
       "solves": 268,
       "accuracy": 7.4,
       "notes": "You have two arrays A and B , each containing N integers. Elements of array B cannot be modified. You may perform an arbitrary number of operations (including zero number of operat..."
@@ -6527,8 +6527,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Constructive"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1100,
+      "ratingSource": "CF IRT Prelim (1400 ACs)",
       "solves": 1400,
       "accuracy": 26.5,
       "notes": "Given two integers N and σ , find any array a with length N such that the standard deviation of the elements of the array is equal to σ . The standard deviation is given by the fol..."
@@ -6550,7 +6550,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (2477 ACs)",
       "solves": 2477,
       "accuracy": 36.5,
       "notes": "In ACM-ICPC contests, there are usually three people in a team. For each person in the team, you know their scores in three skills - hard work, intelligence and persistence. You wa..."
@@ -6574,7 +6574,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Hashing"
       ],
       "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (21 ACs)",
       "solves": 21,
       "accuracy": 5.7,
       "notes": "There are two trees; tree 1 has N 1 nodes which are numbered from 1 to N 1 , and tree 2 has N 2 nodes which are numbered from 1 to N 2 . Each tree is rooted at its node 1. You shou..."
@@ -6595,8 +6595,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Prelim (607 ACs)",
       "solves": 607,
       "accuracy": 31.4,
       "notes": "Mr. X has come up with a new string compression algorithm. Consider a string of length N which contains up to K distinct characters. The compression algorithm works as follows: Rep..."
@@ -6617,10 +6617,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Graphs"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "A city consists of n junctions that are connected by m bidirectional roads. The junctions are numbered from 1 to n . It is known that each junction has at least two roads incident ..."
     },
     {
@@ -6639,8 +6639,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Graphs"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 14.3,
       "notes": "Young Alex was playing alone on the upper floor of his family house when he accidentally found a dusty magic board set in some old and rusty chest. The board is a rectangle of size..."
@@ -6663,10 +6663,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Graphs"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "The city of Drais once was a capital of bicycle races. The city contained several junctions. Some pairs of junctions are directly connected by a bidirectional road which does not p..."
     },
     {
@@ -6684,10 +6684,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Andy got a box of candies for Christmas. In fact, he discovered that the box contained several identical smaller boxes, and they could contain even smaller boxes, and so on. Formal..."
     },
     {
@@ -6707,10 +6707,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Geometry"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Famous company Strange Puzzles Inc. has designed a brand new series of puzzles aimed at students who are fond of competitive programming. In this problem we are going to consider o..."
     },
     {
@@ -6730,10 +6730,10 @@ window.ICPC_ARCHIVE_DATA = {
         "DAG / Topo Sort",
         "Binary Search"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
-      "accuracy": 25.0,
+      "accuracy": 25,
       "notes": "AMRExchange is the latest cryptocurrency exchange that has become very popular among cryptocurrency traders. On AMRExchange, there are N cryptocurrencies - let us denote the i th c..."
     },
     {
@@ -6753,8 +6753,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Number Theory"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (23 ACs)",
       "solves": 23,
       "accuracy": 32.9,
       "notes": "f(x) and g(x) are two quadratic polynomials: f(x) = A x 2 + B x + C g(x) = D x 2 + E x + F It is guaranteed that f(x) and g(x) do not intersect. That is, there is no real number r,..."
@@ -6775,8 +6775,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Ad-Hoc"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (20 ACs)",
       "solves": 20,
       "accuracy": 13.1,
       "notes": "Balaji is a great person to hang out with. He tells really amazing jokes, though sometimes he also slips some very boring ones in between. Today, he told N jokes to Arjun. We have ..."
@@ -6798,10 +6798,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Geometry"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given a simple (not self-intersecting polygon, without holes) polygon P with N vertices. You have to find 500 pairs of vertices such that the line segments joining these tw..."
     },
     {
@@ -6820,8 +6820,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (97 ACs)",
       "solves": 97,
       "accuracy": 50.5,
       "notes": "Coders/programmers are the backbone of the new age society (though whether they themselves have a strong back bone is debatable :P). As some wise man said, a task stops being fun w..."
@@ -6845,9 +6845,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Dhinwaji is an acclaimed poet and likes to play with words and letters. He has bought some stickers where each sticker has a lower case english letter (a-z). The letters are indexe..."
     },
     {
@@ -6866,8 +6866,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Binary Search"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (21 ACs)",
       "solves": 21,
       "accuracy": 12.2,
       "notes": "There is an array of length N consisting of non-negative integers. The array is sorted in non-decreasing order. Each number in the array appears exactly K times, except one element..."
@@ -6890,10 +6890,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Coordinate Compression",
         "Data Structures"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (8 ACs)",
       "solves": 8,
-      "accuracy": 32.0,
+      "accuracy": 32,
       "notes": "The Chef has come to a forest. He sees N trees in a line. He wants to tie a rope from the top of one tree to the top of another. To successfully tie this rope, he needs to cut the ..."
     },
     {
@@ -6913,8 +6913,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Graphs"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (11 ACs)",
       "solves": 11,
       "accuracy": 22.2,
       "notes": "You are given a tree with $N$ vertices. The vertices are numbered from $1$ to $N$. Some of the vertices are colored black and some are colored red. Also, some vertices can be uncol..."
@@ -6936,8 +6936,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Math"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (50 ACs)",
       "solves": 50,
       "accuracy": 26.8,
       "notes": "You are given n non-negative integers x 1 , x 2 , ..., x n . You are also given a positive integer E . You have to find n non-negative real numbers p 1 , p 2 , ..., p n such that p..."
@@ -6959,8 +6959,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Matrix / Grid",
         "Math"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 42.9,
       "notes": "Codie is a super intelligent bird stuck inside a flappy bird simulation. The game is simple: if the position of the bird is denoted by $(x, y)$, then the bird can move in the follo..."
@@ -6981,10 +6981,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Sweep Line"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (10 ACs)",
       "solves": 10,
-      "accuracy": 44.0,
+      "accuracy": 44,
       "notes": "There is an equilateral triangle ABC with side length 2*a . The coordinates of the triangle's vertices are A = (-a, 0) , B = (a, 0) and C = (0, sqrt(3) * a) . Next, there are three..."
     },
     {
@@ -7005,8 +7005,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Data Structures"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (29 ACs)",
       "solves": 29,
       "accuracy": 76.3,
       "notes": "Zotlin is an object-oriented programming language that provides features such as Classes and Functions . Zotlin also has the following features: A function with the same name and s..."
@@ -7028,8 +7028,8 @@ window.ICPC_ARCHIVE_DATA = {
         "SCC / 2-SAT",
         "Data Structures"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 16.4,
       "notes": "You are given an undirected graph G = (V, E) containing N nodes and M edges. The nodes are numbered from 1 to N . A subset C of V is a vertex cover if for every edge ( u , v ) ∈ E ..."
@@ -7049,8 +7049,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Observation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (201 ACs)",
       "solves": 201,
       "accuracy": 71.7,
       "notes": "Chef is a really nice and respectful person, in sharp contrast to his little brother, who is a very nasty and disrespectful person. Chef always sends messages to his friends in all..."
@@ -7072,8 +7072,8 @@ window.ICPC_ARCHIVE_DATA = {
         "FFT / NTT",
         "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 57.1,
       "notes": "Everyone has heard of binary search trees or BSTs. A BST is a rooted tree, such that the root has atmost two children. The subtree rooted at each of root's children should be valid..."
@@ -7095,8 +7095,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Data Structures"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Mirror (92 ACs)",
       "solves": 92,
       "accuracy": 33.5,
       "notes": "You are given n strings s 1 , s 2 , ..., s n . Each of these strings consists only of letters 'a' and 'b', and the length of each string can be at most 2. In other words, the only ..."
@@ -7119,8 +7119,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": 11.8,
       "notes": "Chef has come to a 2 dimensional garden in which there are N points. Each point has coordinates (x, y) , where x can either be 1 or 2 or 3 . Chef will now choose every triplet of t..."
@@ -7143,8 +7143,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Graphs"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (8 ACs)",
       "solves": 8,
       "accuracy": 15.7,
       "notes": "You have a rooted tree with N nodes which are numbered from 1 to N . It is rooted at node 1. Each node has a value associated with it, which is 0 initially. The distance between tw..."
@@ -7165,8 +7165,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Constructive"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Mirror (101 ACs)",
       "solves": 101,
       "accuracy": 27.7,
       "notes": "Chef hates unoptimized codes and people who write such codes. One fine day he decided to look through the kitchen's codebase and found a function whose pseudo-code is given here: i..."
@@ -7186,8 +7186,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Implementation"
       ],
-      "cfRating": 1000,
-      "ratingSource": "CodeChef Rating (1220) → CF",
+      "cfRating": 800,
+      "ratingSource": "CF IRT + CC 1220 (198 ACs)",
       "solves": 198,
       "accuracy": 56.9,
       "notes": "Chef is organizing an exam for certifying algorithmic skills. The exam will consist of three levels: 1, 2 and 3, and will be organized at various cities numbered from 1 to 100. You..."
@@ -7208,8 +7208,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 30.8,
       "notes": "You are given a bag containing N balls, numbered from 1 to N , each having a given non-zero integral volume. The likelihood of a ball being taken out of the bag is directly proport..."
@@ -7229,10 +7229,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given a square with side length 2* L . The coordinates of its vertices are at (- L , - L ), ( L , - L ), ( L , L ) and (- L , L ). You are also given N disks (each disk is ..."
     },
     {
@@ -7252,8 +7252,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Geometry"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (42 ACs)",
       "solves": 42,
       "accuracy": 18.6,
       "notes": "There are three squares, each with side length a placed on the x-axis. The coordinates of centers of these squares are ( x 1 , a /2), ( x 2 , a /2) and ( x 3 , a /2) respectively. ..."
@@ -7275,8 +7275,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (13 ACs)",
       "solves": 13,
       "accuracy": 26.5,
       "notes": "You are given two right angled triangles. You are given their side lengths. The first triangle is ABC, where side AB is the hypotenuse. Length of AB is c , that of AC is b , and th..."
@@ -7297,8 +7297,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitmask DP",
         "DP"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 23.5,
       "notes": "Ranju has many currency notes in his wallet. There are notes of denominations 10, 20, 50, 100, 200, 500 , and 2000 rupees in his wallet right now, but the notes are all messed up. ..."
@@ -7321,10 +7321,10 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Graphs"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
-      "accuracy": 25.0,
+      "accuracy": 25,
       "notes": "This is a story of city Chef Land. The transport network of the city contains V intersections and E bidirectional roads. The intersections are numbered from 1 to V . Every intersec..."
     },
     {
@@ -7342,10 +7342,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Consider the 2-d plane which is white. You are given n semi-discs on it which are colored black. They are placed on the x - axis at various positions, in such a way that its center..."
     },
     {
@@ -7363,8 +7363,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (162 ACs)",
       "solves": 162,
       "accuracy": 69.9,
       "notes": "You are given a string s of length 8 consisting solely of '0's and '1's. Assume that the characters of the string are written in a circular fashion. You need to find the number of ..."
@@ -7387,8 +7387,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Binary Search"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (19 ACs)",
       "solves": 19,
       "accuracy": 9.4,
       "notes": "\"The Mean Absolute Difference is a measure of statistical dispersion equal to the average absolute difference of two independent values drawn from a probability distribution.\" - Wi..."
@@ -7409,8 +7409,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 20.8,
       "notes": "Taxis of Kharagpur are famous for making sharp turns. You are given the coordinates where a particular taxi was on a 2-D planes at N different moments: ( x 1 , y 1 ), ( x 2 , y 2 )..."
@@ -7432,8 +7432,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Implementation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (92 ACs)",
       "solves": 92,
       "accuracy": 35.4,
       "notes": "Neural nets are extremely popular in the Machine Learning domain. A neural net is composed of multiple layers. It has an input layer in which you input the parameter x (the input o..."
@@ -7454,8 +7454,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Sorting"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (8 ACs)",
       "solves": 8,
       "accuracy": 24.2,
       "notes": "You are given N horizontal segments each of length R . You are given the x-coordinates of their left end-points: the i-th segment has the left end point at x i . You can see that t..."
@@ -7478,8 +7478,8 @@ window.ICPC_ARCHIVE_DATA = {
         "MST",
         "Data Structures"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 16.4,
       "notes": "You are given an undirected weighted connected graph with N vertices numbered from 1 to N . Chef knows all the edges of the graph but will only reveal information if you give him s..."
@@ -7499,8 +7499,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Constructive"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (18 ACs)",
       "solves": 18,
       "accuracy": 29.5,
       "notes": "For a permutation P = (p 1 , p 2 , ..., p N ) of numbers [1, 2, ..., N ], we define the function f(P) = max(p 1 , p 2 ) + max(p 2 , p 3 ) + ... + max(p N -1 , p N ). You are given ..."
@@ -7522,8 +7522,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Number Theory"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 12.2,
       "notes": "You are playing a game with a robot. The game starts with two integers: A and M . The robot makes exactly one move in the entire game, and it does so at the very beginning - it wil..."
@@ -7546,8 +7546,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "LCA / Binary Lifting"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (8 ACs)",
       "solves": 8,
       "accuracy": 52.9,
       "notes": "Mr. X has given the Chef an undirected tree T with n nodes numbered from 1 to n . Each edge e i of the tree has a non-negative integer w i written on it. But the edge weights are h..."
@@ -7570,8 +7570,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Math"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (33 ACs)",
       "solves": 33,
       "accuracy": 16.2,
       "notes": "You will be given m strings. For each of those strings, you need to count the total number of appearances of that string as substrings in all possible strings of length n containin..."
@@ -7592,8 +7592,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 31.2,
       "notes": "A man in his death-bed told his lazy son that throughout his life he had worked very hard. With the money he saved he has bought gold. This gold is hidden in a forest which is repr..."
@@ -7616,8 +7616,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Prefix Sums",
         "Data Structures"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (23 ACs)",
       "solves": 23,
       "accuracy": 36.2,
       "notes": "At a shopping mall, every now and then, a naughty kid steals some chocolates from different chocolate shops and runs away. The guards in the shopping mall were unable to catch the ..."
@@ -7638,8 +7638,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Geometry"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (93 ACs)",
       "solves": 93,
       "accuracy": 30.7,
       "notes": "You are given an equilateral triangle ΔABC with the side BC being the base. Each side of the triangle is of length L . There are L-1 additional points on each of the sides dividing..."
@@ -7661,10 +7661,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation",
         "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
-      "accuracy": 25.0,
+      "accuracy": 25,
       "notes": "\"What's your password, Ranju?\" \"one two three four\" , Ranju said Do you think it's 1234 ? No, it's not. As it turns out that Ranju has made a riddle with his password. It's actuall..."
     },
     {
@@ -7684,8 +7684,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 22.2,
       "notes": "Hermione needs to solve a tough homework problem in Arithmancy class. Professor Vector was discussing trees for some time and now he gives the problem: Say, there are n + 1 nodes n..."
@@ -7705,8 +7705,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 33.3,
       "notes": "A king in a distant land wants to build a new palace for himself. There are some plots of land in the country. Some of them don't have any owner, some of the plots are owned by the..."
@@ -7727,9 +7727,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Value of an array is defined as the sum of the absolute differences between pairs of consecutive elements in the array. Formally, for a given array A = {A 1 , A 2 , A 3 , ... , A n..."
     },
     {
@@ -7747,10 +7747,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 20.0,
+      "accuracy": 20,
       "notes": "There are n people who call themselves friends . However, you can't trust people blindly these days! Not each of these people trusts all the other people. The good thing is, still ..."
     },
     {
@@ -7768,8 +7768,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (176 ACs)",
       "solves": 176,
       "accuracy": 29.7,
       "notes": "Everybody is worried about Rakesh as the boy does not have much knowledge about the real world. He can not go from one place to another on his own. It's high time he learned to exp..."
@@ -7790,8 +7790,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Binary Search"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 66.7,
       "notes": "The University of Geo Tech, Riga has a new doctoral student on the block who calls himself Raw Power. He has N meetings lined up today and wants to avoid them all. The i th meeting..."
@@ -7813,9 +7813,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (2595 ACs)",
       "solves": 2595,
-      "accuracy": 58.0,
+      "accuracy": 58,
       "notes": "Robot Bunny is lost. It wants to reach its home as soon as possible. Currently it is standing at coordinates (x 1 , y 1 ) in 2-D plane. Its home is at coordinates (x 2 , y 2 ) . Bu..."
     },
     {
@@ -7833,8 +7833,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1200,
+      "ratingSource": "CF IRT Prelim (1306 ACs)",
       "solves": 1306,
       "accuracy": 16.8,
       "notes": "An array a is called beautiful if for every pair of numbers a i , a j , ( i ≠ j ), there exists an a k such that a k = a i * a j . Note that k can be equal to i or j too. Find out ..."
@@ -7857,8 +7857,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "Greedy"
       ],
-      "cfRating": 1000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Prelim (2199 ACs)",
       "solves": 2199,
       "accuracy": 49.2,
       "notes": "Watson is going to play mind games with Sherlock. He gives an integer d to Sherlock. Among all possible positive integers N having sum of digits d , consider the integer N+1 , and ..."
@@ -7879,8 +7879,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Constructive"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Prelim (402 ACs)",
       "solves": 402,
       "accuracy": 22.5,
       "notes": "You are given array a consisting of n distinct integers. A set s of numbers is called good if you can rearrange the elements in such a way that each element divides the next elemen..."
@@ -7901,8 +7901,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Matrix / Grid"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Prelim (18 ACs)",
       "solves": 18,
       "accuracy": 13.9,
       "notes": "You are given five N x N grids, where each grid consists of N 2 unit squares. These grids have been placed in the form of a plus sign(+). For example, image below shows the figure ..."
@@ -7924,8 +7924,8 @@ window.ICPC_ARCHIVE_DATA = {
         "FFT / NTT",
         "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Prelim (11 ACs)",
       "solves": 11,
       "accuracy": 3.1,
       "notes": "Today is the Robolympics athletic event. N batons numbered 0 to N - 1 are placed in a circular fashion where baton numbers increase in clockwise direction. Also, some of the batons..."
@@ -7949,7 +7949,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 1400,
-      "ratingSource": "CodeChef Rating (1650) → CF",
+      "ratingSource": "CF IRT + CC 1650 (581 ACs)",
       "solves": 581,
       "accuracy": 40.1,
       "notes": "Chef is very interested in studying biparite graphs. Today he wants to construct a bipartite graph with n vertices each, on the two parts, and with total number of edges equal to m..."
@@ -7971,10 +7971,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Demonetization has affected everyone but Tim. He is still busy with his usual habit of finding some interesting problems over binary trees. Today also he came up with such a proble..."
     },
     {
@@ -7993,8 +7993,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (18 ACs)",
       "solves": 18,
       "accuracy": 13.9,
       "notes": "A great discussion about demonetization is happening on social media. This is the first time in the history of the Internet, that people have decided to organise a discussion in wh..."
@@ -8015,8 +8015,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Sorting"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (53 ACs)",
       "solves": 53,
       "accuracy": 11.3,
       "notes": "Recently social media has been flooded by fb posts, tweets, news articles about only thing - demonetization. A great debate is ongoing over it. Most of the people discussing in soc..."
@@ -8036,8 +8036,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (218 ACs)",
       "solves": 218,
       "accuracy": 69.5,
       "notes": "Ramu and his wife Lata are facing a cash crisis. They go to the nearby ATM to get some cash. There are 3 ATMs inside the same room. People are standing in queue outside, and go ins..."
@@ -8057,10 +8057,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
-      "accuracy": 50.0,
+      "accuracy": 50,
       "notes": "Suryansh, a nanophysics enthusiast, is studying about the GPS Chips present in the newly released Rs. 2000 note. After careful analysis, he has come to know that the GPS chips cont..."
     },
     {
@@ -8079,10 +8079,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "DSU"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 50.0,
+      "accuracy": 50,
       "notes": "The Royal Bank of Black Money Island wants to construct ATMs so that the citizens can withdraw black money easily for their day-to-day needs. The capital city can be represented as..."
     },
     {
@@ -8100,8 +8100,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Mirror (108 ACs)",
       "solves": 108,
       "accuracy": 37.6,
       "notes": "Due to demonitization move, normal people went to ATMs for fetching the cash, some went for cashless transactions. Many people have already started using netcoins . In netcoins, ea..."
@@ -8122,8 +8122,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees",
         "Bitwise / XOR"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 32.1,
       "notes": "At Intensely Corrupt Private Company (ICPC), everyone is, well, intensely corrupt. There are a total of N employees, numbered from 1 to N . The company is structured hierarchically..."
@@ -8143,10 +8143,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (25 ACs)",
       "solves": 25,
-      "accuracy": 18.0,
+      "accuracy": 18,
       "notes": "Mancunian is a real estate dealer in Mancunia. He is part of The Elite Builders Society who work hard day and night to improve the infrastructure of the city, but they need cash to..."
     },
     {
@@ -8165,8 +8165,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Game Theory"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 20.4,
       "notes": "Due to shortage of ATMs, a bank decided to convert some arcade gaming machines into ATMs. Unfortunately, due to a bug, the converted machine will only dispense cash if the withdraw..."
@@ -8186,10 +8186,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Vernon is a painter. He specializes in postmodern art. His paintings used to be very simple but creative. These were the paintings that were enjoyed by masses. They were nothing ma..."
     },
     {
@@ -8208,8 +8208,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Strings"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 9.3,
       "notes": "Mancunian and his friend Sonu live in Mancunia. As a general rule, girls in Mancunia are very intelligent and Sonu is the best of them all. All of her friends compliment her by say..."
@@ -8229,8 +8229,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (22 ACs)",
       "solves": 22,
       "accuracy": 41.5,
       "notes": "Mancunian is a Candidate Master. He participates regularly in many programming contests. Not many people know it but his secret desire is to become a Grandmaster. But it doesn't lo..."
@@ -8250,10 +8250,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (67 ACs)",
       "solves": 67,
-      "accuracy": 14.0,
+      "accuracy": 14,
       "notes": "Steffi wants to give a treat her N friends with some delicious pizzas on her birthday. She is currently deciding on how many pizzas she should buy. Each pizza has A equal sized pie..."
     },
     {
@@ -8271,10 +8271,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "An entire class of students has gone to the ATM to withdraw cash. Let's name them {S 1 , S 2 , .., S N } . Obviously they have to stand in a queue. They want to do so, such that cl..."
     },
     {
@@ -8294,10 +8294,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 50.0,
+      "accuracy": 50,
       "notes": "Alice and Bob are tired of playing with messages and proving things which the lazy cryptographers should be doing on their own. So they've decided to take the day off, and have com..."
     },
     {
@@ -8318,8 +8318,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Matrix / Grid"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (97 ACs)",
       "solves": 97,
       "accuracy": 51.9,
       "notes": "It's time of ACM ICPC World Finals. A lot of teams from all over the world have gathered to compete. Their stay has been planed at a grand hotel. As the organizers want people to i..."
@@ -8339,8 +8339,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DP"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (177 ACs)",
       "solves": 177,
       "accuracy": 62.6,
       "notes": "In Trump University, the students' council election were held on December 15th. The election results were supposed to be published on 18th. Before the counting was about to start, ..."
@@ -8360,10 +8360,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Let F(s, x) be the number of triplets of nonnegative integers whose sum is s and bitwise xor is x . Given a , b , and N , find the sum of F(a * n, b * n) for all n such that 1 ≤ n ..."
     },
     {
@@ -8384,8 +8384,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Game Theory"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (32 ACs)",
       "solves": 32,
       "accuracy": 20.6,
       "notes": "Chef Alice and Chef Bob are going to play their version of the social word game called Contact. First things first, let's say that the vocabulary of Alice and Bob are defined by En..."
@@ -8406,10 +8406,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Combinatorics"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Chef lives in a country represented by cities numbered from 1 to N and connected to each other via bidirectional weighted paths in such a way that there is a unique path between an..."
     },
     {
@@ -8429,8 +8429,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Matrix / Grid"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 7.1,
       "notes": "There are N people wanting to seat on a row of N seats. The persons and seats are numbered from 1 to N . The N people are ordered according to who chooses the seats first. In other..."
@@ -8450,10 +8450,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 3.0,
+      "accuracy": 3,
       "notes": "Jared and Payton are on the 2D plane, at locations (x a , y a ) and (x b , y b ) , respectively. They want to meet, but Payton is lazy and doesn't want to move. So Jared wants to w..."
     },
     {
@@ -8472,8 +8472,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy",
         "Implementation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
       "accuracy": 2.6,
       "notes": "A scientist is performing an experiment. She has to note down the exact time at which N interesting events occur. Unfortunately, she is very tired and misses some digits while noti..."
@@ -8493,8 +8493,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Constructive"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (10 ACs)",
       "solves": 10,
       "accuracy": 11.1,
       "notes": "Park Street in Kolkata is famous for its mouth watering sweets. There are a total of N shops in the market, which are extended over a single street with shops following one another..."
@@ -8514,8 +8514,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (40 ACs)",
       "solves": 40,
       "accuracy": 21.7,
       "notes": "Coal Mafias in Kharagpur are notorious for being one of the biggest perpetrators of crimes against officials protecting the mines. There are n mines in the area, numbered from 1 to..."
@@ -8535,8 +8535,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DP"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (54 ACs)",
       "solves": 54,
       "accuracy": 12.5,
       "notes": "Competitive Programmers love concise statements. Today, we have one such problem for you! You're given an array A with N integers, A 1 , A 2 , A 3 ....A N . You have to partition t..."
@@ -8559,10 +8559,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Probability & EV"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are mayor of Kolkata, and you've decided to create a new town in the outskirts of the city! This new town is very well planned. All the houses in the town are arranged in a rec..."
     },
     {
@@ -8580,8 +8580,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (175 ACs)",
       "solves": 175,
       "accuracy": 55.8,
       "notes": "You are one of the notorious coal mafias. You run an illegal coal mining business. There are n villages, enumerated from 1 to n from left to right. Each village has some coal mines..."
@@ -8603,9 +8603,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Recently The Prime Minister of India, Narendra Modi launched the ambitious Gold Monetization Scheme, under which one can deposit their gold reserves to the banks. There are n banks..."
     },
     {
@@ -8625,8 +8625,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Flows / Min-Cut"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 15.8,
       "notes": "The Kingdom of Kharagpur has N cities, which are numbered from 1 to N . There are many bus routes which go directly from one city to another. A bus route from City i to City j does..."
@@ -8646,8 +8646,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Strings"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 27.3,
       "notes": "For Durga Puja, Ramu has baked N cookies, and left them in a row. They are of various flavours, and the flavours of each of the cookies is given by the sequence C = ( c 1 , c 2 , ...."
@@ -8668,8 +8668,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Recursion"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (8 ACs)",
       "solves": 8,
       "accuracy": 13.6,
       "notes": "Enigma: The military machine used by Nazi Germany to encipher messages before and during World War II. The code of Enigma was broken once by Polish Cipher Bureau in 1932 and then a..."
@@ -8692,7 +8692,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (159 ACs)",
       "solves": 159,
       "accuracy": 54.3,
       "notes": "Lajuk is a little girl who loves playing with array. In her 10th birthday, she got two arrays as presents. Let’s call them A and B . Both arrays have the same size n and contains i..."
@@ -8714,8 +8714,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 9.7,
       "notes": "Factorial n or n! is defined as below: n! = 1*2*3*...*n For example 7! = 1*2*3*4*5*6*7 = 5040 . Now, if we prime factorize a factorial we will be able to find the frequency of each..."
@@ -8737,10 +8737,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Constructive"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "There are n m men living in a town. They have n h horses, each capable of carrying only one man at a time. All the men are supposed to attend a dinner party d km away from their ho..."
     },
     {
@@ -8759,8 +8759,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Modular Arithmetic",
         "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (30 ACs)",
       "solves": 30,
       "accuracy": 17.1,
       "notes": "There are some short-cut ways to check divisibility of numbers in base 10. Here are some examples: Remember divisibility testing of 3 in base 10? It was simple, right? We need to a..."
@@ -8782,8 +8782,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Observation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (36 ACs)",
       "solves": 36,
       "accuracy": 10.6,
       "notes": "Nemo went to the shop to buy a chain for his girlfriend. The shopkeeper has shown him a chain made of some expensive stones. The chain has n stones marked from 0 to n-1 . The i th ..."
@@ -8805,10 +8805,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "It is now 2050 AD. A city will be built under large protective circular dome. A nuclear power plant (NPP) built outside the city will power the whole city. For safety reasons the N..."
     },
     {
@@ -8827,8 +8827,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Bitwise / XOR"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (121 ACs)",
       "solves": 121,
       "accuracy": 33.8,
       "notes": "Mr. Wire Less is not that good at implementing circuit in a breadboard. In his Digital Logic Design course, he has to implement several boolean functions using the breadboard. In a..."
@@ -8851,10 +8851,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive",
         "Data Structures"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Sarah is an engineer assigned to build roads between the N towns of Evoland. Towns are assigned IDs from 1 to N . A road connects exactly one pair of towns, and is bidirectional. T..."
     },
     {
@@ -8873,8 +8873,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Implementation"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (195 ACs)",
       "solves": 195,
       "accuracy": 49.2,
       "notes": "Quentin Tarantino is a famous Hollywood filmmaker and actor. His films have a unique characteristic of connecting with youth by using popular culture references. They are usually d..."
@@ -8897,8 +8897,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Sorting"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 22.5,
       "notes": "Today, you finally have a chance to compete with a famous coder like Chef and prove your mettle. Chef has n distinct points in 2-D plane, i.e. there are never two points with both ..."
@@ -8921,8 +8921,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Trees"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 33.3,
       "notes": "A rooted binary tree is a rooted tree such that each node has atmost 2 children. A Binary Search Tree (BST) is a rooted binary tree, which has values stored in each of its nodes. W..."
@@ -8942,8 +8942,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT India Final (8 ACs)",
       "solves": 8,
       "accuracy": 6.4,
       "notes": "You are currently in charge of a large multinational company. You have many projects in hand. There are N employees currently in your company, all of whom have an unique ID, number..."
@@ -8963,8 +8963,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT India Final (2 ACs)",
       "solves": 2,
       "accuracy": 42.9,
       "notes": "You are the most notorious criminal in Gwalior . You've decided that you're going to rob hard working employees of CF , a famous Tech company in the city. There are N people workin..."
@@ -8985,8 +8985,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "Game Theory"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT India Final (4 ACs)",
       "solves": 4,
       "accuracy": 26.7,
       "notes": "You have to place (N+1) points in an N -dimensional space so that: All these N+1 points are 1 unit distance away from the origin (0, 0, ... 0) Minimum distance between all pairs of..."
@@ -9006,8 +9006,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT India Final (4 ACs)",
       "solves": 4,
       "accuracy": 31.8,
       "notes": "Just like the Pinocchio from the childhood classic, our Pinocchio has the worst habit in the world - lying. But instead of a prolonging nose, Pinocchio has a shrinkable memory, suc..."
@@ -9027,8 +9027,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT India Final (34 ACs)",
       "solves": 34,
       "accuracy": 13.2,
       "notes": "At time 0, R red frogs and G green frogs are sitting on a straight line. Every frog can be described with an integer number P , denoting its initial position and a non negative int..."
@@ -9050,10 +9050,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Game Theory",
         "Matrix / Grid"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Rossiana Gones is on another adventure where he (yes, he) has stumbled upon an ancient cave. There are some ancient gold coins scattered across the cave in some of the cells of the..."
     },
     {
@@ -9071,8 +9071,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DP"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT India Final (14 ACs)",
       "solves": 14,
       "accuracy": 20.6,
       "notes": "Employee voice surveys in corporates are generally touted to be anonymous, but only a fool can ignore the elephant in a room. Some such foolish employees filled the surveys with sw..."
@@ -9092,8 +9092,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT India Final (73 ACs)",
       "solves": 73,
       "accuracy": 41.6,
       "notes": "Pacman is a software package manager. It has a repository of N softwares numbered from 1 to N . A software may have a dependency on another software. Fortunately, each software has..."
@@ -9114,10 +9114,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Matrix / Grid"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Robin is a robot builder. His robots are specialized to do only one thing: move from A to B. Today he's testing out the three new robots he has just built. The testing will happen ..."
     },
     {
@@ -9135,10 +9135,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT India Final (1 AC)",
       "solves": 1,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "Midgar is a complex city comprised of N towns connected by roads. Towns are assigned IDs from 1 to N . A road connects exactly one pair of towns, and is bidirectional. Also, every ..."
     },
     {
@@ -9156,10 +9156,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT India Final (3 ACs)",
       "solves": 3,
-      "accuracy": 15.0,
+      "accuracy": 15,
       "notes": "Demonetization has made a tumultuous situation in stock market, which is responsible for recent layoffs in Information Technology jobs. Due to this, a technology company CF headed ..."
     },
     {
@@ -9178,9 +9178,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 800,
-      "ratingSource": "CodeChef Rating (720) → CF",
+      "ratingSource": "CC 720 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Kattapa, as you all know was one of the greatest warriors of his time. The kingdom of Maahishmati had never lost a battle under him (as army-chief), and the reason for that was the..."
     },
     {
@@ -9201,8 +9201,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Prelim (98 ACs)",
       "solves": 98,
       "accuracy": 6.5,
       "notes": "Devasena was the princess of an unknown kingdom (we'll all know which one, in Baahubali 2 ;) ), and her father arranged for a Swayamvara to get her married. He gave all of them a q..."
@@ -9225,8 +9225,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Implementation"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Prelim (118 ACs)",
       "solves": 118,
       "accuracy": 7.3,
       "notes": "The Kalakeyas were a powerful, ferocious and cruel clan of Danavas. They were known to be really strong and they did not have any war strategy. They would just attack the enemy ran..."
@@ -9249,9 +9249,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Prefix Sums"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (1101 ACs)",
       "solves": 1101,
-      "accuracy": 26.0,
+      "accuracy": 26,
       "notes": "Bhallaladeva was an evil king who ruled the kingdom of Maahishmati. He wanted to erect a 100ft golden statue of himself and he looted gold from several places for this. He even loo..."
     },
     {
@@ -9272,8 +9272,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Mo's / Sqrt Decomp",
         "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Prelim (24 ACs)",
       "solves": 24,
       "accuracy": 2.2,
       "notes": "Young man named Baahubali found a mask next to a giant waterfalls. He imagined that it belonged to a beautiful girl. He was so determined to see the smile on her face that he did t..."
@@ -9297,9 +9297,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Modular Arithmetic"
       ],
       "cfRating": 800,
-      "ratingSource": "CodeChef Rating (970) → CF",
+      "ratingSource": "CC 970 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Gru has not been in the limelight for a long time and is, therefore, planning something particularly nefarious. Frustrated by his minions' incapability which has kept him away from..."
     },
     {
@@ -9319,8 +9319,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Trees"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Prelim (312 ACs)",
       "solves": 312,
       "accuracy": 30.2,
       "notes": "Petr is organizing Petr Mitrichev Contest #11. The top N coders according to codechef ratings (excluding Petr himself) agreed to participate in the contest. The participants have b..."
@@ -9341,8 +9341,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Greedy"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Prelim (119 ACs)",
       "solves": 119,
       "accuracy": 10.9,
       "notes": "Jimma the cat had placed N bowls of cat food in a line. The amount of food in each bowl is an integer and is given to you as the array A[1], A[2], ... , A[N] , where A[1] is the am..."
@@ -9365,10 +9365,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Segment Tree"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Prelim (11 ACs)",
       "solves": 11,
-      "accuracy": 2.0,
+      "accuracy": 2,
       "notes": "You are given N lines (which extend indefinitely in both directions) on the X-Y plane. Some of these lines intersect with each other and others don't (parallel lines). We call each..."
     },
     {
@@ -9387,10 +9387,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Trees"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "A tree is one of the most beautiful data structures. Given a tree of N nodes (numbered 1 to N ), we can augment it by connecting any pair of nodes which sharing one or more neighbo..."
     },
     {
@@ -9408,10 +9408,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are in a magically discrete 2D world: an H * W grid containing H rows and W columns of cells. There are rocks at various positions (x, y) , none of which can be at (1, 1) at th..."
     },
     {
@@ -9433,9 +9433,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 800,
-      "ratingSource": "CodeChef Rating (870) → CF",
+      "ratingSource": "CC 870 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Given an alphanumeric string made up of digits and lower case Latin characters only, find the sum of all the digit characters in the string. Input The first line of the input conta..."
     },
     {
@@ -9455,7 +9455,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Greedy"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (153 ACs)",
       "solves": 153,
       "accuracy": 29.2,
       "notes": "Ramesh, Suresh, Mahesh, and Mukesh are moving to a new city and are looking for apartments to live. Now this city is not like any other city. This city is a matrix of apartments an..."
@@ -9476,8 +9476,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Mo's / Sqrt Decomp",
         "Offline Queries"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Prelim (34 ACs)",
       "solves": 34,
       "accuracy": 4.3,
       "notes": "You are given a 1-indexed array of size N . Initially, all elements of the array are zeros. You need to perform U updates to the array. Each Update asks you to add 1 to the element..."
@@ -9498,10 +9498,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures",
         "Implementation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Prelim (6 ACs)",
       "solves": 6,
-      "accuracy": 7.0,
+      "accuracy": 7,
       "notes": "There are N seats in a theatre, all of them in a single row. The seats are numbered from 1 to N . You are given two types of events: 1 — A person arrives. Persons are numbered from..."
     },
     {
@@ -9519,10 +9519,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Trees"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Prelim (1 AC)",
       "solves": 1,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "You are given a tree. Each node of the tree is assigned a distinct value. A path in the tree is considered weird if the values in the path increase and decrease alternatively. For ..."
     },
     {
@@ -9541,8 +9541,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "Math"
       ],
-      "cfRating": 1500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": 7.9,
       "notes": "Chota Pendrive likes to play with strings a lot. For a given string s , he obtains its compressed string in the following way: In a single operation, he takes any two consecutive e..."
@@ -9563,10 +9563,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Greedy"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (237 ACs)",
       "solves": 237,
-      "accuracy": 54.0,
+      "accuracy": 54,
       "notes": "Today is Chota Mouse's birthday. He wants to celebrate it in a grand style. His brother Mota Chuha immediately contacted a nearby bakery for an online delivery of a cake. The cake ..."
     },
     {
@@ -9585,8 +9585,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Bipartite / Matching"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 20.6,
       "notes": "N cats and N mice are situated in a 2-D plane. Mota Chuha wants to choose K number of animals in such a way that the distance between any pair of chosen cat and chosen mouse is min..."
@@ -9607,10 +9607,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Divide & Conquer",
         "Two Pointers"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Chota Pendrive , Farzi Coder , Programmer Bhai and Chota Vakil (oh boy! These deadly coder mafias together, must be looking for something deadly.) are on a hunt, hunt for a treasur..."
     },
     {
@@ -9628,8 +9628,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (18 ACs)",
       "solves": 18,
       "accuracy": 36.4,
       "notes": "Our well known coding mafia went to the city. Farzi Coder is the boss here. He hired a new member named Lambu Keyboard in his gang. Farzi Coder is so smart (at least that's what he..."
@@ -9651,8 +9651,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "Geometry"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 23.1,
       "notes": "Chota pendrive (one of the deadliest coders) is the right hand of Farzi coder . He is really fond of circles and squares. One day he saw this problem and solved it. But he is not v..."
@@ -9674,8 +9674,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Trees"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 30.8,
       "notes": "Farzi Coder has been assigned an important coding assignment by his boss Programmer Bhai . Now, Farzi Coder has done coding his project and has to submit it to a central git reposi..."
@@ -9696,8 +9696,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Greedy"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Mirror (99 ACs)",
       "solves": 99,
       "accuracy": 26.3,
       "notes": "Farzi Coder wants to give a nice Christmas present to his brother. For that he has brought N pairs of letters where each letter is either 'a' or 'b'. So, the possible pairs are \"aa..."
@@ -9719,10 +9719,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "COINS Our Farzi Coder likes Mota Chuha a lot, as he runs very fast and catching him is not only hard, but also impossible. The city is in the form of a tree (Graph Theory Tree), wi..."
     },
     {
@@ -9742,10 +9742,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Mo's / Sqrt Decomp"
       ],
-      "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 3000,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "COPRIMES Motherboard , the evil mother of our Farzi coder has gifted him an Array A[] of size N . She wanted to test the coding skills of her son. So she asked him Q questions of t..."
     },
     {
@@ -9763,8 +9763,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Binary Search"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (9 ACs)",
       "solves": 9,
       "accuracy": 5.7,
       "notes": "After winning numerous programming competitions, Malvika has got bored of participating, and is thinking of holding her own series of contests, named \"Advanced Contests by Malvika:..."
@@ -9784,10 +9784,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2100,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
-      "accuracy": 20.0,
+      "accuracy": 20,
       "notes": "After trying his luck in programming contests, Animesh has decided to accept his fate and settle down the good old-fashioned way. He has decided to own a farm and be a shepherd. He..."
     },
     {
@@ -9806,8 +9806,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (13 ACs)",
       "solves": 13,
       "accuracy": 28.3,
       "notes": "As you know, Malvika has created some n programming contests. Each of the contests has three problems, categorized as easy, medium and hard on difficulty level. For the i th contes..."
@@ -9827,10 +9827,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Mo's / Sqrt Decomp"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Malvika's cats, Chingam and Jimma are also bored of solving problems. Fortunately, Chingam has found n bars of dark chocolate. They all have the same width, but differ in their len..."
     },
     {
@@ -9852,7 +9852,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive"
       ],
       "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (85 ACs)",
       "solves": 85,
       "accuracy": 32.3,
       "notes": "After acquiring an extraordinary amount of knowledge through programming contests, Malvika decided to harness her expertise to train the next generation of Indian programmers. So, ..."
@@ -9875,10 +9875,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs",
         "Flows / Min-Cut"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 50.0,
+      "accuracy": 50,
       "notes": "King Animesh has decided to go on a voyage to the Sun. He has decided to take only one of his courtiers with him. Everyone knows that the king has two favorite courtiers, Arjun and..."
     },
     {
@@ -9897,8 +9897,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Game Theory"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (6 ACs)",
       "solves": 6,
       "accuracy": 12.8,
       "notes": "After 2 hours of Mathematics and chill, Malvika and Animesh got bored of solving problems and decided to play a game. They have n cards with them, each of which is red on one side ..."
@@ -9918,8 +9918,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Modular Arithmetic"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (115 ACs)",
       "solves": 115,
       "accuracy": 18.2,
       "notes": "Malvika was getting bored of the usual Fibonacci problems, and decided to add a little twist to it. She defined a new function f() with the following properties: She'll give you tw..."
@@ -9940,10 +9940,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Brute Force",
         "Implementation"
       ],
-      "cfRating": 1000,
-      "ratingSource": "CodeChef Rating (1190) → CF",
+      "cfRating": 800,
+      "ratingSource": "CC 1190 → CF Standard",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Little Malvika is very peculiar about colors. On her birthday, her mom wanted to buy balloons for decorating the house. So she asked her about her color preferences. The sophistica..."
     },
     {
@@ -9964,10 +9964,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Graphs"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 25.0,
+      "accuracy": 25,
       "notes": "Malvika was sad because Animesh, the miser, did not buy her even a chocolate bar on her birthday. Animesh, feeling sorry about his behavior, repented and asked Malvika how he could..."
     },
     {
@@ -9988,8 +9988,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting",
         "Data Structures"
       ],
-      "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 66.7,
       "notes": "Malvika is the leader of a large tribal army, with soldiers from multiple tribes. There are a total of n soldiers in the army. You are given an array a of length n , where a[i] den..."
@@ -10011,9 +10011,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Praveen has climbed a tall tree and now he can't get down! While he is waiting for Arjun to bring a ladder, he has decided to amuse himself by numbering the N nodes of the tree fro..."
     },
     {
@@ -10031,10 +10031,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DP"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "CodeChef has sent Jalebi Bai to a new planet to learn a special recipe from them. On her journey from the space station to the head chef's house, she observed that the multiplicati..."
     },
     {
@@ -10053,8 +10053,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DP",
         "Recursion"
       ],
-      "cfRating": 1300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (50 ACs)",
       "solves": 50,
       "accuracy": 26.7,
       "notes": "CodeChef has received a package of N ingredients from Aloo uncle and Kachori aunty as their Christmas gift. CodeChef decides to make dishes with every possible combination of these..."
@@ -10077,8 +10077,8 @@ window.ICPC_ARCHIVE_DATA = {
         "LCA / Binary Lifting",
         "Data Structures"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 13.3,
       "notes": "Samosa Bhai and Jalebi Bai are taking cooking classes from CodeChef. CodeChef, as the name suggests, is also a coding enthusiast. So he decides to get his pupils interested in codi..."
@@ -10100,8 +10100,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Constructive"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (88 ACs)",
       "solves": 88,
       "accuracy": 22.4,
       "notes": "CodeChef has received an order from the President of Mithai country for his son's birthday cake. The president is a person of very high temper and CodeChef doesn't want to tick him..."
@@ -10122,8 +10122,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Strings",
         "Data Structures"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (142 ACs)",
       "solves": 142,
       "accuracy": 41.6,
       "notes": "Jalebi Bai has two decks of sweets. These decks are represented by two strings s and t consisting of lowercase letters from the English alphabet. Each letter from 'a' to 'z' denote..."
@@ -10146,8 +10146,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics",
         "DP"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (11 ACs)",
       "solves": 11,
       "accuracy": 11.5,
       "notes": "Samosa Bhai got tired of the difficult tasks given by CodeChef along with meagre salary being paid to him. So he moves to Aloo uncle's village and opens a courier company there. In..."
@@ -10170,8 +10170,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Range Queries",
         "Offline Queries"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 21.4,
       "notes": "CodeChef has prepared christmas cookies for everyone in the town. He gives the responsibility of distributing the cookies to Samosa Bhai. There are N houses and E roads in the town..."
@@ -10194,8 +10194,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Number Theory"
       ],
-      "cfRating": 2300,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 7.4,
       "notes": "Given an integer N , let F N be the set of factors of N . e.g., F 6 = {1,2,3,6}. The radical of an integer N , denoted by rad(N) , is defined as the product of the distinct prime f..."
@@ -10218,8 +10218,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc",
         "Observation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (21 ACs)",
       "solves": 21,
       "accuracy": 15.4,
       "notes": "CodeChef has been very busy with his christmas preparations and he doesn't have time to look after Samosa Bhai and Jalebi Bai. To keep them busy, CodeChef has given them an array A..."
@@ -10242,8 +10242,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation",
         "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (17 ACs)",
       "solves": 17,
       "accuracy": 32.1,
       "notes": "Jalebi Bai recently met her long time friend Barfi Tai. Instead of entertaining her guest, Barfi Tai kept boasting about her K marvelous necklaces made of black and golden beads. J..."
@@ -10267,9 +10267,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Given N , A and B , find the value of the following expression: Since the value can be large, find it modulo (10 9 +7). Input The first line of the input contains an integer T deno..."
     },
     {
@@ -10288,7 +10288,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (1455 ACs)",
       "solves": 1455,
       "accuracy": 64.8,
       "notes": "After the huge success of Mangalyaan this year, the ISRO (Indian Space Research Organization) is planning to launch a manned mission to Mars named Mangalyaan-2, in 2015. They obvio..."
@@ -10309,8 +10309,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Trees",
         "Segment Tree"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Prelim (19 ACs)",
       "solves": 19,
       "accuracy": 12.5,
       "notes": "ISRO has shot to global fame after Mangalyaan. They have decided to build hi-tech ground stations throughout the country which can be used either as a control station or as a launc..."
@@ -10331,8 +10331,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Prelim (303 ACs)",
       "solves": 303,
       "accuracy": 8.9,
       "notes": "\"The Mars Orbiter Mission probe lifted-off from the First Launch Pad at Satish Dhawan Space Centre (Sriharikota Range SHAR), Andhra Pradesh, using a Polar Satellite Launch Vehicle ..."
@@ -10352,8 +10352,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Prelim (496 ACs)",
       "solves": 496,
       "accuracy": 27.7,
       "notes": "ISRO is planning to build a landing platform on MARS as a part of MOM. It has selected a small 2-D rectangular region for the same, and every point in the region has a strength ass..."
@@ -10373,8 +10373,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2500,
+      "ratingSource": "CF IRT Prelim (5 ACs)",
       "solves": 5,
       "accuracy": 0.6,
       "notes": "The ISRO (Indian Space Research Organization) has recently built a supercomputer with the help of C-DAC (Center for Development of Advanced Computing), for processing data generate..."
@@ -10395,7 +10395,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (465 ACs)",
       "solves": 465,
       "accuracy": 36.6,
       "notes": "Like all other teams, the LaZyProblemSetters (consisting of V, J and S) are also participating in ICPC with high hopes for qualifying for the world finals. They would like to go to..."
@@ -10415,8 +10415,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Matrix / Grid"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Prelim (6 ACs)",
       "solves": 6,
       "accuracy": 12.8,
       "notes": "As we all know that team LaZyProblemSetters with participants V, J and K is gearing up for ICPC 2015, and have decided to solve a problem set to practice for the prelims round. The..."
@@ -10436,8 +10436,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Prelim (435 ACs)",
       "solves": 435,
       "accuracy": 42.2,
       "notes": "Finally the LazyProblemSetters have decided the way in which they will attempt the questions in the problem set. They have decided to go to the Computer Lab of the CSE department (..."
@@ -10457,8 +10457,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Segment Tree"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Prelim (76 ACs)",
       "solves": 76,
       "accuracy": 11.1,
       "notes": "As we all know that team LaZyProblemSetters is gearing up for ICPC 2015 and have finally reached in front of a computer together to solve a problem set. Since they have already was..."
@@ -10478,8 +10478,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Divide & Conquer"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Prelim (97 ACs)",
       "solves": 97,
       "accuracy": 14.9,
       "notes": "Given n points A[1..n] in the 2-D plane, where i -th point has two attributes A[i].x and A[i].y representing x-coordinate and y-coordinate. Find 3 points A[i] , A[j] , A[k] (i, j, ..."
@@ -10501,8 +10501,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Segment Tree",
         "Sorting"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1200,
+      "ratingSource": "CF IRT Prelim (204 ACs)",
       "solves": 204,
       "accuracy": 14.5,
       "notes": "Given an array $a$ of $n$ integers. You need to swap adjacent numbers exactly $k$ times. The goal is to minimise the number of inversions after exactly $k$ swaps. An inversion is a..."
@@ -10525,7 +10525,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Suffix Structures"
       ],
       "cfRating": 2000,
-      "ratingSource": "CodeChef Rating (2150) → CF",
+      "ratingSource": "CF IRT + CC 2150 (10 ACs)",
       "solves": 10,
       "accuracy": 4.4,
       "notes": "Two strings a[0..n-1] and b[0..n-1] are called cyclic equivalent if and only if there exists an offset d , such that for all 0 , a[i] = b[(i + d) mod n] . Given two strings s[0..L-..."
@@ -10546,10 +10546,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Fenwick Tree",
         "Segment Tree"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "You are given an undirected tree with n nodes numbered from 1 to n and m weighted tree paths. If two tree paths share at least one common node, they are forbidden to be selected to..."
     },
     {
@@ -10568,7 +10568,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Prelim (414 ACs)",
       "solves": 414,
       "accuracy": 49.7,
       "notes": "Given an array a[1..n] with n positive integers. You can select any 3 different indices i, j, k and sum up the values a[i], a[j], a[k] . You need to output the maximum sum you can ..."
@@ -10588,10 +10588,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Afghanistan is playing its maiden ICC Cricket World Cup in 2015. After all the war, their cricket board wants to put on a good show to get the people’s mind off the strife, and gui..."
     },
     {
@@ -10610,10 +10610,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Shortest Paths",
         "MST"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Australia and New Zealand have started working on preparation for the World Cup 2015. There are N important venues (like hotels and stadiums) in the city. Out of these important ve..."
     },
     {
@@ -10631,8 +10631,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Hashing"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (28 ACs)",
       "solves": 28,
       "accuracy": 13.8,
       "notes": "The Indian team is known for their strong batting and sloppy bowling. The captain M.S. Dhoni is concerned about this issue. He wants to address this by pairing up bowlers who have ..."
@@ -10653,7 +10653,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Sorting"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (259 ACs)",
       "solves": 259,
       "accuracy": 54.1,
       "notes": "The Cricket World Cup 2015 is nearing and it will be held in Australia and New Zealand. The organizing committee is planning to give a welcome gift to each team member. After caref..."
@@ -10673,8 +10673,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Number Theory"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (35 ACs)",
       "solves": 35,
       "accuracy": 11.3,
       "notes": "The New Zealand government is super-excited about the Cricket World Cup 2015 happening in their country. Hence, it has decided to conduct a census on cricket to find out how many p..."
@@ -10695,10 +10695,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Strings"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "It’s World cup time, and every player wants to get a cool jersey number. As a result, there was a fight between the players about what jersey number they can have. To resolve this,..."
     },
     {
@@ -10717,8 +10717,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Data Structures"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2400,
+      "ratingSource": "CF IRT Mirror (3 ACs)",
       "solves": 3,
       "accuracy": 9.1,
       "notes": "MCG (Melbourne Cricket Ground) is hosting the finals of the Cricket World Cup 2015. In order to capture shots of boundary hits and balls being rubbed on pants with equal clarity, t..."
@@ -10738,10 +10738,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2800,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Having won the 2011 ICC Cricket World Cup, India is definitely one of the favorites to win the 2015 World Cup. In preparations for the 2015 World Cup, the coach of the Indian crick..."
     },
     {
@@ -10759,10 +10759,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Implementation"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1700,
+      "ratingSource": "CF IRT Mirror (52 ACs)",
       "solves": 52,
-      "accuracy": 14.0,
+      "accuracy": 14,
       "notes": "Virat Kohli and Rohit Sharma are warming up for the World Cup at the Brisbane Cricket Ground, commonly known as \"The Gabba\". Their coach has asked them to go to the ground at the c..."
     },
     {
@@ -10780,10 +10780,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2900,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "The opening ceremony of the 2015 World Cup will be organized in Christchurch, New Zealand on the 14th of February, 2015. The World Cup organizers have planned an artwork in the for..."
     },
     {
@@ -10801,8 +10801,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Game Theory"
       ],
-      "cfRating": 1200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1500,
+      "ratingSource": "CF IRT Mirror (67 ACs)",
       "solves": 67,
       "accuracy": 23.2,
       "notes": "The King of France has turned old. He would like one of his three sons to take up his place as the next King. But he doesn’t want them to fight over the throne after his death. Ove..."
@@ -10822,8 +10822,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": 14.6,
       "notes": "The capital city of the kingdom of France has a lot of tribal clans living in the outskirts. Farming and hunting are the two major occupations of these people. These clans keep mov..."
@@ -10844,7 +10844,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc"
       ],
       "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
       "accuracy": 23.5,
       "notes": "The King of Florence is captured by traitors. The treasures of Florence need immediate protection. Before his surrender the King had entrusted Da Vinci with the task to hide the tr..."
@@ -10864,8 +10864,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 1400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1800,
+      "ratingSource": "CF IRT Mirror (23 ACs)",
       "solves": 23,
       "accuracy": 23.8,
       "notes": "Leonardo Da Vinci has entered a fort which has N catacombs numbered from 1 to N . A cat- acomb is an underground cemetery consisting of a subterranean gallery. His aim is to destro..."
@@ -10885,10 +10885,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Number Theory"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "Da Vinci is about to retire from the post of Prime Minister of the French King in a month. It is going to be very difficult for the King to find his replacement. The King is worrie..."
     },
     {
@@ -10907,9 +10907,9 @@ window.ICPC_ARCHIVE_DATA = {
         "Graphs"
       ],
       "cfRating": 2700,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "The kingdom of France is about to be at war with one of its neighbouring kingdoms. Both these kingdoms share a long border along which the French army has set up a number of posts...."
     },
     {
@@ -10929,7 +10929,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR"
       ],
       "cfRating": 2400,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (2 ACs)",
       "solves": 2,
       "accuracy": 66.7,
       "notes": "You are given N arrays of size K each, such that each array contains all numbers from 1 to K, and no two arrays are the same (two arrays are called same if for every index they hav..."
@@ -10949,8 +10949,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Ad-Hoc"
       ],
-      "cfRating": 2000,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (13 ACs)",
       "solves": 13,
       "accuracy": 54.2,
       "notes": "The King of Florence is going to visit Da Vinci in his workshop to see his paintings. In preparation of that, Da Vinci has painted a total of N paintings that he would display to t..."
@@ -10970,8 +10970,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 800,
+      "ratingSource": "CF IRT Mirror (169 ACs)",
       "solves": 169,
       "accuracy": 44.1,
       "notes": "The Second Italian War of 1499 has started and the French troops have attacked Milan. Leonardo Da Vinci is worried for the safety of his diary where he keeps the secrets of all his..."
@@ -10992,8 +10992,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Strings"
       ],
-      "cfRating": 1100,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1400,
+      "ratingSource": "CF IRT Mirror (71 ACs)",
       "solves": 71,
       "accuracy": 27.5,
       "notes": "Da Vinci was once wandering on the roads of Florence when he found a child playing with a binary string L. He was delighted to see that a small child was showing interest in the be..."
@@ -11014,7 +11014,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Combinatorics"
       ],
       "cfRating": 1900,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (15 ACs)",
       "solves": 15,
       "accuracy": 48.4,
       "notes": "War is inevitable now that the King has refused to fulfill the demands of the enemy neighbour. The King has sought Da Vinci's help in devising a strategy to not lose to the barbaro..."
@@ -11034,8 +11034,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Data Structures"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (16 ACs)",
       "solves": 16,
       "accuracy": 66.7,
       "notes": "Define function F on set of positive integers as A positive integer n is called an \"identity integer\" if F (n) = {n}. Given multiple queries, each consisting of a single integer K,..."
@@ -11056,7 +11056,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc"
       ],
       "cfRating": 800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "ratingSource": "CF IRT Mirror (198 ACs)",
       "solves": 198,
       "accuracy": 33.1,
       "notes": "Liliputs are holding a drawing competition for K kids, but with K human-sized pencils stolen from humans. In order to make life easier for the kids, the organizers want to give a p..."
@@ -11077,8 +11077,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Strings"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1300,
+      "ratingSource": "CF IRT Mirror (109 ACs)",
       "solves": 109,
       "accuracy": 41.6,
       "notes": "A DNA sequence can be represented by a string of letters T, A, C, and G representing four different amino acids. DNA sequences are often matched to infer structural or functional s..."
@@ -11099,8 +11099,8 @@ window.ICPC_ARCHIVE_DATA = {
         "DFS / BFS",
         "Graphs"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1600,
+      "ratingSource": "CF IRT Mirror (53 ACs)",
       "solves": 53,
       "accuracy": 28.8,
       "notes": "The King of Neverland plans to host a Christmas dinner for all the K landlords (numbered from 1 to K ) in the kingdom. The landlords are feudal and the king feels it might be good ..."
@@ -11120,8 +11120,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2000,
+      "ratingSource": "CF IRT Mirror (14 ACs)",
       "solves": 14,
       "accuracy": 15.5,
       "notes": "Professor Calculus wishes to hire graduate engineers for a few open positions in his funded projects. He has called K candidates for interview (numbered from 1 to K ), and based on..."
@@ -11141,8 +11141,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 27.8,
       "notes": "Consider a K &times; K square made of K 2 unit squares. The center of the lowermost, leftmost unit square has coordinates (0, 0) and the center of the rightmost, uppermost unit squ..."
@@ -11163,10 +11163,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Bipartite / Matching",
         "Graphs"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2300,
+      "ratingSource": "CF IRT Mirror (4 ACs)",
       "solves": 4,
-      "accuracy": 40.0,
+      "accuracy": 40,
       "notes": "Academia University is hosting BitFest at GridLand, with participants from Academia (host) and other colleges (guest). The first event is a team coding event BlindDate, with each t..."
     },
     {
@@ -11184,10 +11184,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2700,
+      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
       "solves": 0,
-      "accuracy": 0.0,
+      "accuracy": 0,
       "notes": "Professor PariBrajika wishes to plan a tour from Kharagpur to Himalpur using Pushpak Travels. There are K tourist locations serviced by Pushpak Travels, numbered from 1 to K , incl..."
     },
     {
@@ -11206,8 +11206,8 @@ window.ICPC_ARCHIVE_DATA = {
         "Bitwise / XOR",
         "Game Theory"
       ],
-      "cfRating": 1800,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2200,
+      "ratingSource": "CF IRT Mirror (5 ACs)",
       "solves": 5,
       "accuracy": 62.5,
       "notes": "Professor PariBrajika is in Himalpur and wishes to go to Gyankut to attend a workshop. There are K temples on the way to Gyankut. The temples are numbered from 1 to K , Himalpur is..."
@@ -11227,10 +11227,10 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 2600,
+      "ratingSource": "CF IRT Mirror (1 AC)",
       "solves": 1,
-      "accuracy": 100.0,
+      "accuracy": 100,
       "notes": "In the district of Jalshunyapur, the earth board has put restrictions on the usage of water in any farm to C litres per hour. Jalshunyapur has many farmers each having a farm of si..."
     },
     {
@@ -11248,8 +11248,8 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "Mirror Solves & Tag Calibrated",
+      "cfRating": 1900,
+      "ratingSource": "CF IRT Mirror (22 ACs)",
       "solves": 22,
       "accuracy": 11.2,
       "notes": "Professor Calculus gives the following problem to his students: given two integers X (≥ 2) and Y (≥ 2), find the smallest positive integral exponent E such that the decimal expansi..."
