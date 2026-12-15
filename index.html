@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICPC India Regionals Archive (2014–2026) | Problems, CF Ratings, Topics &amp; Cutoffs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="icpc-bar" aria-hidden="true">
+    <span class="bar-blue"></span>
+    <span class="bar-gold"></span>
+    <span class="bar-red"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-badge">ICPC IN</div>
+        <div>
+          <h1>ICPC India Regionals Archive</h1>
+          <p class="subtitle">13 Seasons (2014–15 to 2026–27) · All Major Indian Sites · Topics, Expected Codeforces Ratings &amp; Official/Expected Cutoffs</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="upsolve-pill" title="Saved locally in your browser">
+          <span class="upsolve-label">Upsolved</span>
+          <strong id="upsolvedCount">0 / 0</strong>
+          <div class="upsolve-progress"><div id="upsolvedBar"></div></div>
+        </div>
+        <button id="themeToggle" class="btn btn-ghost" type="button" title="Toggle Light / Dark Mode">☀️ Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- KPI Strip -->
+    <section class="kpi-grid" aria-label="Dataset summary">
+      <div class="kpi-card">
+        <span class="kpi-label">Compiled Problems</span>
+        <strong class="kpi-value" id="kpiTotalProblems">0</strong>
+        <span class="kpi-sub">Across 2014–15 to 2026–27</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Regional &amp; Prelim Cutoffs</span>
+        <strong class="kpi-value" id="kpiTotalCutoffs">0</strong>
+        <span class="kpi-sub">Questions solved + cumulative time</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Indian Sites Covered</span>
+        <strong class="kpi-value" id="kpiTotalRegions">0</strong>
+        <span class="kpi-sub">Amritapuri, Kanpur, Chennai, KGP, Gwalior…</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Algorithmic Topics</span>
+        <strong class="kpi-value" id="kpiTotalTopics">0</strong>
+        <span class="kpi-sub">Normalized CP tags + CF rating scale</span>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs-bar" role="tablist">
+      <button class="tab-btn active" data-tab="problems" role="tab" aria-selected="true">
+        Problems Explorer <span class="tab-badge" id="badgeProblems">0</span>
+      </button>
+      <button class="tab-btn" data-tab="cutoffs" role="tab" aria-selected="false">
+        Cutoffs &amp; Timings <span class="tab-badge" id="badgeCutoffs">0</span>
+      </button>
+      <button class="tab-btn" data-tab="analytics" role="tab" aria-selected="false">
+        Topic &amp; Rating Analytics
+      </button>
+    </nav>
+
+    <!-- TAB 1: PROBLEMS EXPLORER -->
+    <section id="tab-problems" class="tab-panel active">
+      <div class="filters-card">
+        <div class="filters-row">
+          <div class="filter-group filter-search">
+            <label for="searchInput">Search Problems</label>
+            <input id="searchInput" type="search" placeholder="Search title, code, topic, contest, or notes…" />
+          </div>
+          <div class="filter-group">
+            <label for="seasonSelect">Year / Season</label>
+            <select id="seasonSelect">
+              <option value="ALL">All Seasons (2014–2026)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="regionSelect">Regional Site</label>
+            <select id="regionSelect">
+              <option value="ALL">All Indian Sites</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="roundSelect">Round Type</label>
+            <select id="roundSelect">
+              <option value="ALL">All Rounds</option>
+              <option value="Online Prelims">Online Prelims</option>
+              <option value="Onsite Regional">Onsite Regional</option>
+              <option value="Continent / India Final">Continent / India Final</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="sortSelect">Sort By</label>
+            <select id="sortSelect">
+              <option value="year_desc">Newest Season First</option>
+              <option value="cf_asc">Difficulty: Easiest → Hardest (CF Rating)</option>
+              <option value="cf_desc">Difficulty: Hardest → Easiest (CF Rating)</option>
+              <option value="solves_desc">Most Solved First</option>
+              <option value="region_asc">Region A → Z</option>
+              <option value="title_asc">Title A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filters-row filters-secondary">
+          <div class="filter-group filter-rating">
+            <label>Expected Codeforces Rating: <strong id="ratingRangeLabel">800 – 3000</strong></label>
+            <div class="range-inputs">
+              <input id="minRating" type="range" min="800" max="2800" step="100" value="800" />
+              <input id="maxRating" type="range" min="800" max="2800" step="100" value="2800" />
+              <div class="preset-pills">
+                <button class="pill-btn" data-min="800" data-max="1300" type="button">Newbie–Pupil (800–1300)</button>
+                <button class="pill-btn" data-min="1400" data-max="1800" type="button">Spec–Expert (1400–1800)</button>
+                <button class="pill-btn" data-min="1900" data-max="2100" type="button">CM (1900–2100)</button>
+                <button class="pill-btn" data-min="2200" data-max="2800" type="button">Master+ (2200+)</button>
+                <button class="pill-btn" data-min="800" data-max="2800" type="button">All</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group filter-status">
+            <label for="upsolveFilter">Upsolve Filter</label>
+            <select id="upsolveFilter">
+              <option value="ALL">All Problems</option>
+              <option value="TODO">Unsolved Only</option>
+              <option value="DONE">Upsolved Only</option>
+            </select>
+          </div>
+
+          <div class="filter-actions">
+            <button id="resetFiltersBtn" class="btn btn-ghost" type="button">Reset Filters</button>
+            <button id="exportCsvBtn" class="btn btn-primary" type="button">Export Filtered CSV</button>
+          </div>
+        </div>
+
+        <!-- Topic Filter Pills -->
+        <div class="topic-bar">
+          <div class="topic-bar-header">
+            <span>Filter by Topics <small id="topicMatchInfo">(Click multiple topics to match any; toggle mode)</small></span>
+            <div class="topic-controls">
+              <label class="toggle-inline">
+                <input type="checkbox" id="topicMatchAll" /> Match ALL selected topics
+              </label>
+              <button id="clearTopicsBtn" class="btn-link" type="button">Clear topics</button>
+            </div>
+          </div>
+          <div id="topicPills" class="topic-pills"></div>
+        </div>
+      </div>
+
+      <!-- Results Toolbar -->
+      <div class="results-toolbar">
+        <span id="resultsSummary">Showing 0 problems</span>
+        <div class="pagination-controls">
+          <label for="pageSizeSelect">Per page:</label>
+          <select id="pageSizeSelect">
+            <option value="50" selected>50</option>
+            <option value="100">100</option>
+            <option value="250">250</option>
+            <option value="9999">All</option>
+          </select>
+          <button id="prevPageBtn" class="btn btn-sm" type="button">← Prev</button>
+          <span id="pageIndicator">Page 1 / 1</span>
+          <button id="nextPageBtn" class="btn btn-sm" type="button">Next →</button>
+        </div>
+      </div>
+
+      <!-- Problems Table -->
+      <div class="table-wrap">
+        <table class="data-table" id="problemsTable">
+          <thead>
+            <tr>
+              <th class="col-done">Done</th>
+              <th class="sortable" data-sort="year">Season</th>
+              <th class="sortable" data-sort="region">Region / Round</th>
+              <th class="sortable" data-sort="index">#</th>
+              <th class="sortable" data-sort="title">Problem Name</th>
+              <th class="sortable" data-sort="cf">Expected CF Rating</th>
+              <th>Topics</th>
+              <th class="sortable" data-sort="solves">Solves</th>
+              <th>Link / Notes</th>
+            </tr>
+          </thead>
+          <tbody id="problemsTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 2: CUTOFFS & TIMINGS -->
+    <section id="tab-cutoffs" class="tab-panel">
+      <div class="filters-card">
+        <div class="filters-row">
+          <div class="filter-group filter-search">
+            <label for="cutoffSearch">Search Cutoffs</label>
+            <input id="cutoffSearch" type="search" placeholder="Search site, team winner, or notes…" />
+          </div>
+          <div class="filter-group">
+            <label for="cutoffSeasonSelect">Year / Season</label>
+            <select id="cutoffSeasonSelect">
+              <option value="ALL">All Seasons</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="cutoffRegionSelect">Regional Site</label>
+            <select id="cutoffRegionSelect">
+              <option value="ALL">All Sites</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="cutoffRoundSelect">Round Type</label>
+            <select id="cutoffRoundSelect">
+              <option value="ALL">All Rounds</option>
+              <option value="Online Prelims">Online Prelims</option>
+              <option value="Onsite Regional">Onsite Regional</option>
+              <option value="Continent / India Final">Continent / India Final</option>
+            </select>
+          </div>
+        </div>
+        <p class="cutoff-legend">
+          <span class="badge badge-exact">Exact (Official Ranklist)</span> Parsed directly from published official ranklists/PDFs.
+          <span class="badge badge-expected">Expected / Benchmark</span> Derived from official winner counts, editorial AC distributions, or historical Indian ICPC slot rules.
+          <br /><small>Note: ICPC cumulative time is reported in <code>HH:MM:SS</code> across all solved problems (including 20-minute WA penalties).</small>
+        </p>
+      </div>
+
+      <div id="cutoffsGrid" class="cutoffs-grid"></div>
+    </section>
+
+    <!-- TAB 3: ANALYTICS -->
+    <section id="tab-analytics" class="tab-panel">
+      <div class="analytics-grid">
+        <div class="analytics-card">
+          <h3>Top Algorithmic Topics Across Indian Regionals</h3>
+          <p class="analytics-sub">Click any bar to filter the Problems Explorer by that topic.</p>
+          <div id="topicChart" class="bar-chart"></div>
+        </div>
+        <div class="analytics-card">
+          <h3>Expected Codeforces Difficulty Distribution</h3>
+          <p class="analytics-sub">Problem spread across Codeforces rating tiers (Online Prelims vs Onsite Regionals).</p>
+          <div id="ratingChart" class="bar-chart"></div>
+        </div>
+        <div class="analytics-card analytics-wide">
+          <h3>Season × Region Problem Coverage Matrix</h3>
+          <p class="analytics-sub">Click any cell count to jump straight to that Season &amp; Site in the Problems Explorer.</p>
+          <div id="matrixContainer" class="matrix-wrap"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Compiled from CodeChef official ICPC archives, <code>m-e-r-l-i-n/icpc-india</code>, official ICPC Kanpur / Chennai / India Prelims portals &amp; ranklists, and Codeforces community blogs. Expected Codeforces ratings are calibrated from CodeChef ratings, official solve counts, and problem difficulty tags.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
