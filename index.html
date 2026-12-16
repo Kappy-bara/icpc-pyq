@@ -80,6 +80,9 @@
       <button class="tab-btn" data-tab="analytics" role="tab" aria-selected="false">
         Topic &amp; Rating Analytics
       </button>
+      <button class="tab-btn" data-tab="study" role="tab" aria-selected="false">
+        Study Material <span class="tab-badge" id="badgeStudy">1</span>
+      </button>
     </nav>
 
     <!-- TAB 1: PROBLEMS EXPLORER -->
@@ -814,6 +817,230 @@
         </div>
       </div>
     </section>
+
+    <!-- TAB 6: STUDY MATERIAL -->
+    <section id="tab-study" class="tab-panel">
+      <!-- Topic Hub Directory -->
+      <div class="study-hub-bar">
+        <div class="study-hub-header">
+          <div>
+            <h2>Study Material Library</h2>
+            <p class="study-hub-sub">Structured competitive programming playlists with complete lecture notes, formulas, C++ templates, and interactive sandboxes.</p>
+          </div>
+          <div id="studyTopicsGrid" class="study-topic-pills"></div>
+        </div>
+      </div>
+
+      <!-- Active Module Overview Banner -->
+      <div id="studyHeroCard" class="study-hero-card"></div>
+
+      <!-- Interactive Number Theory Labs -->
+      <section class="study-labs-card" aria-label="Interactive Number Theory Sandboxes">
+        <div class="study-labs-head">
+          <div>
+            <h3>Interactive Number Theory Playground</h3>
+            <p class="study-labs-sub">Experiment live with formulas from EP 11 &amp; EP 47–66: trace Binary Exponentiation, click individual bits, step through the Sieve of Eratosthenes, and inspect Euclid / Inclusion-Exclusion terms.</p>
+          </div>
+          <div class="study-lab-tabs" role="tablist">
+            <button type="button" class="lab-tab-btn active" data-lab="modexp">1. ModExp &amp; MMI</button>
+            <button type="button" class="lab-tab-btn" data-lab="bits">2. Bits &amp; Bitmasks</button>
+            <button type="button" class="lab-tab-btn" data-lab="sieve">3. Sieve &amp; Divisors</button>
+            <button type="button" class="lab-tab-btn" data-lab="gcdpie">4. GCD &amp; PIE</button>
+          </div>
+        </div>
+
+        <!-- Lab 1: Modular Arithmetic, Binary Exponentiation & MMI -->
+        <div id="lab-modexp" class="lab-panel active">
+          <div class="lab-grid-2">
+            <div class="lab-box">
+              <h4>Binary Exponentiation &amp; Euler / MMI Explorer</h4>
+              <div class="lab-inputs-row">
+                <label class="lab-field">
+                  <span>Base (a)</span>
+                  <input id="labModA" type="number" value="3" min="0" />
+                </label>
+                <label class="lab-field">
+                  <span>Exponent (b)</span>
+                  <input id="labModB" type="number" value="13" min="0" />
+                </label>
+                <label class="lab-field">
+                  <span>Modulus (M)</span>
+                  <input id="labModM" type="number" value="1000000007" min="2" />
+                </label>
+              </div>
+              <div class="lab-presets">
+                <button type="button" class="pill-btn lab-mod-preset" data-m="1000000007">M = 10⁹+7 (Prime)</button>
+                <button type="button" class="pill-btn lab-mod-preset" data-m="998244353">M = 998244353 (Prime)</button>
+                <button type="button" class="pill-btn lab-mod-preset" data-m="1337">M = 1337 (SuperPow)</button>
+                <button type="button" class="pill-btn lab-mod-preset" data-m="12">M = 12 (Composite)</button>
+              </div>
+              <div id="labModSummary" class="lab-result-grid"></div>
+              <div class="lab-trace-wrap">
+                <div class="lab-trace-title">Iterative Binary Exponentiation Trace (EP 54.2)</div>
+                <div id="labModTrace" class="lab-trace-table-wrap"></div>
+              </div>
+            </div>
+            <div class="lab-box">
+              <h4>Combinatorics C(n, r) mod Prime M (EP 61–62)</h4>
+              <div class="lab-inputs-row">
+                <label class="lab-field">
+                  <span>Total (n ≤ 1000)</span>
+                  <input id="labNcrN" type="number" value="10" min="0" max="1000" />
+                </label>
+                <label class="lab-field">
+                  <span>Choose (r)</span>
+                  <input id="labNcrR" type="number" value="3" min="0" max="1000" />
+                </label>
+                <label class="lab-field">
+                  <span>Prime Mod (p)</span>
+                  <input id="labNcrP" type="number" value="1000000007" min="2" />
+                </label>
+              </div>
+              <div id="labNcrOutput" class="lab-ncr-output"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 2: Bitwise & Bitmask Visualizer -->
+        <div id="lab-bits" class="lab-panel">
+          <div class="lab-grid-2">
+            <div class="lab-box">
+              <h4>Interactive 16-Bit Register &amp; Operations (EP 47–49)</h4>
+              <p class="lab-hint">Click any bit cell below to toggle 0 ↔ 1 live, or type a number in [0, 65535].</p>
+              <div class="lab-inputs-row">
+                <label class="lab-field">
+                  <span>Number X (0..65535)</span>
+                  <input id="labBitX" type="number" value="42" min="0" max="65535" />
+                </label>
+                <label class="lab-field">
+                  <span>Operand Y (for &amp;, |, ^)</span>
+                  <input id="labBitY" type="number" value="27" min="0" max="65535" />
+                </label>
+                <label class="lab-field">
+                  <span>Target Bit i (0..15)</span>
+                  <input id="labBitI" type="number" value="3" min="0" max="15" />
+                </label>
+              </div>
+              <div id="labBitStrip" class="bit-strip" aria-label="Interactive 16-bit toggle"></div>
+              <div class="lab-bit-actions">
+                <button type="button" class="btn btn-sm" id="labBitSetBtn">Set i</button>
+                <button type="button" class="btn btn-sm" id="labBitUnsetBtn">Unset i</button>
+                <button type="button" class="btn btn-sm" id="labBitToggleBtn">Toggle i</button>
+                <button type="button" class="btn btn-sm btn-ghost" id="labBitClearLsbBtn">Clear LSB..i</button>
+                <button type="button" class="btn btn-sm btn-ghost" id="labBitClearMsbBtn">Clear MSB..i+1</button>
+              </div>
+              <div id="labBitStats" class="lab-result-grid"></div>
+            </div>
+            <div class="lab-box">
+              <h4>ASCII Bit-5 Case Flip &amp; Subset Bitmask Explorer (EP 49, 51–52)</h4>
+              <div class="lab-ascii-row">
+                <label class="lab-field">
+                  <span>Letter ('A'–'Z' / 'a'–'z')</span>
+                  <input id="labAsciiChar" type="text" maxlength="1" value="A" />
+                </label>
+                <div id="labAsciiResult" class="lab-ascii-result"></div>
+              </div>
+              <div class="lab-subset-head">
+                <span>Mask for Set <code>{A, B, C, D}</code> (0..15):</span>
+                <input id="labSubMask" type="range" min="0" max="15" value="10" />
+                <strong id="labSubMaskVal">10 (1010₂)</strong>
+              </div>
+              <div id="labSubsetGrid" class="subset-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 3: Sieve of Eratosthenes, LPF/HPF & Divisors -->
+        <div id="lab-sieve" class="lab-panel">
+          <div class="lab-grid-2">
+            <div class="lab-box">
+              <h4>Interactive Sieve of Eratosthenes &amp; LPF/HPF Grid (EP 59–60)</h4>
+              <div class="lab-sieve-controls">
+                <label class="lab-field lab-field-sm">
+                  <span>Grid Limit (2..100)</span>
+                  <input id="labSieveN" type="number" value="60" min="10" max="100" />
+                </label>
+                <button type="button" class="btn btn-sm btn-primary" id="labSieveStepBtn">Step Next Prime</button>
+                <button type="button" class="btn btn-sm" id="labSieveAllBtn">Run Full Sieve</button>
+                <button type="button" class="btn btn-sm btn-ghost" id="labSieveResetBtn">Reset</button>
+              </div>
+              <div id="labSieveStatus" class="lab-hint"></div>
+              <div id="labSieveGrid" class="sieve-grid"></div>
+            </div>
+            <div class="lab-box">
+              <h4>Prime Factorization, τ(X), σ(X) &amp; φ(X) Calculator (EP 57–58)</h4>
+              <div class="lab-inputs-row">
+                <label class="lab-field">
+                  <span>Inspect Integer X (1..10⁹)</span>
+                  <input id="labFactX" type="number" value="360" min="1" max="1000000000" />
+                </label>
+              </div>
+              <div id="labFactOutput" class="lab-fact-output"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 4: Euclid GCD & Inclusion-Exclusion (PIE) -->
+        <div id="lab-gcdpie" class="lab-panel">
+          <div class="lab-grid-2">
+            <div class="lab-box">
+              <h4>Euclid GCD Step Tracer &amp; Bézout Identity (EP 53, 61)</h4>
+              <div class="lab-inputs-row">
+                <label class="lab-field">
+                  <span>Integer A</span>
+                  <input id="labGcdA" type="number" value="252" min="0" />
+                </label>
+                <label class="lab-field">
+                  <span>Integer B</span>
+                  <input id="labGcdB" type="number" value="105" min="0" />
+                </label>
+              </div>
+              <div id="labGcdOutput" class="lab-gcd-output"></div>
+            </div>
+            <div class="lab-box">
+              <h4>Inclusion-Exclusion (PIE) Multiples Counter (EP 63, 66)</h4>
+              <p class="lab-hint">Count integers in [1, N] divisible by at least one divisor in the list using all 2ᵏ − 1 bitmask subsets.</p>
+              <div class="lab-inputs-row">
+                <label class="lab-field">
+                  <span>Upper Bound N</span>
+                  <input id="labPieN" type="number" value="100" min="1" max="1000000000" />
+                </label>
+                <label class="lab-field">
+                  <span>Divisors (comma-sep, max 4)</span>
+                  <input id="labPieDivs" type="text" value="2, 3, 5" />
+                </label>
+              </div>
+              <div id="labPieOutput" class="lab-pie-output"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Filter Controls -->
+      <div class="filters-card study-filters-card">
+        <div class="study-controls-row">
+          <div class="filter-group filter-search">
+            <label for="studySearchInput">Search Lectures, Formulas &amp; Problems</label>
+            <div class="search-wrap">
+              <input id="studySearchInput" type="search" placeholder="Search e.g. Sieve, 10^9+7, XOR, Euler, SuperPow, Unlock the Door…" />
+              <button id="clearStudySearchBtn" class="input-clear" type="button" aria-label="Clear lecture search" hidden>×</button>
+            </div>
+          </div>
+          <div class="study-btn-group">
+            <button id="studyExpandAllBtn" class="btn btn-sm" type="button">Expand All</button>
+            <button id="studyCollapseAllBtn" class="btn btn-sm btn-ghost" type="button">Collapse All</button>
+            <button id="studyQuizToggleBtn" class="btn btn-sm btn-primary" type="button">Self-Check Quiz (6)</button>
+          </div>
+        </div>
+        <div id="studyModulePills" class="study-module-pills"></div>
+      </div>
+
+      <!-- Interactive Self-Check Quiz -->
+      <div id="studyQuizSection" class="study-quiz-card" hidden></div>
+
+      <!-- Lecture Cards Container -->
+      <div id="studyLecturesContainer" class="study-lectures-list"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -870,7 +1097,7 @@
       <div class="shortcut-list">
         <div class="shortcut-row"><kbd>/</kbd><span>Focus problem search box</span></div>
         <div class="shortcut-row"><kbd>R</kbd><span>Open a random problem matching filters</span></div>
-        <div class="shortcut-row"><kbd>1</kbd>–<kbd>5</kbd><span>Switch tabs: Problems, Contests, Cutoffs, WF &amp; Asia West, Analytics</span></div>
+        <div class="shortcut-row"><kbd>1</kbd>–<kbd>6</kbd><span>Switch tabs: Problems, Contests, Cutoffs, WF &amp; Asia West, Analytics, Study Material</span></div>
         <div class="shortcut-row"><kbd>A</kbd><span>Toggle Advanced Filters panel</span></div>
         <div class="shortcut-row"><kbd>←</kbd> <kbd>→</kbd><span>Previous / next problem (when detail drawer is open)</span></div>
         <div class="shortcut-row"><kbd>Esc</kbd><span>Close open drawer, modal, or popover menu</span></div>
@@ -884,6 +1111,7 @@
   <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
   <script src="data.js"></script>
+  <script src="study-data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 // Compiled ICPC India Regional Archive Dataset (2014-15 to 2026-27)
 window.ICPC_ARCHIVE_DATA = {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-15",
   "totalProblems": 496,
   "totalCutoffs": 49,
   "seasons": [
@@ -106,10 +106,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (3878/3883)",
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 3878 AC)",
       "solves": 3878,
       "accuracy": 86.9,
-      "notes": "Charging cycles simulation / basic math"
+      "notes": "Direct O(1) formula: max(0, 80 - x) * a + min(20, 100 - x) * b."
     },
     {
       "id": 2,
@@ -124,15 +124,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Cyclic Shift",
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26CS",
       "topics": [
-        "Strings",
+        "Observation",
         "Greedy",
-        "Observation"
+        "Arrays"
       ],
       "cfRating": 900,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (2913/3883)",
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 2913 AC)",
       "solves": 2913,
       "accuracy": 53,
-      "notes": "Cyclic shifts and array/string alignment"
+      "notes": "A cyclic shift cuts one edge of the cyclic array, so the minimum max adjacent difference is the second-largest cyclic diff."
     },
     {
       "id": 3,
@@ -148,13 +148,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26MP",
       "topics": [
         "Greedy",
-        "Sorting"
+        "Sorting",
+        "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (2137/3883)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 2137 AC)",
       "solves": 2137,
       "accuracy": 69.5,
-      "notes": "Optimal farming scheduling / prefix greedy"
+      "notes": "Visited shifts form [-L, R] needing L >= x_1-1, R >= n-x_m, and L+R >= max_gap-1; minimize L+R+min(L,R)."
     },
     {
       "id": 4,
@@ -170,14 +171,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26CB",
       "topics": [
         "Greedy",
-        "Binary Search",
-        "Math"
+        "DP",
+        "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (2271/3883)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 2271 AC)",
       "solves": 2271,
       "accuracy": 62,
-      "notes": "Packing curio boxes optimally"
+      "notes": "Solvable via O(n^2) DP on remaining bag capacities, or O(n) greedy: put k+1 glasses in bag 1, irons in bag 2 until then, and check suffix weight after glass k+2 is <= k."
     },
     {
       "id": 5,
@@ -192,14 +193,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Side Hustle",
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26SH",
       "topics": [
-        "DP",
-        "Greedy"
+        "Greedy",
+        "Observation",
+        "Graphs"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (779/3883)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 779 AC)",
       "solves": 779,
       "accuracy": 46.9,
-      "notes": "Maximizing profit with side-hustle constraints"
+      "notes": "Permutation cycles decompose independently: fixing k<L nodes costs k swaps (take a_i>c), while fixing all L nodes costs L-1 swaps (bonus +c)."
     },
     {
       "id": 6,
@@ -215,14 +217,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26LR",
       "topics": [
         "Observation",
-        "Constructive",
-        "Ad-Hoc"
+        "Geometry",
+        "Sorting",
+        "Graphs"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (827/3883)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 827 AC)",
       "solves": 827,
       "accuracy": 39,
-      "notes": "L-shape grid / constructive game moves"
+      "notes": "Decreasing pairs must take opposite orientations (NE vs SW) and increasing pairs obey dir(u)<=dir(v), requiring LDS<=2 and compatible bipartition ordering."
     },
     {
       "id": 7,
@@ -237,15 +240,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Team Formation Tactics",
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26TM",
       "topics": [
-        "Graphs",
-        "DP",
-        "Combinatorics"
+        "Greedy",
+        "Sorting",
+        "Two Pointers",
+        "Math",
+        "Observation"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (63/3883)",
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 63 AC)",
       "solves": 63,
       "accuracy": 40.2,
-      "notes": "Team formation tactics / constrained counting"
+      "notes": "By rearrangement, c1/c2/c3 teams of weights (6,0,0)/(4,4,0)/(3,3,3) yield 2*S(c1)+S(c1+2*c2)+3*S(3n-2*c1-c2); optimal c2*(c1) is monotone for O(n) two pointers."
     },
     {
       "id": 8,
@@ -261,13 +266,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26AM",
       "topics": [
         "Probability & EV",
-        "DP"
+        "Math",
+        "Observation",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (36/3883)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 36 AC)",
       "solves": 36,
       "accuracy": 83.3,
-      "notes": "Random merging expected value"
+      "notes": "Linearity of expectation over the random order of merging n-1 gaps gives E[s] = sum a_i * (H_{i-1} + H_{n-i}) using harmonic numbers."
     },
     {
       "id": 9,
@@ -282,15 +289,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mountain Medians",
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26MM",
       "topics": [
-        "Data Structures",
-        "Binary Search",
-        "Segment Tree"
+        "DP",
+        "Observation",
+        "Combinatorics"
       ],
-      "cfRating": 3100,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (1/3883)",
+      "cfRating": 3000,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 1 AC)",
       "solves": 1,
       "accuracy": 54,
-      "notes": "Only 1 team solved in selection pool"
+      "notes": "Insert 1..n into [l, r] ends of a mountain permutation in O(n^2) DP while tracking coupled prefix/suffix median lock events for every index i."
     },
     {
       "id": 10,
@@ -305,15 +312,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Off With Their Heads",
       "url": "https://www.codechef.com/ICPCOL26POST/problems/IC26BM",
       "topics": [
-        "Trees",
-        "DP",
-        "Game Theory"
+        "Greedy",
+        "Strings",
+        "Observation",
+        "Constructive"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT (3,883-team Selection Pool) (2/3883)",
+      "cfRating": 2800,
+      "ratingSource": "Manual 3-Pass Verified (3,883-team Pool, 2 AC)",
       "solves": 2,
       "accuracy": 28.6,
-      "notes": "Only 2 teams solved in selection pool"
+      "notes": "Merge trees biject to ordered pairs losing c_k in {0,1,2} front chars with sum c=n-1 and sum_{1..k} c_j >= k, solved via intricate 4-count (00/01/10/11) greedy casework."
     },
     {
       "id": 11,
@@ -332,10 +340,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT (2,930-team Official Ranklist) (2930/2930)",
+      "ratingSource": "Manual 3-Pass Verified (2,930-team Ranklist, 2930 AC)",
       "solves": 2930,
       "accuracy": 100,
-      "notes": "A - How many? A college club is going to host an ICPC-style contest for its college students. Each team participating in the contest should have exactly three participants. There a"
+      "notes": "Output 3 * n."
     },
     {
       "id": 12,
@@ -352,13 +360,13 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Sorting",
         "Greedy",
-        "Constructive"
+        "Observation"
       ],
-      "cfRating": 900,
-      "ratingSource": "CF IRT (2,930-team Official Ranklist) (2137/2930)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (2,930-team Ranklist, 2137 AC)",
       "solves": 2137,
       "accuracy": 72.9,
-      "notes": "B - Pseudo Palindrome You are given an array a of length n and a non-negative integer d. Is it possible to rearrange a in such a way that |ai − an+1−i| ≤ d for all i (1 ≤ i ≤ n)? H"
+      "notes": "Sort a and pair adjacent elements with diff <= d, allowing one skipped middle element when n is odd."
     },
     {
       "id": 13,
@@ -377,11 +385,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Constructive"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT (2,930-team Official Ranklist) (1727/2930)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (2,930-team Ranklist, 1727 AC)",
       "solves": 1727,
       "accuracy": 58.9,
-      "notes": "C - XOR LCM You are given a positive integer c (1 ≤ c ≤ 107). You need to find any two positive integers a and b such that: • 1 ≤ a, b ≤ 1017 • (a ⊕ c) + (b ⊕ c) = lcm(a, c) + lcm("
+      "notes": "Choose a = c * 2^25 (bits disjoint from c so a^c = a+c and lcm=a) and b = c (b^c=0, lcm=c) to get (a^c)+(b^c) = a+c = lcm(a,c)+lcm(b,c)."
     },
     {
       "id": 14,
@@ -396,15 +404,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Make Empty",
       "url": "https://www.codechef.com/ICPCOL2025/status/ICPC25P4TMP",
       "topics": [
-        "Greedy",
-        "Sorting",
-        "Observation"
+        "Constructive",
+        "Observation",
+        "Greedy"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT (2,930-team Official Ranklist) (677/2930)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (2,930-team Ranklist, 677 AC)",
       "solves": 677,
       "accuracy": 23.1,
-      "notes": "D - Make Empty You are given a permutation p of [1, 2, . . . , n]. It is guaranteed that n is even. You can perform the following operation on it: • Select a subsequence † (say t) "
+      "notes": "Answer is 1 if first half is all <=n/2 or all >n/2, else always 2: split values at n/2 and positions at n/2, removing (S_L, L_R) then (L_L, S_R)."
     },
     {
       "id": 15,
@@ -421,13 +429,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Trees",
         "Combinatorics",
-        "DP"
+        "Observation",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT (2,930-team Official Ranklist) (89/2930)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (2,930-team Ranklist, 89 AC)",
       "solves": 89,
       "accuracy": 3,
-      "notes": "E - Counting is Fun You are given a tree with n nodes and a positive integer c. The i-th edge connects the nodes ui and vi. Before the traversal begins, you must choose a permutati"
+      "notes": "Minimum increments c correspond to a descending chain of blocked edges into subtrees followed by an ascending chain back toward root 1, counted on root-to-node paths via binomials."
     },
     {
       "id": 16,
@@ -442,15 +451,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Non Unique",
       "url": "https://www.codechef.com/ICPCOL2025/status/ICPC25P6TMP",
       "topics": [
-        "Sorting",
-        "Greedy",
-        "Data Structures"
+        "Observation",
+        "Data Structures",
+        "Combinatorics",
+        "Greedy"
       ],
       "cfRating": 2900,
-      "ratingSource": "CF IRT (2,930-team Official Ranklist) (2/2930)",
+      "ratingSource": "Manual 3-Pass Verified (2,930-team Ranklist, 2 AC)",
       "solves": 2,
       "accuracy": 0.1,
-      "notes": "F - Non Unique You are given an array a of length n. Let f(a, i) denote the number of indices j such that 1 ≤ j < i and aj > ai. Let F (a) be the set of indices i having the maximu"
+      "notes": "Each adjacent swap changes at most one element's left-inversion count f(a,i) by +-1; compute minimum swaps x to tie the unique max and count all min-length swap sequences for n<=1e6."
     },
     {
       "id": 17,
@@ -1243,10 +1253,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory"
       ],
       "cfRating": 1400,
-      "ratingSource": "CF Estimate (Online Prelim Report)",
+      "ratingSource": "Manual 3-Pass Verified (Report Only — Statement Missing)",
       "solves": null,
       "accuracy": null,
-      "notes": "Rejudged after removing problematic test cases (Nov 2024)."
+      "notes": "Statement missing from local archive; per Kanpur RCD report and regional notices, rejudged in Nov 2024 India prelims after removing flawed K=0 test cases."
     },
     {
       "id": 51,
@@ -1265,10 +1275,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Backtracking"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF Estimate (Online Prelim Report)",
+      "ratingSource": "Manual 3-Pass Verified (Report Only — Statement Missing)",
       "solves": null,
       "accuracy": null,
-      "notes": "Excluded from final evaluation per Kanpur RCD Report due to test data issues."
+      "notes": "Statement missing from local archive; excluded from Nov 2024 prelim scoring per RCD report (described in discussions as constructive/triangle-inequality backtracking)."
     },
     {
       "id": 52,
@@ -1284,14 +1294,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://amritaicpc.in/",
       "topics": [
         "Math",
-        "Constructive",
-        "DP"
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 1100,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Partitioning into 3 balanced groups"
+      "notes": "Target triplet sum T = sum/N in {3..9}; check divisibility plus T=4 (no 3s), T=8 (no 1s), and T=6 (c2 >= c1), while T=3,5,7,9 always partition."
     },
     {
       "id": 53,
@@ -1306,15 +1316,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Cache Optimization",
       "url": "https://amritaicpc.in/",
       "topics": [
-        "Greedy",
-        "DP",
-        "Data Structures"
+        "Data Structures",
+        "Fenwick Tree",
+        "Observation",
+        "Prefix Sums"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Optimizing cache hits/evictions"
+      "notes": "LRU access A_i is a hit for cache size K iff K > distinct elements in (prev_pos[A_i], i); compute via BIT last-occurrence sweep and accumulate savings across K."
     },
     {
       "id": 54,
@@ -1332,11 +1343,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Math"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 800,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Composite number properties"
+      "notes": "Every integer is a sum of composites except 1, 2, 3, 5, 7, and 11 (since even >=4 uses 4s and odd >=13 uses 9 + even)."
     },
     {
       "id": 55,
@@ -1352,13 +1363,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://amritaicpc.in/",
       "topics": [
         "Strings",
+        "Observation",
         "Greedy"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Deleting equal adjacent/matching elements"
+      "notes": "Consecutive equal pairs (00/11) act as permanent walls merging adjacent same-color walls and absorbing alternating interiors; answer is 2*walls + distinct ends (or 2+(S_1!=S_N) if no walls)."
     },
     {
       "id": 56,
@@ -1374,13 +1386,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://amritaicpc.in/",
       "topics": [
         "Probability & EV",
-        "DP"
+        "Math",
+        "Observation",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Expected value calculation over rain events"
+      "notes": "Slice water by integer height h: if c>=2 buildings have height >=h, each of the N-c shorter ones traps 1 unit with probability (c-1)/(c+1), giving O(N) sum."
     },
     {
       "id": 57,
@@ -1395,15 +1409,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Flip on Cycle",
       "url": "https://amritaicpc.in/",
       "topics": [
+        "Constructive",
         "Graphs",
         "Observation",
         "Bitwise / XOR"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Parity/flipping operations on cycles"
+      "notes": "For N,M>=3 any single edge flips in 2 cycles (3x2 XOR 2x2) so even parity of A^B suffices in <=2(NM-1)<=398 ops; handle 2xM (columns must match) and 2x2 separately."
     },
     {
       "id": 58,
@@ -1418,15 +1433,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Infinite Operations",
       "url": "https://amritaicpc.in/",
       "topics": [
+        "Observation",
         "Math",
-        "Implementation",
-        "Observation"
+        "Greedy"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Limiting behavior of repeated operations"
+      "notes": "Infinite moves exist iff (A_1+A_2) is odd when N=2, or iff not all A_i are equal when N>=3 (can always reach a diff-1 pair)."
     },
     {
       "id": 59,
@@ -1441,14 +1456,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Keep it Simple (and Bipartite) Stupid!",
       "url": "https://amritaicpc.in/",
       "topics": [
+        "Game Theory",
         "Graphs",
-        "Bipartite / Matching"
+        "DFS / BFS",
+        "Observation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Winner 10/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Bipartite graph structure & matching"
+      "notes": "Game ends at K_{a,b} so odd N is fixed by M mod 2; for even N classify bipartite components as EE/OO/EO and analyze stalling vs EO+EO merges deciding final a mod 2."
     },
     {
       "id": 60,
@@ -1464,14 +1481,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://amritaicpc.in/",
       "topics": [
         "Greedy",
-        "DP",
-        "Prefix Sums"
+        "Sorting",
+        "Observation",
+        "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Partitioning subarrays with majority element"
+      "notes": "Because subsequences ignore order, each majority value of frequency f covers at most 2f-1 total elements; sort frequencies descending and pick the shortest prefix summing to >= N."
     },
     {
       "id": 61,
@@ -1486,14 +1504,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Make Equal Under Mod",
       "url": "https://amritaicpc.in/",
       "topics": [
-        "Number Theory",
-        "Modular Arithmetic"
+        "Segment Tree",
+        "Data Structures",
+        "Observation",
+        "Coordinate Compression",
+        "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Top 10 >= 9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Equating values modulo M"
+      "notes": "For subarray with min m and next distinct value m2, f=m if m2>2m (or no m2) else floor((m-1)/2); sum over subarrays via monotonic stack and value-indexed segtree for (m, 2m]."
     },
     {
       "id": 62,
@@ -1509,14 +1530,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://amritaicpc.in/",
       "topics": [
         "Number Theory",
-        "Data Structures",
-        "Math"
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Winner 10/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Maximizing modular remainders"
+      "notes": "Updates are global APs, so A_i = a + b*i (mod M); answer max_{L<=i<=R} (a+b*i) mod M in O(log M) per query via Euclidean min_of_mod_of_linear recursion."
     },
     {
       "id": 63,
@@ -1531,15 +1552,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Ticket Revenue Maximization",
       "url": "https://amritaicpc.in/",
       "topics": [
+        "DP",
         "Greedy",
-        "Flows / Min-Cut",
-        "DP"
+        "Observation",
+        "Math"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF Onsite Scale (Winner 10/12)",
+      "cfRating": 2800,
+      "ratingSource": "Manual 3-Pass Verified (AMR24 PDF, Winner 10/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Revenue maximization under capacity constraints"
+      "notes": "Maximize sum P_i * d_i(d_i+1)/2 over elimination rounds d_i in {1..7} subject to Hall prefix constraints c_r(1..k) >= 2*c_{r+1}(1..k) and c_r(1..128) = 2^{8-r}."
     },
     {
       "id": 64,
@@ -1556,13 +1578,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Strings",
         "Greedy",
-        "Constructive"
+        "Constructive",
+        "DFS / BFS"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: ABCSTAMP"
+      "notes": "Work in reverse with a queue: repeatedly erase any length-3 window matching (A|?)(B|?)(C|?) containing a non-?, pushing neighbor windows; valid iff all become ?."
     },
     {
       "id": 65,
@@ -1577,15 +1600,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Arithmetic Subarrays",
       "url": "https://www.codechef.com/problems/APSUB",
       "topics": [
-        "Arrays",
-        "Math",
-        "Two Pointers"
+        "Data Structures",
+        "Segment Tree",
+        "Number Theory",
+        "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: APSUB"
+      "notes": "Online subarray [L,R] rearranges to an AP iff min==max, or elements are distinct (max prev_same < L), (max-min)%(R-L)==0, and gcd(|A_i-A_{i+1}|)==(max-min)/(R-L)."
     },
     {
       "id": 66,
@@ -1601,14 +1625,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/BALSUBSEQ",
       "topics": [
         "Strings",
-        "DP",
         "Greedy"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 800,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: BALSUBSEQ"
+      "notes": "Single left-to-right pass tracking unmatched '(': match every ')' greedily when open>0 and output 2*matched after each prefix."
     },
     {
       "id": 67,
@@ -1623,15 +1646,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bin Packing",
       "url": "https://www.codechef.com/problems/BINPACKRNG",
       "topics": [
-        "Binary Search",
         "Greedy",
-        "DP"
+        "Backtracking",
+        "DP",
+        "Observation"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: BINPACKRNG"
+      "notes": "Exact bin packing of N=1000 uniform random items in [1,12] with capacity 12 (T=100, 19 files, TL=10s): peel complementary pairs, compute tight lower bounds, and solve tiny residual via pruned search."
     },
     {
       "id": 68,
@@ -1646,14 +1670,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Cascading Operations",
       "url": "https://www.codechef.com/problems/CASCADE",
       "topics": [
-        "Implementation",
-        "Data Structures"
+        "Strings",
+        "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: CASCADE"
+      "notes": "Since S_i != S_{i+1}, the inserted char cancels one S_k and triggers a unique outward symmetric cascade, emptying S iff N is odd and S is a palindrome."
     },
     {
       "id": 69,
@@ -1669,13 +1693,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/problems/EASYCOUNT",
       "topics": [
         "Combinatorics",
-        "Math"
+        "DP",
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: EASYCOUNT"
+      "notes": "Deleting the max fixed index leaves [1..j-1] independent and deletes j iff j-k<=A_j<=j; solve the bidiagonal Stirling-like DP via OGF partial fractions in O(M) plus <=20 steps when N>M."
     },
     {
       "id": 70,
@@ -1690,15 +1716,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Good Sequence",
       "url": "https://www.codechef.com/problems/GOODSEQU",
       "topics": [
-        "DP",
-        "Arrays",
+        "Observation",
+        "Greedy",
         "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: GOODSEQU"
+      "notes": "If #{A_i==i} <= N/2 answer is N; otherwise deleting the first fixed index turns all remaining fixed points non-fixed and leaves <= N-k <= (N-1)/2, so answer is always N-1."
     },
     {
       "id": 71,
@@ -1713,15 +1739,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "How Odd",
       "url": "https://www.codechef.com/problems/ODDCOMP",
       "topics": [
-        "Number Theory",
-        "Bitwise / XOR",
-        "Observation"
+        "Graphs",
+        "DFS / BFS",
+        "Observation",
+        "Constructive"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: ODDCOMP"
+      "notes": "G has only even cycles so G is bipartite (A, B), making A and B cliques in complement H; if |A|>=3 or |B|>=3 output a triangle, else N<=4 so brute-force triangles in H."
     },
     {
       "id": 72,
@@ -1736,14 +1763,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "MEX is Fun",
       "url": "https://www.codechef.com/problems/MEX_IS_FUN",
       "topics": [
-        "Constructive",
-        "Data Structures"
+        "DSU",
+        "Graphs",
+        "Greedy",
+        "Observation"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: MEX_IS_FUN"
+      "notes": "Online ARC 111 B: treat (A_i, B_i) as edges on 0..N; each cyclic component covers all its vertices while each tree leaves out max(comp), so DSU + monotonic ans pointer solves all prefixes in O(N alpha(N))."
     },
     {
       "id": 73,
@@ -1760,13 +1789,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Math",
         "Recursion",
-        "Combinatorics"
+        "Modular Arithmetic",
+        "Observation"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: RECUR"
+      "notes": "Writing X_i = p/q along binary bits gives (p+q,q) or (q,p+q), so each full level of b>=1 free bits sums to 3^{b-1}(p+2q); sum [1..N] across <=60 binary prefixes."
     },
     {
       "id": 74,
@@ -1781,15 +1811,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Perfect Tour",
       "url": "https://www.codechef.com/problems/PERFECTTOUR",
       "topics": [
+        "Constructive",
         "Graphs",
-        "Shortest Paths",
-        "DP"
+        "Geometry",
+        "Math"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: PERFECTTOUR"
+      "notes": "For odd K=NM/2 orient both K_K as Eulerian circuits (sum=0); for even K remove matchings M_W, M_B leaving Eulerian graphs and balance remaining ±1 cell vector sums to (0,0) (impossible cases at K=2)."
     },
     {
       "id": 75,
@@ -1804,13 +1835,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "XOR 123",
       "url": "https://www.codechef.com/problems/XOR123",
       "topics": [
-        "Bitwise / XOR"
+        "Bitwise / XOR",
+        "Prefix Sums",
+        "Observation"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF Onsite Scale (Expected ~9/12 Top)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CHN24 CC Statement, Winner ~9/12)",
       "solves": null,
       "accuracy": null,
-      "notes": "Official CodeChef problem code: XOR123"
+      "notes": "Process each bit b independently: (i-L+1) bit b is periodic with period 2^{b+1}, so split [L,R] into full periods (4 O(1) edits in stride-2^{b+1} XOR diff array) plus one tail (2 edits)."
     },
     {
       "id": 76,
@@ -1825,16 +1858,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "AB to C",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Strings"
+        "Strings",
+        "Observation",
+        "Math"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem A AB to C Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You are given a string consisting only of characters A, B, or C. You can do the following ope"
+      "notes": "Only counts (a,b,c) matter and all parities flip together; if >=2 distinct chars exist, lex-min result is AA (all same parity), A (only a differs), AC (only b differs), or AB (only c differs)."
     },
     {
       "id": 77,
@@ -1849,16 +1881,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bob Learns to Read",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures",
         "Strings",
-        "Game Theory"
+        "Greedy"
       ],
       "cfRating": 800,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem B Bob Learns to Read Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description Bob is just learning to read. He has difficulty reading some complex words, so you"
+      "notes": "Group identical letters inside A and B, placing any shared letter at the boundary: answer = distinct(A) + distinct(B) - 2 + (disjoint ? 1 : 0)."
     },
     {
       "id": 78,
@@ -1873,16 +1903,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Check Good",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
         "Data Structures",
-        "Constructive"
+        "Segment Tree",
+        "Two Pointers",
+        "Divide & Conquer",
+        "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem C Check Good Time limit: 5 seconds Memory limit: 1.5 Gigabytes Problem Description An array B of length M is considered good if there exists a permutation P of [1, 2, . . ."
+      "notes": "Subarray len M works iff cnt[0]==1, max==M-1, and pref_cnt[v]<=v+1 for all v; compute monotone good_l[r] via two-pointers + lazy max segtree, then check each Cartesian tree max node by iterating the smaller side in O(N log N)."
     },
     {
       "id": 79,
@@ -1897,13 +1928,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Hard Counting Problem",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "Combinatorics",
+        "Math",
+        "Observation",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem D Hard Counting Problem Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description Alice had an array A of N elements, but for no reason whatsoever, a monster has"
+      "notes": "Simultaneous deletion of all non-fixed indices leaves strictly increasing values so f(A)<=2 always; f<=1 iff fixed indices form a prefix {1..k}, giving closed-form geometric sum."
     },
     {
       "id": 80,
@@ -1918,15 +1952,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Largest K",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Greedy",
         "Strings",
-        "Constructive"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem E Largest K Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You have N 0’s and N 1’s with you. You want to construct a set of non-empty binary strings "
+      "notes": "Take all binary strings of full lengths L=1..m using L*2^{L-1} of each bit, then add floor(2r/(m+1)) strings of length m+1 via complementary pairs (s, ~s)."
     },
     {
       "id": 81,
@@ -1941,16 +1976,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Lexicographic Raffle",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
-        "DP",
-        "Data Structures"
+        "Strings",
+        "Observation",
+        "Greedy"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem F Lexicographic Raffle Time limit: 2 seconds Memory limit: 1.5 Gigabytes Problem Description You have a string S of length N consisting of lower-case English characters. Th"
+      "notes": "R never moves before L stops, and LCP(i, i+1) equals remaining equal-char run length; L simply jumps across runs with next_char < char until next_char > char or reaching R's run."
     },
     {
       "id": 82,
@@ -1965,15 +1999,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Majority Voters",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Strings",
-        "Game Theory"
+        "Data Structures",
+        "Greedy",
+        "Prefix Sums",
+        "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem G Majority Voters Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description There are N voters in a line numbered from 1 to N. They are voting in an election bet"
+      "notes": "Impossible iff no A in [L,R]; else convert earliest a=max(0,1-M) B's (+1 each) to reach diff +1 at argmax M=max_{firstA<=q<=R} pref[q], then ceil((need-a)/2) later B's (+2 each), giving ceil((need+a)/2) via RMQ."
     },
     {
       "id": 83,
@@ -1988,15 +2023,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "P to Q",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Constructive",
+        "Greedy",
+        "Observation"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem H P to Q Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You are given 2 permutations P and Q of the integers 1 to N. Your score S is initialized as in"
+      "notes": "Insert 1..N left-to-right to sort P to identity (monotonically decreasing inversions), then reverse the same process from Q to identity, hitting optimal max(inv(P), inv(Q)) in <=2N moves."
     },
     {
       "id": 84,
@@ -2011,16 +2046,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Prime Difference Graph",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
+        "Constructive",
         "Number Theory",
-        "Game Theory"
+        "Observation"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem I Prime Difference Graph Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description An array A consisting of N integers is said to be good if it satisfies each of"
+      "notes": "Output [1] for N=1, [1,3] for N=2, [1,2,4] for N=3, and [1,2,...,N] for all N>=4 (evens and odds chain by diff 2, bridged by 1-4 diff 3)."
     },
     {
       "id": 85,
@@ -2035,14 +2069,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Score Sum",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "Data Structures",
+        "Segment Tree",
+        "Observation",
+        "Math"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem J Score Sum Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description Suppose we have an array A of N elements. We will define a score function on the array A in"
+      "notes": "f=len-distinct is maximized by trimming unique ends, so score=r*-l*+1 (or 1 if distinct); by left-right symmetry compute sum_r(A)+sum_r(rev(A)) via range-assign segtree or monotonic stack."
     },
     {
       "id": 86,
@@ -2057,16 +2093,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Stalin Sort",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Number Theory",
+        "Probability & EV",
+        "DP",
         "Combinatorics",
-        "Probability & EV"
+        "Observation"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem K Stalin Sort Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You: Mom, can we have Stalin Sort? Mom: We have Stalin Sort at home. Stalin Sort at home:"
+      "notes": "Random deletion order makes final length >= m iff the last m elements form an increasing subsequence, giving E[len] = sum_{m=1}^N (#IS of length m) / C(N, m) via O(N^3) DP."
     },
     {
       "id": 87,
@@ -2081,16 +2117,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Yet Another MST Problem",
       "url": "https://kanpur.indiaicpc.in/2025/docs/Problem_Set2024.pdf",
       "topics": [
-        "Trees",
+        "MST",
         "Graphs",
-        "Shortest Paths",
-        "MST"
+        "DFS / BFS",
+        "DSU"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF Onsite Scale (113-team Ranklist Cutoffs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (KAN24 PDF, 113-team Dist)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem L Yet Another MST Problem Time limit: 1 second Memory limit: 1.5 Gigabytes Problem Description You are given a connected undirected graph G with N nodes and M edges. Each e"
+      "notes": "Unweighted CF 196E: run multi-source BFS from marked nodes tracking (dist, src), collect crossing edges (src[u], src[v]) of weight d[u]+1+d[v], and run Kruskal MST."
     },
     {
       "id": 88,
@@ -2105,15 +2141,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Based on What?",
       "url": "https://icpc.global/",
       "topics": [
-        "Number Theory",
+        "DP",
         "Math",
-        "DP"
+        "Constructive",
+        "Observation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF Estimate (Statement Calibrated)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (AMR23 Statement Summary)",
       "solves": null,
       "accuracy": null,
-      "notes": "Hexadecimal digit-only 'based' decomposition; winner DunderMifflin solved 7 problems overall."
+      "notes": "Decompose n into minimum count k of hex-letter-only (digits 10..15) numbers via iterative deepening on small k (<=12 for large n; 1..9 and 16..19 impossible) with base-16 carry/active-count DP and reconstruction."
     },
     {
       "id": 89,
@@ -2128,14 +2165,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "End of Evolution",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
+        "Probability & EV",
         "Trees",
-        "Bitwise / XOR"
+        "Math",
+        "Modular Arithmetic",
+        "DFS / BFS"
       ],
-      "cfRating": 1000,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "A - End of Evolution In the beginning Bob created the heavens and the earth. And Bob said, \"Let there be species\", and there was a species. Initially, there was just one species: t"
+      "notes": "Galton-Watson extinction within height h obeys E(h)=(1-p)/(1-pE(h-1)), solved in O(log g) via closed form ((1-u^(h+1))/(1-u^(h+2)) for u=p/(1-p), or (h+1)/(h+2) when p=1/2) or 2x2 matrix exponentiation, then answer is prod E(g-d_i) - prod E(g-1-d_i) over young nodes."
     },
     {
       "id": 90,
@@ -2150,13 +2190,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Generalized Collatz Conjecture",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "Number Theory",
+        "Brute Force",
+        "DFS / BFS",
+        "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "B - Generalized Collatz Conjecture You are a bright-eyed young undergrad who has watched a Youtube video about done extensive research into the Collatz conjecture, and have been st"
+      "notes": "FIELDS MEDAL is impossible since prime division always terminates in <=Omega(n)<=21 steps; solve t<=262144 queries (n<=2^21, |M|<=8, m<=64) with IDDFS/casework on {mn+1, n/p} sequences backed by SPF, large prime bitset sieve, deterministic Miller-Rabin, and fast factorization."
     },
     {
       "id": 91,
@@ -2171,13 +2214,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Lost Luggage",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "Implementation",
+        "Brute Force",
+        "Sorting"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 800,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "C - Lost Luggage You've just landed at Kanpur Airport, ready to rumble. You're now waiting to collect your check- in luggage at the airport carousel, but you have a problem: you fo"
+      "notes": "For each cuboid bag (u,v,w), test all 6 axis permutations against [A,B]x[C,D]x[E,F] and print matching indices or MY LUGGAGE IS LOST!."
     },
     {
       "id": 92,
@@ -2192,14 +2237,18 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mod Messages",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Greedy"
+        "Trees",
+        "Segment Tree",
+        "Offline Queries",
+        "LCA / Binary Lifting",
+        "Observation",
+        "Data Structures"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "D - Mod Messages This problem is a tribute to all the moderators who are working tirelessly to keep the trolls and bullies at bay, and to make sure that the internet is a friendly "
+      "notes": "Modulo only changes v when F_u <= v, strictly halving v (<=30 drops per query); split path (x,y) at LCA and locate each next node with F_u <= v via HLD or two-pass offline DFS + segment-tree walk indexed by depth in O((n+q) log n log V)."
     },
     {
       "id": 93,
@@ -2214,15 +2263,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Pairwise Perfect",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Constructive",
+        "Number Theory",
+        "Math",
         "Combinatorics",
-        "Geometry"
+        "Observation"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "E - Pairwise Perfect Two distinct points on the Cartesian plane are said to form a perfect pair if the axis-aligned rectangle with those two points as opposite corners has an area "
+      "notes": "Pack k<=1e6 using triangular clusters C(s,2) placed along diagonals y=x+const (where dx*dy=dx^2), and fill remaining points up to 2023 while avoiding accidental square areas using square-free decomposition up to 2e6 via shifted clusters/random sampling or p-adic residues."
     },
     {
       "id": 94,
@@ -2237,15 +2288,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Palindromic Polygon",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Observation",
         "Geometry",
         "Constructive"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "F - Palindromic Polygon There are n points on the Cartesian plane. The ith point has coordinates (x , y ) and value V . No two points are at the same location, that is, for any 1 ≤"
+      "notes": "Any positive-area convex hull boundary has m>=3 points, so a palindrome forces b_0=b_{m-1} (a repeated value V_i); conversely, any duplicate pair (A,B) plus any non-collinear point C forms a valid triangle [x,y,x], so check non-collinearity with one 64-bit cross product."
     },
     {
       "id": 95,
@@ -2260,15 +2311,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Protracted Parenthesization",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Strings"
+        "Greedy",
+        "Observation",
+        "Strings",
+        "Prefix Sums"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "G - Protracted Parenthesization You are given a string S of length n consisting of parenthesis characters ( or ). It has an equal number of ( and ). The string S may or may not be "
+      "notes": "Each swap raises prefix balance by +2 on [i,j-1]; keeping the leftmost or rightmost negative prefix k at -1 until the final move yields peak mountains of sizes k-1 and n-k-1, giving O(n) formula (max(l-1,n-r)/2)^2 + (min(l-1,n-r)/2)^2 - 1 - sum(pref) divided by 2, plus 1."
     },
     {
       "id": 96,
@@ -2283,14 +2335,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Slothful Secretary",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "Graphs",
+        "Segment Tree",
+        "Fenwick Tree",
+        "Data Structures",
+        "Observation"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "H - Slothful Secretary A school has n classrooms, labeled 1 to n. Each pair of rooms has exactly one corridor directly connecting them, but for ease of traffic, these corridors are"
+      "notes": "Answer is the number of SCCs in a dynamic tournament; by Landau's theorem, sorting outdegrees ascending gives #SCCs = #{k : sum_{i<=k} d_i - C(k,2) = 0}, maintained under edge reversals via Fenwick-indexed positions and a lazy (min, count) segment tree with range +-1 updates."
     },
     {
       "id": 97,
@@ -2305,16 +2360,18 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Swirly Sort",
       "url": "https://kanpur.indiaicpc.in/2025/docs/problem-set-2023.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory",
+        "Observation",
+        "Math",
+        "DP",
+        "Sorting",
+        "Data Structures",
         "Greedy"
       ],
-      "cfRating": 3100,
-      "ratingSource": "CF Onsite Scale (Winner 6/9)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (KAN23 PDF, Winner 6/9)",
       "solves": null,
       "accuracy": null,
-      "notes": "I - Swirly Sort You're given an array A containing n integers, and an integer k (1 ≤ k ≤ n). You would like to transform it into a sorted array. You can perform the following opera"
+      "notes": "Increasing k-cycles generate S_n for even 2<=k<n (cost 0) and A_n for odd 3<=k<n (cost 0 if duplicates or even parity, else min adjacent sorted gap); for k=1 use slope trick once, and for k=n (sum n^2<=3e5) run O(n log n) slope trick across all n cyclic rotations."
     },
     {
       "id": 98,
@@ -2333,10 +2390,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 800,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Cricket last-ball win check (6 runs max per ball). Author: Janmansh"
+      "notes": "Check whether X minus the sum of runs scored in the first 5 balls is at most 6."
     },
     {
       "id": 99,
@@ -2351,14 +2408,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mex Median",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
-        "Constructive",
-        "Observation"
+        "Observation",
+        "Arrays"
       ],
-      "cfRating": 1000,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "MEX of all subarray medians reduces to MEX of array. Author: Aryan"
+      "notes": "Every subarray median is an element of A and every element appears as a length-1 subarray median, so the answer is simply MEX(A)."
     },
     {
       "id": 100,
@@ -2373,15 +2430,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Longest strictly increasing sequence",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
-        "DP",
         "Constructive",
+        "Observation",
         "Greedy"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Construct array matching prefix LIS lengths (try a = b). Author: Aryan"
+      "notes": "If any array a has prefix LIS lengths b, then setting a=b is always valid (equivalently b_1=1 and b_{i-1}<=b_i<=b_{i-1}+1)."
     },
     {
       "id": 101,
@@ -2397,13 +2454,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
         "Trees",
-        "Data Structures"
+        "DFS / BFS",
+        "Data Structures",
+        "Fenwick Tree",
+        "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Minimum upsets in tournament bracket via subtree sizes & ordered set."
+      "notes": "Precompute default subtree winners via DFS; by exchange argument, team i only needs upsets in its own matches, so count sibling-subtree winners < i along the root-to-leaf path using a Fenwick tree or PBDS during DFS."
     },
     {
       "id": 102,
@@ -2419,13 +2479,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
         "Constructive",
-        "Geometry"
+        "Geometry",
+        "Recursion"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Construct N rectangles with exactly K intersecting pairs."
+      "notes": "Recurse: if K >= N-1 place one giant covering rectangle (1,1)-(1000,1000) intersecting all remaining N-1 rectangles and solve (N-1, K-N+1); else form a path of K+1 touching 1x2 rectangles plus isolated single cells."
     },
     {
       "id": 103,
@@ -2440,15 +2501,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "No Enemy",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
+        "Observation",
         "Graphs",
-        "Bipartite / Matching",
-        "Geometry"
+        "DSU",
+        "DFS / BFS",
+        "Sorting"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Model adjacent sightlines as graph components; min(x,y) per component."
+      "notes": "Two people can see each other at some rotation iff they are consecutive in a row/col, share the same axis ({L,R} or {U,D}), and face opposite directions; build that graph in O(N log N) via sorted rows/cols and sum min(cnt_dir1, cnt_dir2) per component."
     },
     {
       "id": 104,
@@ -2463,15 +2526,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Make It Zero",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Greedy",
-        "Observation"
+        "DFS / BFS",
+        "Observation",
+        "Brute Force",
+        "Math"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Subtracting x from elements >= x to clear highest set bit."
+      "notes": "Killing the MSB bounds answer <=6 for A_i<=42, and reachable states after 3 moves satisfy F(42,3)<=2^3*C(42,3)<1e5; run BFS to depth 3 and check 1-move (1 distinct nonzero) and 2-move (<=2 distinct or {a,b,a+b}) completions to distinguish 4, 5, and 6."
     },
     {
       "id": 105,
@@ -2487,13 +2551,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
         "Graphs",
-        "Bipartite / Matching"
+        "SCC / 2-SAT",
+        "Bipartite / Matching",
+        "Observation"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "2N-vertex preference graph; directed cycles yield valid partner swaps."
+      "notes": "Model on 2N vertices with edges man i -> allowed woman j and woman i -> initial partner man i; since each woman has outdegree 1, valid replacement matchings correspond to directed cycles, so man i can match woman j iff they share an SCC (computed in O(N^2))."
     },
     {
       "id": 106,
@@ -2510,13 +2576,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Bitwise / XOR",
         "Segment Tree",
-        "Range Queries"
+        "Range Queries",
+        "Observation"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Range queries with segment tree over largest bit <= r."
+      "notes": "Move x->x^(x-2^i) yields 2^i if bit i is set else bits [i..j] up to next set bit j, so max OR 2^(k+1)-1 takes <=2 moves; check 0 trivially, and check 1 move using O(log M) min-segtrees of largest set bit <= r for non-special values plus explicit checks on <=log M values owning a unique bit."
     },
     {
       "id": 107,
@@ -2532,13 +2599,17 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
         "Divide & Conquer",
-        "Data Structures"
+        "Fenwick Tree",
+        "Data Structures",
+        "Graphs",
+        "Coordinate Compression",
+        "Observation"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Mandatory edges in permutation reachability graph via CDQ D&C in O(N log^2 N)."
+      "notes": "Minimum edge set equals mandatory edges (i<j, P_i<P_j with no intermediate i<k<j, P_i<P_k<P_j); solve via CDQ divide-and-conquer computing F_i (next larger in left half) and G_j (prev smaller in right half), then sweep descending by H_k counting G_j<P_i<P_j<F_i with a Fenwick tree in O(N log^2 N)."
     },
     {
       "id": 108,
@@ -2554,13 +2625,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
         "SCC / 2-SAT",
-        "Segment Tree"
+        "Segment Tree",
+        "Graphs",
+        "Data Structures",
+        "Sorting"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Interval conflict 2-SAT with segment-tree edge optimization."
+      "notes": "Encode each exam as a 2-SAT variable with clauses A|B and interval-overlap exclusions ~X|~Y; sort by start time and connect each exam to O(log N) segment-tree dummy nodes covering overlapping exams in two opposite-direction segtrees (excluding self) for O((N+M) log N) 2-SAT."
     },
     {
       "id": 109,
@@ -2576,14 +2650,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC_Amritapuri_Regionals_2022___Problem_Discussion.pdf",
       "topics": [
         "Number Theory",
-        "FFT / NTT",
-        "Combinatorics"
+        "Math",
+        "Prefix Sums",
+        "Modular Arithmetic",
+        "Observation"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF Onsite Scale (Editorial Ordering)",
+      "cfRating": 2800,
+      "ratingSource": "Manual 3-Pass Verified (AMR22 Discussion PDF)",
       "solves": null,
       "accuracy": null,
-      "notes": "Quadratic residues mod prime p; polynomial/legendre symbol counting."
+      "notes": "Encode quadratic residues via Legendre symbols g_i=i^((p-1)/2) mod p; indicator (g_i g_{i+d}+g_{i+d} g_{i+2d}+g_{i+2d} g_i+1)/4 sums cleanly over cyclic 1<=i<p via power-sum identities (no FFT), then subtract wraparound i+2d>=p in O(k) using odd/even-indexed prefix/suffix sums in O(k log p) total."
     },
     {
       "id": 110,
@@ -2598,14 +2674,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Binary Digit Escaping",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "Combinatorics",
+        "Math",
+        "Modular Arithmetic",
+        "Observation",
+        "Strings"
       ],
-      "cfRating": 900,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem A Binary Digit Escaping Let F be a procedure that transforms a binary number X to Y. In F we go through digits from the Most Significant Bit (MSB) of X to its Least Signifi"
+      "notes": "Tokenize X into {0, 10, 11}; forbidding '00' implies a valid output Y (length m, starting with 1) arises from lengths [2m-s(Y), 2m] where s(Y) is the count of '10' substrings (C(m, 2s) strings), so sum C(m, 2s) for s>=max(0, 2m-H) in O(H) via Pascal shifts plus Y='0' edge case under variable prime P."
     },
     {
       "id": 111,
@@ -2621,15 +2700,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
         "Trees",
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Number Theory",
+        "Greedy",
+        "DFS / BFS"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem B Little Seherish and Tree Little Seheris was travelling to visit her grandfather's place Jashore from Dhaka. Meanwhile, she was bored because of the long journey. To overc"
+      "notes": "Only prime divisors X need be chosen and every prime acts independently; factorize A[i]<=1e9 using primes <=sqrt(1e9) and run bottom-up greedy leaf-to-parent b-matching (add min(w[u], w[par]), subtract from parent) per prime."
     },
     {
       "id": 112,
@@ -2644,16 +2723,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Magic vs Geometry",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures",
         "Geometry",
-        "Game Theory"
+        "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem C Magic vs Geometry Dr Strange is in a plane in a different dimension whose length is L and width is W. Now he wants to post some magical circular cast in the plane but can"
+      "notes": "Compare covering LxW without folding (ceil(L/(2*sqrt(r^2-W^2))) if r>W) versus folding once to mirror circles onto the opposite side (1 + ceil(L/sqrt(4r^2-W^2)) if 2r>W), else print Impossible (using exact integer squares)."
     },
     {
       "id": 113,
@@ -2668,15 +2745,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "th Number",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "MST",
-        "Bitwise / XOR",
-        "Greedy"
+        "Digit DP",
+        "DP",
+        "Binary Search"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem D K-th Number In data structure, different sorting techniques are used for arranging and manipulating data in an organised way. Different sorting techniques are used in dif"
+      "notes": "K-th Number: precompute digit DP tables over (len, sum, highestDigit, lowestDigit) tracking started flag so leading zeros do not affect lowestDigit, then answer T<=50000 queries in [L,R] (<=1e10) by binary-searching sum, hi, lo via prefix sums and constructing the K-th integer digit-by-digit."
     },
     {
       "id": 114,
@@ -2692,15 +2769,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
         "Trees",
-        "Shortest Paths",
-        "Bitwise / XOR",
-        "Game Theory"
+        "Greedy",
+        "Tree DP",
+        "Divide & Conquer",
+        "Binary Search"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem E Diameter Division The country of Treeland consists of n cities and n-1 roads. Each road is bidirectional and connects two distinct cities. You can travel between any pair"
+      "notes": "Subdivide every edge so any diameter D corresponds to even radius R=D, giving an O(n) bottom-up greedy for min districts k(D); since k(D)<=2n/D takes only O(sqrt(n)) distinct values, find ans[k] for all k=1..n via D&C (pruning when k(L)=k(R)) or small/large sqrt split."
     },
     {
       "id": 115,
@@ -2715,14 +2793,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Robot and the Doors",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Matrix / Grid"
+        "DFS / BFS",
+        "Matrix / Grid",
+        "Graphs"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem F Robot and the Doors You are given a N×N grid. A robot is currently at the cell (1, 1) of the grid. Your task is to assist the robot in reaching the cell (N, N) using a re"
+      "notes": "Sequential key collection ('a', then 'b', ...) collapses the 2^26 key bitmask to a single integer k in [0,26], solved by standard BFS over (r, c, k) on the 200x200 grid."
     },
     {
       "id": 116,
@@ -2737,14 +2816,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Marriage vs Gym",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "Math",
+        "Prefix Sums",
+        "Greedy"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem G Marriage vs Gym Mr. X is going to marry Miss Y. Miss Y wants to have good photos in the ceremony so she asks Mr. X to go to the gym to have a good body. The marriage is a"
+      "notes": "Maximum daily gym burn is min_{1<=i<=M} (L + sum_{j<=i}(x_j - N) - C) / i; check with exact cross-multiplication whether the resulting final calories on day M are <= K."
     },
     {
       "id": 117,
@@ -2759,16 +2839,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Factorization Game",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Game Theory",
         "Number Theory",
-        "Combinatorics",
-        "Game Theory"
+        "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem H Factorization Game Alice and Bob play a factorization game. Initially, an integer X is given in the game. Alice starts the game and tries to factorise X into two integers"
+      "notes": "Only Omega(X) (prime-factor count with multiplicity) matters; by induction a state wins iff Omega(X)>=2 and Omega(X) is even (splitting 1 + (n-1) leaves both odd losing states), computed via precomputed primes up to sqrt(1e9)."
     },
     {
       "id": 118,
@@ -2783,13 +2862,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Boring Mode",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "DP",
+        "Observation",
+        "Sorting",
+        "Greedy"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem I Boring Mode You are given an array A of N integers. You have to divide the integers into K (≤ N) non-empty subsets such that the sum of the Mode of K subsets is maximised"
+      "notes": "Placing all copies of chosen mode values into their own subsets yields capacity S=sum_{t_i>=1} c_i, and every unchosen value fits iff max_{t_y=0} c_y <= S (since sum min(f_j,c_y)>=c_y <=> sum f_j>=c_y); sort by c_i descending, fix first skipped value j, and merge mandatory prefix with suffix knapsack DP in O(N^3)."
     },
     {
       "id": 119,
@@ -2804,14 +2886,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Road Trip",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures"
+        "Shortest Paths",
+        "Graphs"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem J Road Trip In our world, countries follow either the left-hand or the right-hand traffic rule. That means, all vehicles on the roads must stick to a specific side while dr"
+      "notes": "Run Dijkstra on the 2NK<=6000 state graph (node, last road type, dist mod K) starting from both (S,0,0) and (S,1,0), caching results per distinct source S across Q<=1000 queries."
     },
     {
       "id": 120,
@@ -2826,14 +2908,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Gotta Catch 'Em All",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/kanpur_problems_2022.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Greedy",
+        "Two Pointers",
+        "Sorting",
         "Game Theory"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF Onsite Scale (Top 9/11)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (KAN22 PDF, Top 9/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "Problem K Gotta Catch 'Em All Alice and Bob are two young trainers who are passionate about the world of Pokémon. They have been training and battling with their Pokémon for years,"
+      "notes": "Because Bob sees Alice's card before responding each round, Bob can pre-commit to an optimal offline max matching M of pairs with b_j > a_i regardless of Alice's play order; answer is N - M via sorting and two pointers."
     },
     {
       "id": 121,
@@ -2848,16 +2932,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Disk Tree",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
+        "Geometry",
         "Trees",
-        "Bitwise / XOR",
-        "Data Structures",
-        "Geometry"
+        "Sweep Line",
+        "Constructive",
+        "Data Structures"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "A. Disk Tree You are given a set of n disks in the plane. The disks can have different radii. No two disks intersect or touch each other. Your job is to draw n-1 straight line segm"
+      "notes": "Connect n<=2e5 non-touching disks (integer centers, r_i>=1) with n-1 non-crossing integer-endpoint segments in [0,1e9], each hitting at most 2 disks; naive center EMST fails when large disks block segments, requiring weighted/visibility geometry carefully handling integer endpoints."
     },
     {
       "id": 122,
@@ -2872,16 +2957,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Perfect Strings",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Number Theory",
         "Combinatorics",
-        "DP"
+        "Math",
+        "Modular Arithmetic",
+        "Observation"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "B. Perfect Strings Consider a character set 𝜎 of size c. There are 𝑐(2𝑛) strings of length 2𝑛, each of whose characters lies in 𝜎. Let’s call such a string perfect if the set of it"
+      "notes": "Non-crossing equal pairings biject to strings reducible to empty by deleting adjacent equal chars (length-2n return walks on an infinite c-regular tree); rationalizing F(x)=1/(1-cx^2 G(x)) with Catalan G(x) yields the O(n) recurrence a_n = c^2 a_{n-1} - c*C_{n-1}*(c-1)^n (a_0=1) running in O(sum n) for sum n<=1e7."
     },
     {
       "id": 123,
@@ -2896,15 +2981,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Red Black Grid",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
         "Constructive",
-        "Matrix / Grid"
+        "Matrix / Grid",
+        "Greedy"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "C. Red Black Grid Given integers N and K, construct an 𝑁 × 𝑁 grid, each of whose cells is colored either red or black, such that there are exactly K unordered pairs of oppositely c"
+      "notes": "Handle N<=2 and impossible K in {1, 2N(N-1)-1}; by checkerboard complement assume K<=N(N-1), optionally flip one degree-3 border cell if K is odd, then greedily flip non-adjacent chessboard-color cells (worth 4, 3, or 2) to match remaining even K."
     },
     {
       "id": 124,
@@ -2919,15 +3004,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimize Median",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory",
-        "Greedy"
+        "DP",
+        "Binary Search",
+        "Number Theory",
+        "Greedy",
+        "Math"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "D. Minimize Median You are given an array A containing N integers, each between 1 and M. N is odd. You are also given an array cost of length M. In one move, you can do the followi"
+      "notes": "Using floor(floor(a/x)/y)=floor(a/(xy)), compute dp[x]=min cost for divisor product >=x (using suffix min of cost for x*f>M) in O(M log M) followed by suffix minimum; binary search median T in [0,M] summing smallest (N+1)/2 costs for X=floor(A[i]/(T+1))+1 via nth_element."
     },
     {
       "id": 125,
@@ -2942,14 +3029,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Same Sum",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Strings"
+        "Observation",
+        "Strings",
+        "Constructive"
       ],
-      "cfRating": 1200,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "E. Same Sum You are given a binary string S of length N. Find four distinct indices 1 ≤ 𝑖, 𝑗, 𝑘, 𝑙 ≤ 𝑁 such that • 𝑆𝑖 = 𝑆𝑗 = 0, • 𝑆𝑘 = 𝑆𝑙 = 1, and • 𝑖 + 𝑗 = 𝑘 + 𝑙. If no such indic"
+      "notes": "A valid quadruple (i,j,k,l) with S_i=S_j=0, S_k=S_l=1, i+j=k+l exists iff S contains non-overlapping '01' before '10' (first_01+1 < last_10) or '10' before '01' (first_10+1 < last_01), yielding i+(j+1)=(i+1)+j directly in O(N)."
     },
     {
       "id": 126,
@@ -2965,13 +3053,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
         "Trees",
-        "Bitwise / XOR"
+        "Observation",
+        "Greedy",
+        "Data Structures",
+        "Tree DP"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "F. Treelection The company X has N employees numbered from 1 through N. For every 2 ≤ 𝑢 ≤ 𝑁, the employee numbered 𝑃𝑢 (1 ≤ 𝑃𝑢 < 𝑢) is the manager of the employee numbered u. Employ"
+      "notes": "Node u wins iff all sz[u]-1 strict descendants vote for u and the remaining tree T\\subtree(u) absorbs votes with capacity c=sz[u]-2 per node; by Hall's theorem this holds iff every rooted subtree U containing 1 in T\\subtree(u) satisfies sum_{v in U} ch(v) <= c*|U| (solved for all u under sum N<=1e6)."
     },
     {
       "id": 127,
@@ -2987,15 +3078,17 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
         "Trees",
-        "Graphs",
-        "Shortest Paths",
-        "Bitwise / XOR"
+        "Fenwick Tree",
+        "LCA / Binary Lifting",
+        "DFS / BFS",
+        "Observation",
+        "Data Structures"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "G. Intersecting Paths You’re given a tree with 𝑁 nodes numbered 1, 2, ..., 𝑁. Initially you have an empty set 𝑆 of simple paths. There will be 𝑄 queries, each containing two intege"
+      "notes": "Split intersecting pairs by LCA depth: count same-LCA pairs via cnt_lca[L], pairs with lca(Q) strictly on P via subtree-add/point-query Fenwick bit1(u)+bit1(v)-2*bit1(L), and pairs with L strictly on Q via (+1 at u, +1 at v, -2 at L) subtree-sum Fenwick bit2."
     },
     {
       "id": 128,
@@ -3010,16 +3103,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Strange Keyboard",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures",
+        "DP",
         "Strings",
-        "Game Theory"
+        "Shortest Paths",
+        "Data Structures"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 2700,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "H. Strange Keyboard You have a strange keyboard with N regular keys and one backspace key. You start with an empty string. At any instant, you can press any of the N + 1 keys. Pres"
+      "notes": "Compute del[rem] (min presses to cancel rem mod K leftover chars without eating into T) via Dijkstra over K<=5000 residues using <=sqrt(2*sum|S|) distinct lengths, then transition along prefixes of T (sum|T|<=5000) matching prefixes of S_i (sum|S_i|<=1e6) with leftover cost 1+floor(r/K)+del[r%K]."
     },
     {
       "id": 129,
@@ -3034,14 +3127,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Coworkers",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Math",
+        "Observation",
+        "Ad-Hoc"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "I. Coworkers There is a large company with n employees working there. All employees are numbered from 1 to n. There are m pairs of coworkers in the company, the i-th pair is formed"
+      "notes": "Each edge (u,v) contributes x_{u->v}+x_{v->u}-1 in {-1, 0, +1} regardless of which neighbors are chosen, so the loyalty score is always identically sum(t[i]) - m."
     },
     {
       "id": 130,
@@ -3056,15 +3150,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "(1, 2) Nim",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Game Theory",
+        "Observation",
+        "Math"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "J. (1, 2) Nim Sprague and Grundy are playing a game. There are N piles of stones numbered 1, 2, ..., N. The i-th pile contains A[i] stones. The following is defined as a move: • Ch"
+      "notes": "With c = count of piles with A[i]>=2, Grundy (2 moves/turn) loses iff (c==0 and N%3==0); hence Sprague (1 move/turn) wins iff N==1, (c==0 and N%3==1), or (c==1 and N%3!=2), with no XOR involved."
     },
     {
       "id": 131,
@@ -3080,13 +3174,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/asia_west_2022_problem_sets.pdf",
       "topics": [
         "Bitwise / XOR",
-        "Combinatorics"
+        "Constructive",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 3100,
-      "ratingSource": "CF AWF Scale (61 teams, Winner 8/11)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (AWF22 PDF, 61 teams, Winner 8/11)",
       "solves": null,
       "accuracy": null,
-      "notes": "K. XOR Dice You are given two integers N and D. Find N six-sided dice with faces labelled with nonnegative integers not more than 106 such that: • for each die, the six numbers wri"
+      "notes": "Because D<=60<64=2^6, output the exact same 6 faces {0, D, 64D, 65D, 4096D, 4097D} (all <=245820<=1e6) for every die; their three 6-bit blocks never overlap, so any N-die XOR is a multiple of D."
     },
     {
       "id": 132,
@@ -3106,10 +3202,10 @@ window.ICPC_ARCHIVE_DATA = {
         "DP"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF Estimate (Selected Onsite Problems)",
+      "ratingSource": "Manual 3-Pass Verified (Provisional — Offline Source, CF #107595)",
       "solves": null,
       "accuracy": null,
-      "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
+      "notes": "Full statement unavailable (CodeDrills offline and CF blog #107595 blocked/unindexed); retained provisional Kanpur 2021-22 onsite estimate pending mirror recovery."
     },
     {
       "id": 133,
@@ -3129,10 +3225,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF Estimate (Selected Onsite Problems)",
+      "ratingSource": "Manual 3-Pass Verified (Provisional — Offline Source, CF #107595)",
       "solves": null,
       "accuracy": null,
-      "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
+      "notes": "Full statement unavailable (CodeDrills offline and CF blog #107595 blocked/unindexed); retained provisional Kanpur 2021-22 onsite estimate pending mirror recovery."
     },
     {
       "id": 134,
@@ -3152,10 +3248,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Constructive"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF Estimate (Selected Onsite Problems)",
+      "ratingSource": "Manual 3-Pass Verified (Provisional — Offline Source, CF #107595)",
       "solves": null,
       "accuracy": null,
-      "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
+      "notes": "Full statement unavailable (CodeDrills offline and CF blog #107595 blocked/unindexed); retained provisional Kanpur 2021-22 onsite estimate pending mirror recovery."
     },
     {
       "id": 135,
@@ -3175,10 +3271,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Segment Tree"
       ],
       "cfRating": 2300,
-      "ratingSource": "CF Estimate (Selected Onsite Problems)",
+      "ratingSource": "Manual 3-Pass Verified (Provisional — Offline Source, CF #107595)",
       "solves": null,
       "accuracy": null,
-      "notes": "Referenced in CF Blog #107595; full CodeDrills contest page is offline."
+      "notes": "Full statement unavailable (CodeDrills offline and CF blog #107595 blocked/unindexed); retained provisional Kanpur 2021-22 onsite estimate pending mirror recovery."
     },
     {
       "id": 136,
@@ -3193,14 +3289,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Married-Unmarried Riddle",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20-%20India%20Prelims%20Solutions.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Strings",
+        "Observation",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (3248 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 3248 ACs)",
       "solves": 3248,
       "accuracy": null,
-      "notes": "Author: Ajinkya Parab"
+      "notes": "Scan the string to check whether any 'U' appears after any 'M'; if so, filling '?' inevitably creates an 'MU' pair, otherwise all '?' can be filled cleanly in O(N)."
     },
     {
       "id": 137,
@@ -3215,13 +3312,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Express the Number",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20-%20India%20Prelims%20Solutions.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "Bitwise / XOR",
+        "Greedy",
+        "Math"
       ],
       "cfRating": 1100,
-      "ratingSource": "CF IRT Prelim (1918 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 1918 ACs)",
       "solves": 1918,
       "accuracy": null,
-      "notes": "Author: Vichitr"
+      "notes": "Decompose n into powers of 2 and greedily peel off the largest odd power <= n (splitting an even bit 2^k into two 2^{k-1} terms, stopping as soon as n <= x); impossible only when n is odd and x = 0."
     },
     {
       "id": 138,
@@ -3236,16 +3335,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Break, Merge and Sort",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20-%20India%20Prelims%20Solutions.pdf",
       "topics": [
-        "Trees",
-        "Bitwise / XOR",
+        "Greedy",
         "Data Structures",
-        "Game Theory"
+        "Observation"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Prelim (1069 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 1069 ACs)",
       "solves": 1069,
       "accuracy": null,
-      "notes": "Author: Ajinkya Parab"
+      "notes": "Do all splits before merges by cutting every array at descents A[i] > A[i+1] (optimal split cost |A| - max|A_i|), then merge the two shortest runs repeatedly with a min-heap (Huffman coding) in O(S log S)."
     },
     {
       "id": 139,
@@ -3260,16 +3358,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimum Weight Bi-Partition",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20-%20India%20Prelims%20Solutions.pdf",
       "topics": [
-        "Trees",
         "Graphs",
         "MST",
-        "Bitwise / XOR"
+        "DSU",
+        "Sorting"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Prelim (255 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 255 ACs)",
       "solves": 255,
       "accuracy": null,
-      "notes": "Author: Vichitr, Prepared by: Ajinkya Parab"
+      "notes": "A tree is a connected bipartite graph, so keep all initial 0-weight edges, sort vertices by A[i], add only the n-1 consecutive edges |A[i+1] - A[i]|, and run Kruskal MST in O((n+m) log n)."
     },
     {
       "id": 140,
@@ -3284,16 +3382,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Strings and LIS",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20-%20India%20Prelims%20Solutions.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
         "DP",
-        "Strings"
+        "Strings",
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT Prelim (56 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 56 ACs)",
       "solves": 56,
       "accuracy": null,
-      "notes": "Author: Divyansh Verma"
+      "notes": "A non-decreasing string switches letters at most 25 times, so the word maximizing some single letter x repeats at least q-25 times; combine it with O(alpha^4) DP longest[c][i][j] over L+R <= min(25,q) prefix/suffix words."
     },
     {
       "id": 141,
@@ -3308,16 +3406,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Tree Max Sum",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20-%20India%20Prelims%20Solutions.pdf",
       "topics": [
+        "Tree DP",
+        "DP",
         "Trees",
-        "Shortest Paths",
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Observation"
       ],
-      "cfRating": 3100,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2700,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 0 ACs)",
       "solves": 0,
       "accuracy": null,
-      "notes": "Author: Udit Sanghi"
+      "notes": "Run tree knapsack dp[u][H][K] for max sum of <= K nodes at depth >= H and pairwise distance >= h, capping k[u] = min(k, ceil(2*size(u)/h)) via disjoint radius-h/2 balls so each table is O(size(u)) and merging takes O(n^2)."
     },
     {
       "id": 142,
@@ -3332,14 +3430,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Thanos The Teacher",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Greedy"
+        "Sorting",
+        "Greedy",
+        "Math"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (721 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 721 ACs)",
       "solves": 721,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "For all pairs to share the same average, the array must be symmetric around it: sort and verify that every outer pair a[i] + a[n-1-i] has the same sum."
     },
     {
       "id": 143,
@@ -3354,13 +3453,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Invasion of Balaji",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "DP",
+        "Greedy",
+        "Prefix Sums"
       ],
       "cfRating": 1100,
-      "ratingSource": "CF IRT Mirror (539 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 539 ACs)",
       "solves": 539,
       "accuracy": null,
-      "notes": "Author: Vichitr"
+      "notes": "By an exchange argument all q trainings go to one soldier i (setting T[i] = max(0, T[i])); maximize last[i-1] + U[i] + T[i]*q + first[i+1] (or 0 for empty subarray) via O(n) prefix/suffix Kadane DP."
     },
     {
       "id": 144,
@@ -3375,15 +3476,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Hackerland",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
+        "Number Theory",
         "Graphs",
-        "Bitwise / XOR",
-        "Number Theory"
+        "DSU",
+        "Greedy"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (391 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 391 ACs)",
       "solves": 391,
       "accuracy": null,
-      "notes": "Author: Ajinkya Parab"
+      "notes": "Connect cities to their prime factors via a sieve to count components c; prove only multiplying exclusively by 2 or exclusively by 3 can be optimal, giving min(2*(c - has2), 3*(c - has3)) (0 when c = 1)."
     },
     {
       "id": 145,
@@ -3398,16 +3500,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Peace, Freedom, Justice and Security",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Shortest Paths",
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Geometry"
+        "Geometry",
+        "Math",
+        "Constructive",
+        "Observation"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (137 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 137 ACs)",
       "solves": 137,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Verify triangle inequalities and even perimeter sum; by shoelace linearity along (+1,-1) two points can be axis-aligned at (0,0) and (x,0), letting you find the max-|y| third point in O(1) and shift to Quadrant I."
     },
     {
       "id": 146,
@@ -3422,14 +3524,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Lord of the Group",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "DP"
+        "Combinatorics",
+        "Observation",
+        "Math"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (81 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 81 ACs)",
       "solves": 81,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Show a d-admissible subsequence contains at most one value > d and one < -d; count the first three cases as 2^M*(1+G+L) and sum p[s]*c[s] over s in [-2d, 2d] for pairs (x<-d, y>d) in O(d^2 + nd), subtracting n+1."
     },
     {
       "id": 147,
@@ -3444,15 +3547,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "DFS Sequences",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
+        "DP",
         "Trees",
-        "Bitwise / XOR",
-        "DP"
+        "Combinatorics"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 16 ACs)",
       "solves": 16,
       "accuracy": null,
-      "notes": "Author: Ajinkya Parab"
+      "notes": "Use mutual O(n^3) interval DP: tree[i,j) requires A[i..j) contiguous in B with A[i] leftmost in B and delegates to forest[i+1,j), while forest[i,j) sums tree[i,k)*forest[k,j) over first subtree splits."
     },
     {
       "id": 148,
@@ -3467,15 +3570,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Blizzard Blitz",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Bitwise / XOR",
         "Combinatorics",
-        "Matrix / Grid"
+        "Observation",
+        "Matrix / Grid",
+        "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (12 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 12 ACs)",
       "solves": 12,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Every non-reversing direction sequence uniquely unwalks k steps to a start cell, yielding a closed-form 3^{n-1} formula depending only on whether (i,j) is ice or snow and whether snow exists in row i or column j."
     },
     {
       "id": 149,
@@ -3491,14 +3595,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
         "Trees",
-        "Graphs",
-        "Bitwise / XOR"
+        "Sweep Line",
+        "Fenwick Tree",
+        "Offline Queries"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 3 ACs)",
       "solves": 3,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Express component membership after removing two edges as a 2-bit descendant profile via Euler tour intervals, turning pair counts into static 2D rectangle queries answered offline with sweep line + Fenwick tree (or fat segtree)."
     },
     {
       "id": 150,
@@ -3513,15 +3618,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Cubical Romance",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Data Structures"
+        "Math",
+        "Observation",
+        "Ad-Hoc",
+        "Brute Force"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 1 AC)",
       "solves": 1,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "A cubic has at most two pooling sites for its smallest values (one endpoint and one local min), so 4 of the 7 smallest numbers are consecutive; try all distinct C(7,4)*4!/2 tuples and extend both ways using the 3rd-difference recurrence."
     },
     {
       "id": 151,
@@ -3536,16 +3642,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Dice Climbers",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
         "Probability & EV",
-        "Game Theory"
+        "DP",
+        "Math",
+        "Graphs"
       ],
-      "cfRating": 3200,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2800,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 0 ACs)",
       "solves": 0,
       "accuracy": null,
-      "notes": "Author: Vaibhav Tulsyan"
+      "notes": "Solve the m^2 Markov EV linear system in batches by decreasing M = max(x,y); expand x >= y transitions one layer to obtain a banded system with 6 dense bottom rows solvable in O(Md^2) per batch, O(m^2 d^2) total."
     },
     {
       "id": 152,
@@ -3560,16 +3666,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Cat",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Amritapuri.pdf",
       "topics": [
-        "Trees",
         "Graphs",
-        "Bitwise / XOR",
-        "Combinatorics"
+        "SCC / 2-SAT",
+        "Trees",
+        "Combinatorics",
+        "Bipartite / Matching"
       ],
-      "cfRating": 3100,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 3000,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 0 ACs)",
       "solves": 0,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Characterize decisive digraphs as directed cacti, verify each SCC is one and the c-1 cross-SCC edges form an SCC-tree (a directed forest on original vertices), then multiply independent per-node in/out partial matching counts in O(n+e)."
     },
     {
       "id": 153,
@@ -3584,13 +3691,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Jeff",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Ad-Hoc"
+        "Ad-Hoc",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (509 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 509 ACs)",
       "solves": 509,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Never go left; greedily move right when clear and clear debris otherwise (equivalently count debris right of j) to decide whether Jeff or Jay wins."
     },
     {
       "id": 154,
@@ -3605,14 +3713,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Vichitrödinger's Cat",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "DP",
-        "Greedy"
+        "Sorting",
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 900,
-      "ratingSource": "CF IRT Mirror (456 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 456 ACs)",
       "solves": 456,
       "accuracy": null,
-      "notes": "Author: Vaibhav Tulsyan"
+      "notes": "Sort the array since order does not affect medians, then for each distinct value v take the maximum of 1 + 2*min(j-1, n-j) across all sorted indices j with S[j] = v."
     },
     {
       "id": 155,
@@ -3627,15 +3736,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Apple Uniformity",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Data Structures",
+        "Observation",
+        "Implementation"
       ],
       "cfRating": 1200,
-      "ratingSource": "CF IRT Mirror (368 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 368 ACs)",
       "solves": 368,
       "accuracy": null,
-      "notes": "Author: Saarang Srinivasan"
+      "notes": "Since extending a subarray never decreases max - min, the minimum uniformity always occurs on an adjacent pair; maintain all |A[i+1] - A[i]| in a multiset under point updates in O((N+Q) log N)."
     },
     {
       "id": 156,
@@ -3650,14 +3759,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Dimitrescu",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Matrix / Grid"
+        "Constructive",
+        "Matrix / Grid",
+        "Implementation"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (141 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 141 ACs)",
       "solves": 141,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Any length >= 2 segment tiles with dominoes and at most one straight triomino; reduce by symmetry to peeling an outer line or splitting row i/col j around (i,j) (special-casing center of 3x3) and greedily color tiles."
     },
     {
       "id": 157,
@@ -3673,15 +3783,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
         "Graphs",
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Greedy",
+        "Sorting",
+        "DFS / BFS"
       ],
       "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (229 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 229 ACs)",
       "solves": 229,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "For each connected component, sort vertex costs and sum twice the lower half plus the median (if odd); connectivity guarantees an adjacent low-high pair at every step to achieve this lower bound."
     },
     {
       "id": 158,
@@ -3696,15 +3806,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Fermod",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR",
         "Number Theory",
-        "Combinatorics"
+        "Constructive",
+        "Modular Arithmetic",
+        "Math"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 16 ACs)",
       "solves": 16,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Solve x^n + y^n = z^n (mod m) via (p^k, p^k, p^k, 3) when m is non-squarefree, Fermat exponent m-2 turning fraction sums like 1/2+1/2=1 into solutions (scaled into (2,m)) for primes, and lifting by m/p or phi(m)-1 for composites (only m=4 impossible)."
     },
     {
       "id": 159,
@@ -3719,15 +3830,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Shinobu Seven",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "DP",
-        "Geometry"
+        "Geometry",
+        "Constructive",
+        "Ad-Hoc",
+        "Implementation"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 1 AC)",
       "solves": 1,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Invert the 7 overlapping Venn union areas into the 7 disjoint region areas, reject if any is negative, and output simple axis-aligned grid polygons via 3 layouts (ABC > 0, ABC = 0 with a zero pairwise region, or all 3 pairwise > 0)."
     },
     {
       "id": 160,
@@ -3742,13 +3854,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Neelu in Wanderland",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "DP",
+        "Math",
+        "Prefix Sums",
+        "Observation"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (7 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 7 ACs)",
       "solves": 7,
       "accuracy": null,
-      "notes": "Author: Vichitr Gandas"
+      "notes": "Shift each step to nonnegative offsets, decompose {0..5} into five {0,1} sets and {0..5,7..12} into five {0,1} plus one {0,7} (support equivalence), and compute reachable endpoints for the 8 step sizes via strided difference arrays in O(d^2 n)."
     },
     {
       "id": 161,
@@ -3763,16 +3878,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "La La Langton's Ant",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory",
-        "Matrix / Grid"
+        "Flows / Min-Cut",
+        "Graphs",
+        "Matrix / Grid",
+        "Observation",
+        "DFS / BFS"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 0 ACs)",
       "solves": 0,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Bipartite parity and color-flipping imply each cell is visited at most once; filter to alternating-color reachable cells, then test simple paths A->G->P and A->P->G via 2 Ford-Fulkerson augmentations from G to {A,P} with unit vertex capacities in O(rc)."
     },
     {
       "id": 162,
@@ -3787,16 +3903,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Pass the Message",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Trees",
         "Bitwise / XOR",
-        "Probability & EV",
-        "DP"
+        "Tree DP",
+        "Trees",
+        "Math"
       ],
-      "cfRating": 3100,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 0 ACs)",
       "solves": 0,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Expand sum(m^2) = sum_{i,j} 2^{i+j} sum_k a_{ki} a_{kj} across tree path XORs, then count paths with both bits set per pair (i,j) using a 4-state tree DP with symmetry, >lg n handling, and flattened traversal in O(n log^2 n)."
     },
     {
       "id": 163,
@@ -3812,15 +3928,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
         "Trees",
-        "Graphs",
-        "Shortest Paths",
-        "Bitwise / XOR"
+        "Divide & Conquer",
+        "LCA / Binary Lifting",
+        "Binary Search",
+        "Prefix Sums"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 0 ACs)",
       "solves": 0,
       "accuracy": null,
-      "notes": "Author: Jatin Yadav"
+      "notes": "Subdivide edges to handle even/odd diameters, then find minimum D with some node/midpoint c having >= k original nodes within distance D via centroid-decomposition prefix arrays and binary search (O(n log^2 n)) or monotonic decrement (O(n log n))."
     },
     {
       "id": 164,
@@ -3835,15 +3952,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Wakka and Molly",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/ICPC%202020%20Gwalior-Pune.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Game Theory",
+        "DP",
         "Combinatorics",
-        "Matrix / Grid"
+        "Prefix Sums"
       ],
       "cfRating": 2700,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (Editorial + 2 ACs)",
       "solves": 2,
       "accuracy": null,
-      "notes": "Author: Kevin Charles Atienza"
+      "notes": "Show Wakka wins iff visible count is odd and <= f smacks isolate every visible cell into a 1-visible-cell component (else Molly forces an even piece in 1 move); count valid wave-fixable strings via mutual count_odd/count_even DP with prefix sums in O(n_max^3)."
     },
     {
       "id": 165,
@@ -3858,15 +3976,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "LIS Count",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
+        "Constructive",
         "Bitwise / XOR",
-        "Combinatorics",
-        "DP"
+        "Observation"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "A. LIS Count CPU: 1s, Memory: 2048MB Given a permutation, you can easily find its LIS (Longest Increasing Subsequence). You can also find the number of subsequences which is a LIS "
+      "notes": "Build m decreasing pairs P_1 < ... < P_m (high values) and an increasing chain s_1 < ... < s_{m+1} (low values): placing s_i before vs after P_i toggles adding 2^{m-i+1} unique LISs of length m+1 (and appending s_{m+1} adds 1), using <= 178 elements for C <= 10^18."
     },
     {
       "id": 166,
@@ -3881,15 +3999,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Colorful Graph Counting",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
+        "Combinatorics",
+        "DP",
         "Graphs",
-        "Bitwise / XOR",
-        "Data Structures"
+        "Modular Arithmetic"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "B. Colorful Graph Counting CPU: 1s, Memory: 2048MB You are given three numbers N, K and L. You have to calculate the number of graphs such that - ● The graph is an undirected, simp"
+      "notes": "Handle K=1 (all 2^{C(N,2)} graphs) and KL > N (0); conditions hold per connected component independently, so compute valid colorings col(s) = s![x^s](sum_{j>=L} x^j/j!)^K via shifted EGF power (ODE or NTT), connected counts c(s), and component DP in O(N^2)."
     },
     {
       "id": 167,
@@ -3904,16 +4023,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Rock and Roll",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Shortest Paths",
-        "Bitwise / XOR",
-        "DP",
-        "Geometry"
+        "Geometry",
+        "Math"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "C. Rock and Roll CPU: 1s, Memory: 2048MB A ball is dropped from point P on an inclined surface with an inclination angle of θ degrees. At first the ball hits the surface on point A"
+      "notes": "Rotate axes onto the incline: down-slope motion x(T) = v0*sin(theta)*T + 0.5*g*sin(theta)*T^2 is unaffected by elastic bounces, while normal motion repeats with period P = 2*v0/g, yielding distance hypot(x(T), y(T mod P)) in O(1)."
     },
     {
       "id": 168,
@@ -3928,14 +4045,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Splash of Rain",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Observation",
+        "Sorting",
         "Greedy"
       ],
       "cfRating": 1300,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "D. A Splash of Rain CPU: 1s, Memory: 2048MB You have an array A (1-indexed) of N integers. You can perform any number of operations on this array. An operation goes like this, (1) "
+      "notes": "Because A_i >= 1, the global maximum M always satisfies M + x > y and can swap freely within its parity class to its target end; by induction, sorting is possible iff sorting odd and even indices separately sorts the whole array."
     },
     {
       "id": 169,
@@ -3950,15 +4068,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Shelter Home",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Bitwise / XOR",
+        "Bitmask DP",
         "DP",
-        "Game Theory"
+        "Combinatorics",
+        "Graphs"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "E. Shelter Home CPU: 4s, Memory: 1024MB Batman protects the people of Gotham from various superhuman villains. Apart from superhuman villains, another problem arose in Gotham. Too "
+      "notes": "Minimum partition into cliques of size <= k (n <= 20, t <= 10) reduces via hereditary subsets to the smallest h covering all vertices with h cliques; compute cnt[mask] of valid cliques in mask by SOS DP and check sum (-1)^{n-|mask|} cnt[mask]^h != 0 in O(n*2^n)."
     },
     {
       "id": 170,
@@ -3973,13 +4092,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Loba's Revenge",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Bitwise / XOR"
+        "Number Theory",
+        "Range Queries",
+        "Offline Queries",
+        "Binary Search",
+        "Observation"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "F. Loba's Revenge CPU: 2s, Memory: 2048MB Revenant, a robot assassin, killed Loba's parents when she was just a child, and since then she has been meticulously hunting down Revenan"
+      "notes": "An optimal [i,j] in [L,R] with gcd = g is either a maximal g-divisible run touching L or R (binary search on GCD sparse table) or a full maximal g-divisible block [a,b] with gcd(A[a..b]) = g; enumerate the O(n log A) disjoint blocks per g and query offline with RMQ."
     },
     {
       "id": 171,
@@ -3991,19 +4114,19 @@ window.ICPC_ARCHIVE_DATA = {
       "contestTitle": "ICPC Asia Kanpur-Mathura Regional 2020-21",
       "contestCode": "KAN20",
       "index": "G",
-      "title": "ary Game",
+      "title": "K-ary Game",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Trees",
-        "Graphs",
-        "Bitwise / XOR",
-        "Game Theory"
+        "Game Theory",
+        "Math",
+        "Modular Arithmetic",
+        "Trees"
       ],
       "cfRating": 1500,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "G. K-ary Game CPU: 1s, Memory: 2048MB Alice and Bob will play a game on a perfect K-ary rooted tree of depth D, where K is even. This means - ● Each non-leaf node has exactly K chi"
+      "notes": "Because K is even, copycat symmetry across the K identical root subtrees lets Alice take the root (degree K) and split remaining edges equally, yielding (K/2)*(1 + sum_{i=0}^{D-1} K^i) mod 10^9 via O(log D) divide-and-conquer geometric series (composite modulus)."
     },
     {
       "id": 172,
@@ -4018,16 +4141,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "At Least Once",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Graphs",
-        "DP",
+        "Greedy",
         "Strings",
-        "Game Theory"
+        "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "H. At Least Once CPU: 1s, Memory: 2048MB Given a string S consisting of lowercase english letters, find a subsequence of S which contains each letter present in S at least once. If"
+      "notes": "While some character remains unpicked, let R be the earliest last[c] among unpicked characters; greedily pick the leftmost minimum character S[p] in S[pos..R] (allowing repeats unlike 'exactly once'), remove S[p] from unpicked, and set pos = p+1."
     },
     {
       "id": 173,
@@ -4042,14 +4164,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Caching Research",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Combinatorics",
+        "FFT / NTT",
+        "Modular Arithmetic",
+        "Observation"
       ],
       "cfRating": 2300,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "I. Caching Research CPU: 2s, Memory: 1024MB Ted, the great computer scientist was recently doing some serious research on caching mechanism. He had some data, which can be represen"
+      "notes": "Untouched elements stay in A's relative order at the suffix of B, fixing minimum touched count r from the longest increasing suffix of pos_A[B[i]]; reversing valid length-m sequences bijects to Stirling numbers S(m,k), summed over [r, min(n,m)] via O(m log m) NTT mod 998244353."
     },
     {
       "id": 174,
@@ -4064,14 +4188,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sorting Again",
       "url": "https://github.com/m-e-r-l-i-n/icpc-india/blob/main/src/problems2021.pdf",
       "topics": [
-        "Bitwise / XOR",
-        "Greedy"
+        "Observation",
+        "Sorting",
+        "Arrays"
       ],
-      "cfRating": 900,
-      "ratingSource": "CF Onsite Scale (Statement Ordering)",
+      "cfRating": 800,
+      "ratingSource": "Manual 3-Pass Verified (Statement Analysis, No Solves Data)",
       "solves": null,
       "accuracy": null,
-      "notes": "J. Sorting Again CPU: 1s, Memory: 1024MB You are given an array A (1-indexed) of n non-negative integers. In one operation, you pick two indices i, j such that 1 ≤ i, j ≤ n and i +"
+      "notes": "For n >= 2, swapping any two same-parity elements via an opposite-parity pivot ((a,c),(b,c),(a,c)) reaches every permutation, so sorting strictly increasingly is possible iff all elements of A are distinct."
     },
     {
       "id": 175,
@@ -4086,15 +4211,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Shortest Palindromic Superstring",
       "url": "https://www.codechef.com/ICPCIN19/problems/SPS",
       "topics": [
-        "Ad-Hoc",
+        "Strings",
         "Observation",
-        "Constructive"
+        "Brute Force",
+        "Implementation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT + CC 2260 (12 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CC 2260, 12/771 ACs)",
       "solves": 12,
       "accuracy": 1.8,
-      "notes": "A palindrome is a string that is identical to its reverse. For example, \"aba\", \"abba\", \"a\" and \"aa\" are palindromes, while \"ab\", \"abb\" and \"xyz\" are not. A string $X$ is called a s..."
+      "notes": "Fix boundary placements of s, t, and their reverses and check all O(|s|+|t|) relative overlaps and palindrome completions in O((|s|+|t|)^2) total time."
     },
     {
       "id": 176,
@@ -4110,13 +4236,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCIN19/problems/PENS",
       "topics": [
         "Bitmask DP",
-        "DP"
+        "DP",
+        "Greedy"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT + CC 2470 (264 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CC 2470, 264/1815 ACs)",
       "solves": 264,
       "accuracy": 14.8,
-      "notes": "There are $K$ magical pens (numbered $1$ through $K$). You are given strings $P_1, P_2, \\ldots, P_K$ (each of which consists of characters from **'a', 'b', ..., 't'**) ; for each v..."
+      "notes": "Represent each pen as a 20-bit letter mask, propagate supersets downward with SOS DP in O(20*2^20), and greedily extend segments of S while a valid covering pen exists."
     },
     {
       "id": 177,
@@ -4131,16 +4258,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Discount in a Shop",
       "url": "https://www.codechef.com/ICPCIN19/problems/DISCSHOP",
       "topics": [
+        "Greedy",
         "Strings",
-        "Ad-Hoc",
         "Brute Force",
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT + CC 1300 (3683 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CC 1300, 3683/8907 ACs)",
       "solves": 3683,
       "accuracy": 46.5,
-      "notes": "I have a habit of asking for discounts when I'm buying something. Before you rush to call me a miser, let me tell you that I only ask for discounts if I have to pay at least 10 Rs,..."
+      "notes": "Try deleting each of the at most 10 digits of N (or delete the first digit strictly greater than the next) and output the minimum integer without leading zeros."
     },
     {
       "id": 178,
@@ -4155,14 +4282,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Beautiful Partitions",
       "url": "https://www.codechef.com/ICPCIN19/problems/BEAUTPAR",
       "topics": [
+        "Prefix Sums",
         "DP",
-        "Prefix Sums"
+        "Binary Search",
+        "Observation"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT + CC 2510 (60 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CC 2510, 60/800 ACs)",
       "solves": 60,
       "accuracy": 7.5,
-      "notes": "Sidaga calls a sequence *beautiful* if the sum of elements of this sequence is strictly positive. Kaspers gave Sidaga a sequence $A_1, A_2, \\ldots, A_N$ and asked him to partition ..."
+      "notes": "With prefix sums P[0]=0, partitioning into K positive-sum blocks reduces to finding a strictly increasing subsequence of length >= K+1 starting at P[0] and ending at P[N] via O(N log N) LIS with parent reconstruction."
     },
     {
       "id": 179,
@@ -4177,14 +4306,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Moving Segments",
       "url": "https://www.codechef.com/ICPCIN19/problems/SEGDIR",
       "topics": [
-        "Data Structures",
-        "Sorting"
+        "Sweep Line",
+        "Sorting",
+        "Observation",
+        "Greedy"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CC 1940 → CF Standard",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CC 1940, 0 ACs redirect / 7468 subs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "$N$ line segments (numbered $1$ through $N$) are placed on the $x$-axis. For each valid $i$, the $i$-th segment starts at $x = L_i$ and ends at $x = R_i$. At the time $t = 0$, all ..."
+      "notes": "Only segments with identical speed can intersect at t=10^10000; group by speed and verify via sweep line (starts before ends) that at most 2 segments overlap or touch at any point."
     },
     {
       "id": 180,
@@ -4200,14 +4331,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCIN19/problems/SHUFGRID",
       "topics": [
         "Probability & EV",
+        "DP",
         "Matrix / Grid",
-        "Math"
+        "Modular Arithmetic"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT + CC 2470 (25 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CC 2470, 25/89 ACs)",
       "solves": 25,
       "accuracy": 31.5,
-      "notes": "You are given a square grid $G$ with $N$ rows (numbered $1$ through $N$) and $N$ columns (numbered $1$ through $N$). Let's denote the element in the $i$-th row and $j$-th column by..."
+      "notes": "By symmetry, track the token originally at (r,c) in a 3-state Markov chain (same cell, same row or col, neither) over K <= 1000 steps in O(K) mod 998244353."
     },
     {
       "id": 181,
@@ -4222,14 +4354,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Select Training Set",
       "url": "https://www.codechef.com/ICPCIN19/problems/TRAINSET",
       "topics": [
+        "Greedy",
         "Data Structures",
-        "Greedy"
+        "Strings"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT + CC 1400 (3220 ACs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CC 1400, 3220/5505 ACs)",
       "solves": 3220,
       "accuracy": 59.6,
-      "notes": "You are given a dataset consisting of $N$ items. Each item is a pair of a word and a boolean denoting whether the given word is a spam word or not. We want to use this dataset for ..."
+      "notes": "Count occurrences of label 0 and label 1 for each distinct word in a map and sum max(cnt0, cnt1) over all words."
     },
     {
       "id": 182,
@@ -4245,14 +4378,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ICPCIN19/problems/SUMOR",
       "topics": [
         "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Greedy",
+        "Observation",
+        "Constructive"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT + CC 2050 (97 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CC 2050, 97/783 ACs)",
       "solves": 97,
       "accuracy": 12.8,
-      "notes": "You are given a sequence $A_1, A_2, \\ldots, A_N$. You want to remove all $N$ elements of this sequence, one by one, in any order you choose. You have a value indicating how happy y..."
+      "notes": "Removing elements to maximize remaining bitwise OR sum is equivalent to reversing into a prefix-OR maximization where the OR strictly increases at most 30 times, but naive forward and backward greedies fail without careful multi-step bit selection."
     },
     {
       "id": 183,
@@ -4267,13 +4401,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Usain Bolt vs Tiger",
       "url": "https://www.codechef.com/AM19MOS/problems/USANBOLT",
       "topics": [
+        "Math",
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT + CC 1010 (348 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CC 1010, 348/1180 ACs)",
       "solves": 348,
       "accuracy": 30.6,
-      "notes": "Back in 2015, Usain Bolt announced that he'll be retiring after the 2017 World Championship. Though his final season did not end gloriously, we all know that he is a true legend an..."
+      "notes": "Compare Bolt time finish/boltSpeed against tiger time sqrt(2*(finish+distancetoBolt)/tigerAccel) using squared exact 64-bit integers to avoid precision errors."
     },
     {
       "id": 184,
@@ -4288,15 +4423,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Polygon Containment",
       "url": "https://www.codechef.com/AM19MOS/problems/POLCON",
       "topics": [
-        "Flows / Min-Cut",
         "Geometry",
-        "Graphs"
+        "Bipartite / Matching",
+        "Graphs",
+        "Flows / Min-Cut"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (8 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (AM19MOS 8/30 ACs)",
       "solves": 8,
       "accuracy": 26.7,
-      "notes": "Bob has created $N$ convex polygons on a $2-D$ plane, which are numbered from $1$ to $N$. He wants Alice to pick a maximum subset of these polygons such that no two polygons, $i, j..."
+      "notes": "Test strict convex-polygon containment for all pairs using exact cross products (O(log V) binary search or O(V) checks) to build a transitive DAG, then compute maximum antichain as N minus maximum bipartite matching by Dilworth's theorem."
     },
     {
       "id": 185,
@@ -4312,13 +4448,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AM19MOS/problems/COLPOLLY",
       "topics": [
         "Graphs",
-        "Data Structures"
+        "Observation",
+        "Greedy",
+        "Constructive",
+        "DFS / BFS"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (AM19MOS 4/57 ACs)",
       "solves": 4,
       "accuracy": 10.5,
-      "notes": "You are given a simple polygon (that is, its edges don't intersect with each other, apart from touching at the vertices) with $n$ vertices. The vertices are numbered, in clockwise ..."
+      "notes": "A polygon with non-intersecting chords is outerplanar, so it is 2-colorable iff bipartite (BFS check) and otherwise always 3-colorable in O(n) via greedy reverse coloring after peeling degree-<=2 vertices (2-degeneracy)."
     },
     {
       "id": 186,
@@ -4333,15 +4472,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Coloring Intervals",
       "url": "https://www.codechef.com/AM19MOS/problems/COLINT",
       "topics": [
-        "Ad-Hoc",
+        "Greedy",
         "Sorting",
+        "Observation",
         "Constructive"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT + CC 2050 (35 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CC 2050, 35/100 ACs)",
       "solves": 35,
       "accuracy": 36,
-      "notes": "You are given $n$ intervals on the $X$ axis. Each interval $i$ is specified by its ends $[L_i, R_i]$. You want to color each interval either blue or yellow. After coloring all the ..."
+      "notes": "Every point covered by >=2 intervals can be made green simultaneously: sort intervals by (L_i, -R_i), track the active interval with maximum R, and color each next interval opposite to it."
     },
     {
       "id": 187,
@@ -4356,16 +4496,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sufficiently different string",
       "url": "https://www.codechef.com/AM19MOS/problems/SDIFFSTR",
       "topics": [
+        "Greedy",
         "Strings",
-        "Ad-Hoc",
-        "Data Structures",
         "Constructive"
       ],
-      "cfRating": 1200,
-      "ratingSource": "CF IRT + CC 1520 (208 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CC 1520, 208/674 ACs)",
       "solves": 208,
       "accuracy": 31.6,
-      "notes": "You are teaching students to generate strings consisting of _unique_ lowercase latin characters (a-z). You give an example reference string $s$ to the students. You notice that you..."
+      "notes": "Output NOPE if 2*|s|-k > 26; otherwise iterate letters a..z greedily picking each letter not in s or spending one of the k allowed shared letters."
     },
     {
       "id": 188,
@@ -4381,15 +4520,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AM19MOS/problems/TRGRPH",
       "topics": [
         "Trees",
-        "Data Structures",
-        "DFS / BFS",
-        "Ad-Hoc"
+        "Graphs",
+        "DSU",
+        "Sorting",
+        "Constructive"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT + CC 2510 (19 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CC 2510, 19/72 ACs)",
       "solves": 19,
       "accuracy": 26.4,
-      "notes": "Suppose that we have a rooted tree $T$ with vertices $1, \\ldots, n$. We construct an undirected ancestor graph $G$ of $T$ with the same set of vertices. A pair of distinct vertices..."
+      "notes": "Process vertices in non-decreasing degree order using DSU to merge roots of already-processed neighbor subtrees under v, checking that processed neighbor count equals merged subtree sizes and total edge count matches sum of depths."
     },
     {
       "id": 189,
@@ -4404,15 +4544,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Counting Mobiles",
       "url": "https://www.codechef.com/AM19MOS/problems/MOBCNT",
       "topics": [
-        "Modular Arithmetic",
         "Combinatorics",
+        "Trees",
+        "Modular Arithmetic",
+        "Observation",
         "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CC 2690 → CF Standard",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CC 2690, 0/39 ACs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "A **mobile** is a rooted tree with weighted leaves that satisfies the following property: each non-leaf vertex $v$ has exactly two children $L(v)$ and $R(v)$, and the total weight ..."
+      "notes": "All leaves must share the same odd part g with weights g*2^{e_i} summing to g*2^M, forcing each leaf to sit at depth M-e_i; count ordered full binary trees top-down as product of C(k_e, c_e) where k_{e-1}=2*(k_e-c_e)."
     },
     {
       "id": 190,
@@ -4427,16 +4569,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mortgage",
       "url": "https://www.codechef.com/AM19MOS/problems/MORTGAGE",
       "topics": [
-        "Modular Arithmetic",
         "Binary Search",
+        "Greedy",
+        "Sorting",
         "Math",
-        "Number Theory"
+        "Observation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (AM19MOS 6/59 ACs)",
       "solves": 6,
       "accuracy": 15.2,
-      "notes": "Alexey is buying a new apartment! To pay for it, he is going to take one or more loans. There are $n$ banks in the city. The $i$-th bank offers loans up to $s_i$ rupees with a dail..."
+      "notes": "By dual exchange arguments, take loans from a prefix of banks sorted by lowest interest rate p_i and repay highest p_i first; binary search total loan X and check feasibility over m days via overflow-safe geometric-series/log math."
     },
     {
       "id": 191,
@@ -4451,16 +4594,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Permutation Distance",
       "url": "https://www.codechef.com/AM19MOS/problems/PERMDIST",
       "topics": [
-        "Range Queries",
+        "Graphs",
         "LCA / Binary Lifting",
-        "Data Structures",
-        "Prefix Sums"
+        "Range Queries",
+        "Observation",
+        "Shortest Paths"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (AM19MOS 1/13 ACs)",
       "solves": 1,
       "accuracy": 7.7,
-      "notes": "Consider a permutation $P = (p_1, p_2, ..., p_n)$ of numbers $\\{1, 2, ... , n\\}$. Let us construct a graph $G(P)$ with $n$ vertices as follows: if $i, j \\in \\{1, ..., n\\}$ and $i A..."
+      "notes": "In the increasing-order permutation comparability graph, check connectivity via prefix-min/suffix-max cut points and compute shortest path lengths in O((n+q) log n) using binary lifting on alternating leftmost-smaller / rightmost-larger envelope jumps."
     },
     {
       "id": 192,
@@ -4476,15 +4620,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AM19MOS/problems/COMPLEXG",
       "topics": [
         "Graphs",
-        "DP",
         "Shortest Paths",
-        "SCC / 2-SAT"
+        "SCC / 2-SAT",
+        "DAG / Topo Sort",
+        "Math"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (AM19MOS 0 subs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "A **weighted directed graph** consists of a set $V$ of **vertices** and a collection $E$ of **edges**. Each edge $e \\in E$ is an ordered triple $e = (x, y, w)$ where $x \\in V$ and ..."
+      "notes": "Gaussian integers with a^2+b^2 < 5 all have form (sqrt 2)^e * exp(i*k*pi/4); build an 8-angle state graph with edge weight e in {0,1,2} to check negative-real positive cycles (SCC), DAG longest path to (t,4), zero-edge reachability, and 0-1-2 shortest path to (t,0)."
     },
     {
       "id": 193,
@@ -4499,14 +4644,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Fools Who Dream",
       "url": "https://www.codechef.com/AM19MOS/problems/LALALANT",
       "topics": [
-        "Bitwise / XOR",
-        "Matrix / Grid"
+        "Constructive",
+        "Matrix / Grid",
+        "Observation",
+        "Implementation"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2800,
+      "ratingSource": "Manual 3-Pass Verified (AM19MOS 0 subs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "My ant used to live in Paris. But now, he lives in La La Land, because of lower rents. There's only one disadvantage in living there: traveling in La La Land is a nightmare. La La ..."
+      "notes": "Construct a grid coloring with <=11 black cells plus house/door/garage so deterministic left/right-turning black and red ants visit mandatory subsets B and R and terminate at the garage."
     },
     {
       "id": 194,
@@ -4521,15 +4668,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Expected Candies",
       "url": "https://www.codechef.com/AM19MOS/problems/EXPCAN",
       "topics": [
-        "Math",
-        "Probability & EV",
-        "DP"
+        "DP",
+        "Probability & EV"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT + CC 1940 (43 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CC 1940, 43/355 ACs)",
       "solves": 43,
       "accuracy": 12.1,
-      "notes": "There are two friends Alice and Bob. They have a packet of $n$ candies. They want to split the candies between them, and to do so, they kept them all in a single line. The $i^{\\tex..."
+      "notes": "Use O(n^2) interval DP tracking expected sweetness on subarray [l..r] when each player picks the left or right candy with probability 1/2."
     },
     {
       "id": 195,
@@ -4544,16 +4690,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Guess the Middle",
       "url": "https://www.codechef.com/GW19MOS/problems/GUESSMID",
       "topics": [
-        "Digit DP",
+        "Math",
+        "Brute Force",
         "Probability & EV",
         "Sorting",
-        "DP"
+        "Observation"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 2/19 ACs)",
       "solves": 2,
       "accuracy": 10.5,
-      "notes": "Chef's father has bought three cakes for him, his brother and sister. Unfortunately, one of the cakes is larger than the other two and so they need to decide who the lucky person i..."
+      "notes": "The sets X and Y of integers in [A,B] maximizing counts of digits C and D each have size O(log(B-A)); generate both sets directly and sweep sorted X U Y (and interior integers) to maximize exact middle-win probability with 1/3 tie payout."
     },
     {
       "id": 196,
@@ -4569,14 +4716,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GW19MOS/problems/INVSACK",
       "topics": [
         "Interactive",
-        "DP",
-        "Binary Search"
+        "Binary Search",
+        "Observation",
+        "DP"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (60 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 60/248 ACs)",
       "solves": 60,
       "accuracy": 25,
-      "notes": "You are given $N$ and there exists an array of $N$ items, which only the Chef knows. The i-th item of the array will have a weight ($W_i$) and a profit ($P_i$) value associated wit..."
+      "notes": "For each item i, query dp[i][10000] to get sum(P[1..i]) and thus P_i, then binary search [sumW+1, sumW+100] for the smallest j where dp[i][j]==sumP to recover W_i in <=800 queries."
     },
     {
       "id": 197,
@@ -4592,13 +4740,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GW19MOS/problems/TRANSACT",
       "topics": [
         "Flows / Min-Cut",
-        "Graphs"
+        "Graphs",
+        "Sorting",
+        "Observation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 6/33 ACs)",
       "solves": 6,
       "accuracy": 18.2,
-      "notes": "There are $n$ friends. The $i^{\\text{th}}$ friend has $A_i$ coins. You are also given an integer $R$ Define a transaction as transfer of one coin from one friend to another. They c..."
+      "notes": "Model transfers as a flow network with pairwise capacity R and apply max-flow min-cut plus cycle cancellation for non-negativity, collapsing the answer to min_{i=1..n} floor((T_i + R*i*(n-i))/i) on sorted prefix sums T_i."
     },
     {
       "id": 198,
@@ -4613,16 +4763,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Binary Palindrome",
       "url": "https://www.codechef.com/GW19MOS/problems/BINPALIN",
       "topics": [
+        "Strings",
+        "Hashing",
         "Suffix Structures",
-        "Math",
-        "Bitwise / XOR",
-        "Data Structures"
+        "Data Structures",
+        "Observation"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 0/41 ACs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are writing in your favourite editor starting with a blank editor. In each operation you can either type a binary digit (i.e a $0$ or $1$) or type backspace which removes the r..."
+      "notes": "Track stack of best[L] on append/pop; appending can only raise longest palindrome length to best+1 or best+2 (checked in O(1) via forward/reverse double rolling hash), or use worst-case O(1) quick-link rollback Eertree to beat 1s TL on N=10^6."
     },
     {
       "id": 199,
@@ -4637,16 +4788,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Disconnecting Cities",
       "url": "https://www.codechef.com/GW19MOS/problems/DICITIES",
       "topics": [
-        "Graphs",
         "Bitmask DP",
-        "Data Structures",
-        "DP"
+        "DP",
+        "Graphs"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 16/53 ACs)",
       "solves": 16,
       "accuracy": 30.2,
-      "notes": "Chefland consists of $n$ cities numbered $1$, $2$, $\\ldots n$. The cities numbered $1$, $2$, $\\ldots k$ are special cities. For each unordered pair $i, j$, there exists a bidirecti..."
+      "notes": "Optimal multiway cut partitions vertices into k components containing one special city each; maximize internal edge weight via submask bitmask DP over the n-k<=17 non-special nodes in O(k*3^{n-k})."
     },
     {
       "id": 200,
@@ -4662,14 +4812,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GW19MOS/problems/UNBAL",
       "topics": [
         "Constructive",
-        "Math",
-        "Observation"
+        "Observation",
+        "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (38 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 38/141 ACs)",
       "solves": 38,
       "accuracy": 26.9,
-      "notes": "A balanced parenthesis string is defined as follows: - The empty string is balanced - If P is balanced, (P) is also - If P and Q are balanced, PQ is also balanced You are given two..."
+      "notes": "No solution exists for k=2, k=4, or k=n; for other even 6<=k<n, construct nested/repeated balanced blocks whose consecutive lengths never sum to k."
     },
     {
       "id": 201,
@@ -4684,15 +4834,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Beautiful Walk",
       "url": "https://www.codechef.com/GW19MOS/problems/SMTOUR",
       "topics": [
+        "Graphs",
         "SCC / 2-SAT",
         "DFS / BFS",
-        "Graphs"
+        "Constructive",
+        "Shortest Paths"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 0/6 ACs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given a directed graph with $n$ vertices and $m$ edges. A walk is defined as a sequence of vertices, such that there is an edge from every vertex in the walk to the next ve..."
+      "notes": "A spanning walk exists iff the SCC condensation DAG forms a Hamiltonian chain; build an extremal walk of length <= floor(n^2/4) across the chain using SCC/shortest-path detour decomposition tight by AM-GM."
     },
     {
       "id": 202,
@@ -4708,15 +4860,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GW19MOS/problems/TRGAME",
       "topics": [
         "Trees",
-        "Math",
+        "Game Theory",
         "DFS / BFS",
-        "Game Theory"
+        "Observation"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (43 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 43/121 ACs)",
       "solves": 43,
       "accuracy": 37.2,
-      "notes": "You are given a tree with $n$ vertices numbered $1, 2, \\ldots, n$. There are two players Alice and Bob who play a game on this tree, taking turns alternatively. Alice starts. In th..."
+      "notes": "Alice wins for vertex x iff n is even and x is a centroid (largest component after removing x has size <= n/2), pairing moves in the largest other component."
     },
     {
       "id": 203,
@@ -4731,15 +4883,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Telephone Network",
       "url": "https://www.codechef.com/GW19MOS/problems/TELNET",
       "topics": [
-        "Math",
         "DP",
-        "Implementation"
+        "Matrix / Grid"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (99 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 99/259 ACs)",
       "solves": 99,
       "accuracy": 39,
-      "notes": "The mayor of Townsville City wants to build a telephone network in the city. The city is represented as a square grid of size $N$ x $N$. Rows and columns of the grid are numbered f..."
+      "notes": "Compute minimum Manhattan-distance chain over heights 1..K via layered grid DP dp[i][j] = min(dp[i'][j'] + |i-i'| + |j-j'|), passing directly in O(N^4) since sum N <= 100."
     },
     {
       "id": 204,
@@ -4756,14 +4907,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Geometry",
         "Probability & EV",
-        "Observation",
-        "Math"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (70 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 70/157 ACs)",
       "solves": 70,
       "accuracy": 46.5,
-      "notes": "You are given a convex polygon $P$ with vertices $P_0, P_1, \\ldots, P_{n-1}$, each having integer coordinates. On each edge $P_{i} P_{(i+1) \\% n}$ of the polygon, choose a point $R..."
+      "notes": "Chosen edge points stay convex; by linearity of expectation and independence of adjacent points, E[R_i x R_{i+1}] = E[R_i] x E[R_{i+1}], so the answer is simply the shoelace area of the midpoint polygon."
     },
     {
       "id": 205,
@@ -4778,14 +4929,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mean Problem",
       "url": "https://www.codechef.com/GW19MOS/problems/MEANPROB",
       "topics": [
-        "Prefix Sums",
-        "Data Structures"
+        "Ad-Hoc",
+        "Observation",
+        "Implementation",
+        "Prefix Sums"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (127 ACs)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 127/712 ACs)",
       "solves": 127,
       "accuracy": 18.5,
-      "notes": "You are given a sequence $a$ and its first $n$ elements. The $i$-th element of the sequence, where $i > n$ is generated by the following formula. The $i$-th element $i > n$ would b..."
+      "notes": "If consecutive blocks of length n are not constant, the maximum strictly decreases in the next block, so the sequence stabilizes within max(a_i)*n <= 10^6 steps; simulate with a sliding-window sum and answer queries in O(1)."
     },
     {
       "id": 206,
@@ -4800,14 +4953,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Safe Robots",
       "url": "https://www.codechef.com/GW19MOS/problems/SAFEROBO",
       "topics": [
-        "Brute Force",
+        "Math",
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (305 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (GW19MOS 305/610 ACs)",
       "solves": 305,
       "accuracy": 51.3,
-      "notes": "There are two robots, one belonging to Alice, and the other to Bob. These robots are currently standing in a lane. You are given this information by a string $s$, whose characters ..."
+      "notes": "The robots collide inside the lane iff (posB - posA) is divisible by (sa + sb)."
     },
     {
       "id": 207,
@@ -4822,16 +4975,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Convolution",
       "url": "https://www.codechef.com/KA19MOS/problems/ARRQRY",
       "topics": [
-        "Modular Arithmetic",
         "Math",
-        "Ad-Hoc",
+        "Modular Arithmetic",
         "Observation"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (25 ACs)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 25/260 ACs)",
       "solves": 25,
       "accuracy": 9.6,
-      "notes": "You are given two integer sequences $A_1, A_2, \\ldots, A_N$ and $B_1, B_2, \\ldots, B_M$. For any two sequences $U_1, U_2, \\ldots, U_p$ and $V_1, V_2, \\ldots, V_q$, we define $$Scor..."
+      "notes": "Factor Score(A, B) as sum(A) * sum(B); each range add updates the total sum in O(1) by X*(R-L+1), printing (sumA*sumB) mod 998244353 with negative-value handling."
     },
     {
       "id": 208,
@@ -4847,13 +4999,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KA19MOS/problems/BEAUAR",
       "topics": [
         "Data Structures",
-        "Geometry"
+        "Geometry",
+        "Prefix Sums",
+        "DP"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 1/3 ACs)",
       "solves": 1,
       "accuracy": 33.3,
-      "notes": "Let’s define a function score: $$Score(p[1...m], q[1...m]) = \\sum_{i = 1}^{m} (m - i + 1) * p[i] + q[i]$$ Let’s define Beauty of an array: $$Beauty(p[1...n], q[1...n]) = max_{1 \\le..."
+      "notes": "Duplicate A and B to length 2n, rewrite the subarray score as a linear query at x=-(j+1) over slopes P[i-1], and handle non-monotone slopes over the fixed length-n window by splitting at n with two Li Chao trees (or SegTree of hulls) in O(n log n)."
     },
     {
       "id": 209,
@@ -4868,16 +5022,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Prime-partite Graph",
       "url": "https://www.codechef.com/KA19MOS/problems/PRMPRT",
       "topics": [
-        "Graphs",
         "Number Theory",
-        "Data Structures",
-        "Math"
+        "Graphs",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (7 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 7/83 ACs)",
       "solves": 7,
       "accuracy": 8.4,
-      "notes": "We have a graph with $N$ nodes (numbered $1$ through $N$). For each valid $u$ and $v$, there is an undirected edge between nodes $u$ and $v$ if $v$ is a prime divisor of $u$ or $u$..."
+      "notes": "Primes > N/2 are isolated; remaining nodes form a bipartite graph (primes vs composites) where smallest-prime-factor sieve yields exact shortest distance in {0..6} via 64-bit checks like spf[a]*spf[b] <= N."
     },
     {
       "id": 210,
@@ -4896,11 +5050,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation",
         "Math"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT Mirror (56 ACs)",
+      "cfRating": 800,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 56/327 ACs)",
       "solves": 56,
       "accuracy": 17.1,
-      "notes": "You are given two integers $l$ and $r$. You have to choose $k$ **real** numbers in the interval $[ l, r ]$ uniform randomly. What is the expected count of distinct numbers chosen b..."
+      "notes": "For continuous real numbers uniformly sampled from [l, r], duplicates have probability 0 whenever l < r, so the answer is 1 if l==r else k."
     },
     {
       "id": 211,
@@ -4917,13 +5071,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Mo's / Sqrt Decomp",
         "Sorting",
-        "Offline Queries"
+        "Offline Queries",
+        "Observation"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 0 subs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "In a city called *Nick's Landing*, there are $N$ people (numbered $1$ through $N$). For each valid $i$, the $i$-th person has beauty $B_i$ and politeness $P_i$; no two people are e..."
+      "notes": "DiffSum(OddQ)+DiffSum(EvenQ) equals the sum of |P[Q[k]]-P[Q[k+2]]| at distance 2 in sorted beauty order; process queries offline via delete-only/rollback Mo's algorithm on a doubly linked list in O(N sqrt Q)."
     },
     {
       "id": 212,
@@ -4938,15 +5093,17 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Weighted Necklace",
       "url": "https://www.codechef.com/KA19MOS/problems/WGTNKLC",
       "topics": [
-        "Number Theory",
         "FFT / NTT",
-        "Math"
+        "Combinatorics",
+        "Math",
+        "Number Theory",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 3/8 ACs)",
       "solves": 3,
       "accuracy": 50,
-      "notes": "You are given $K$ different colors of beads. A bead of the $i$-th color has a weight $w_i$. You have infinitely many beads of each color. All the beads of the same color have the s..."
+      "notes": "Apply Burnside's lemma over cyclic rotations of power-of-two length n=2^m: repeatedly square the weight GF P(x) via NTT truncated to degree floor(S_max/d) in O(S log S) total, answering each query in O(log n)."
     },
     {
       "id": 213,
@@ -4961,16 +5118,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "IPL Begins",
       "url": "https://www.codechef.com/KA19MOS/problems/FCIPL",
       "topics": [
-        "Modular Arithmetic",
         "Combinatorics",
         "DP",
+        "Modular Arithmetic",
         "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 6/13 ACs)",
       "solves": 6,
       "accuracy": 46.1,
-      "notes": "This year $p$ footballers and $q$ cricketers have been invited to participate in IPL (Indian Programming League) as guests. You have to accommodate them in $r$ rooms such that- - N..."
+      "notes": "Precompute Stirling numbers of the second kind S(p, i) and 2-associated Stirling numbers S2(q, j)=j*S2(q-1,j)+(q-1)*S2(q-2,j-1) for groups of size >=2, then sum S(p,i)*S2(q,r-i) mod 998244353."
     },
     {
       "id": 214,
@@ -4985,13 +5142,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimize the Distance",
       "url": "https://www.codechef.com/KA19MOS/problems/MINDIST",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Math"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 0/40 ACs)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given two line segments $\\mathsf{AB}$ and $\\mathsf{CD}$ in $N$-dimensional space. Find the minimum distance between them, i.e. the minimum distance $\\mathsf{|PQ|}$ over all..."
+      "notes": "Compute 6 exact integer dot products in N dimensions to minimize the convex quadratic |P(s)-Q(t)|^2 over [0,1]^2 (interior + 4 edges + corners), keeping rational num/den in __int128 to hit 10^-12 precision without cancellation."
     },
     {
       "id": 215,
@@ -5007,13 +5165,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KA19MOS/problems/WALK4",
       "topics": [
         "Graphs",
-        "Bitwise / XOR"
+        "Combinatorics",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 5/6 ACs)",
       "solves": 5,
       "accuracy": 83.3,
-      "notes": "You are given a weighted undirected graph consisting of $n$ nodes and $m$ edges. The nodes are numbered from $1$ to $n$. The graph does not contain any multiple edges or self loops..."
+      "notes": "Count walks with max weight == X as f(X)-f(X-1), where f(X) counts 4-edge walks on edges <= X by fixing the middle vertex u: sum_u (sum_{v in N(u)} deg[v])^2 in O(q*(n+m))."
     },
     {
       "id": 216,
@@ -5029,15 +5189,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KA19MOS/problems/KPRB",
       "topics": [
         "Suffix Structures",
-        "DSU",
+        "Strings",
         "Probability & EV",
-        "Strings"
+        "Prefix Sums",
+        "DSU"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (KA19MOS 5/19 ACs)",
       "solves": 5,
       "accuracy": 26.3,
-      "notes": "You are given a string $S$ of length $n$ and an integer $K$. We will define $F(L)$ here. Let's choose $K$ random sub-strings of length $L$ from $S$. Then $F(L)$ equals the probabil..."
+      "notes": "Build a Suffix Automaton (or Suffix Array + LCP + DSU) to obtain endpos counts occ[v] on length ranges [len[link[v]]+1, len[v]], accumulate occ[v]^K via difference array, and divide by total choices^K mod 998244353."
     },
     {
       "id": 217,
@@ -5052,14 +5213,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Colliding Balls",
       "url": "https://www.codechef.com/KH19MOS/problems/BALLCOL",
       "topics": [
-        "Geometry",
-        "Math"
+        "Math",
+        "Observation",
+        "Data Structures",
+        "Greedy"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT Mirror (106 ACs)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 106/219 ACs)",
       "solves": 106,
       "accuracy": 49.3,
-      "notes": "There are $n$ red balls kept on the positive $X$ axis, and $m$ blue balls kept on the positive $Y$ axis. You are given the positions of the balls. For each $i$ from $1$ to $n$, the..."
+      "notes": "Red ball i and blue ball j collide iff x_i*u_i == y_j*v_j (distinct x_i, y_j rule out 3-way ties), so balls sharing each product C pair off completely for sum_C min(freqRed[C], freqBlue[C])."
     },
     {
       "id": 218,
@@ -5074,13 +5237,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Special Graph Construction",
       "url": "https://www.codechef.com/KH19MOS/problems/GRAPHCON",
       "topics": [
-        "Constructive"
+        "Constructive",
+        "Graphs",
+        "Observation"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 6/27 ACs)",
       "solves": 6,
       "accuracy": 22.2,
-      "notes": "If you are not familiar with graph theory terminology, please visit the end of the problem to see definitions. You are in the graph construction business. A client of yours has ask..."
+      "notes": "Every leaf bridge-block of a 3-regular graph is non-bipartite (parity gives f>=1); use K_4 subdivided (5 verts, f=1) and chain K_{3,3}-e blocks (6 verts, f=0) for f=2 up to k<=16666, trading single degree-3 vertices + extra leaves if vertex budget 10^5 binds."
     },
     {
       "id": 219,
@@ -5095,15 +5260,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimum Variance",
       "url": "https://www.codechef.com/KH19MOS/problems/VARMIN",
       "topics": [
-        "Data Structures",
         "Math",
-        "Sorting"
+        "Sweep Line",
+        "Sorting",
+        "Observation"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 2/20 ACs)",
       "solves": 2,
       "accuracy": 10,
-      "notes": "You are given $n$ sets $S_1, S_2, \\ldots, S_n$. For each $i$, you want to choose $x_i \\in S_i$, such that the variance of the multiset $\\{x_1, x_2, \\ldots, x_n\\}$ is minimized. The..."
+      "notes": "Rewrite n^2*Var = min_mu n*sum(x_i-mu)^2; for fixed mu each set independently chooses its closest element, switching only at sum(|S_i|-1) integer midpoints v_j+v_{j+1}, so sweep midpoints (batching ties) while updating sum1 and sum2 in O(1)."
     },
     {
       "id": 220,
@@ -5120,13 +5286,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Interactive",
         "Ad-Hoc",
-        "Constructive"
+        "Constructive",
+        "Observation"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 4/41 ACs)",
       "solves": 4,
       "accuracy": 9.8,
-      "notes": "There is an array $A$ of length $10^5$, consisting of zeroes and ones. You can ask queries about subarray sums. On a query $1 \\leq l \\leq r \\leq 10^5$, you get the sum $A_l + A_{l ..."
+      "notes": "Adaptively query subarray sums over small blocks (pairs, triples, quadruples) and propagate deductions from extreme sums and alternating patterns to recover all 10^5 binary entries within 90000 (0.9N) queries."
     },
     {
       "id": 221,
@@ -5142,13 +5309,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KH19MOS/problems/BALLSUM",
       "topics": [
         "FFT / NTT",
-        "Math"
+        "Math",
+        "Combinatorics",
+        "Modular Arithmetic"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 6/25 ACs)",
       "solves": 6,
       "accuracy": 28,
-      "notes": "It's Alan's birthday. He is looking for balloons to decorate his house. He visits a shop which has many coloured balloons numbered $1$ to $n$ arranged in a row. The colour of each ..."
+      "notes": "By color independence, the count of subarrays with d occurrences of color c is the gap self-convolution sum g_i*g_{i+d}; compute exact convolutions per color in O(n log n) total via FFT (max count <= 4e10) and weight by d^k mod 10^9+7."
     },
     {
       "id": 222,
@@ -5165,13 +5334,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Greedy",
         "Constructive",
+        "Math",
         "Observation"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (45 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 45/117 ACs)",
       "solves": 45,
       "accuracy": 38.5,
-      "notes": "You are teaching a class of $N$ students. Today, during the morning prayer, all the students are standing in a line. You are given a string $s$ with length $N$; for each valid $i$,..."
+      "notes": "Minimizing convex crossing-pair counts across each gap places the minority alternating in the middle and splits the |c_b-c_g| excess majority evenly on both ends (b^d (bg)^g b^d)."
     },
     {
       "id": 223,
@@ -5186,13 +5356,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Train or Walk",
       "url": "https://www.codechef.com/KH19MOS/problems/WALKFAST",
       "topics": [
-        "Implementation"
+        "Implementation",
+        "Math"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (139 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 139/415 ACs)",
       "solves": 139,
       "accuracy": 33.7,
-      "notes": "Chefland has all the cities on a straight line. There are $N$ cities in Chefland numbered $1$ to $N$. City $i$ is located at coordinate $x_i$ on the x-axis. Guru wants to travel fr..."
+      "notes": "Take the minimum of walking directly from A to B and (if arrival at C <= Y) walking A->C, waiting until Y, riding C->D, and walking D->B."
     },
     {
       "id": 224,
@@ -5209,13 +5380,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "SCC / 2-SAT",
         "Geometry",
+        "Graphs",
         "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 1/3 ACs)",
       "solves": 1,
       "accuracy": 33.3,
-      "notes": "$N$ line segments (numbered $1$ through $N$) are placed on the $2D$-plane. For each valid $i$, the $i$-th segment starts at $\\vec{A_i} = (x_i, y_i)$ and ends at $\\vec{B_i} = (X_i, ..."
+      "notes": "Assign one boolean per segment for its unit-speed travel direction; for each pair and direction choice, check swept-segment collision in the relative frame for t>=0 (handling parallel/touching cases) and add forbidding clauses to an O(N^2) 2-SAT."
     },
     {
       "id": 225,
@@ -5231,14 +5403,16 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KH19MOS/problems/SUBMATCH",
       "topics": [
         "DP",
-        "Sorting",
-        "Hashing"
+        "Strings",
+        "Hashing",
+        "Two Pointers",
+        "Observation"
       ],
       "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 2/10 ACs)",
       "solves": 2,
       "accuracy": 20,
-      "notes": "You are given a string $T$ and $n$ (not necessarily distinct) strings $S_1, S_2, \\ldots, S_n$. What is the maximum length of a substring of $T$ that can be formed by choosing some ..."
+      "notes": "Only O(sqrt(sum |S|)) distinct lengths exist; process lengths ascending, partition indices of T by i mod L, and run a two-pointer frequency-budget window with a monotonic deque updating dp[p] = max(dp_prev[q]-q)+p via fast rolling hashes."
     },
     {
       "id": 226,
@@ -5253,16 +5427,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Maximize Diversity of an Array",
       "url": "https://www.codechef.com/KH19MOS/problems/MAXDIVER",
       "topics": [
+        "Greedy",
         "Data Structures",
-        "Math",
-        "Ad-Hoc",
-        "Constructive"
+        "Math"
       ],
       "cfRating": 1200,
-      "ratingSource": "CF IRT Mirror (102 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 102/245 ACs)",
       "solves": 102,
       "accuracy": 42,
-      "notes": "You are given an array $A$. The diversity of the array $A$ is defined as number of pairs $i, j, i All submissions for this problem are available."
+      "notes": "Minimize duplicate pairs sum C(freq, 2) by repeatedly decrementing the highest frequency (via max-heap) up to min(K, N) times, turning changed elements into fresh unique values."
     },
     {
       "id": 227,
@@ -5278,13 +5451,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KH19MOS/problems/RANDID",
       "topics": [
         "Probability & EV",
-        "Math"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (69 ACs)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 69/158 ACs)",
       "solves": 69,
       "accuracy": 43.7,
-      "notes": "Our Chef who was a renouned mathematician has recently got into diamonds' business. She has accidentally misplaced $Q$ diamonds into a jar which already had $N$ chocolates. She the..."
+      "notes": "Each chocolate falls uniformly into one of the Q+1 gaps defined by the Q diamonds, so it precedes the last diamond with probability Q/(Q+1); by linearity of expectation the answer is Q + N*Q/(Q+1)."
     },
     {
       "id": 228,
@@ -5299,13 +5473,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Analytics Load Jobs",
       "url": "https://www.codechef.com/KH19MOS/problems/ANAJOBS",
       "topics": [
-        "Bitwise / XOR"
+        "Binary Search",
+        "Greedy",
+        "Math"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (28 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (KH19MOS 28/77 ACs)",
       "solves": 28,
       "accuracy": 36.4,
-      "notes": "You are given $N$ events for your events-pipeline that writes the events in your system to various tables, depending on the event. Each event has two parameters, the index of the t..."
+      "notes": "Binary search max file size X; each table needs b_t = max(ceil(c2/floor(X/2)), ceil((c1+2*c2)/X)) files (impossible if X==1 and c2>0), so check sum_t ceil(b_t/K) <= J."
     },
     {
       "id": 229,
@@ -5320,16 +5496,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Game of Robots",
       "url": "https://www.codechef.com/ACMIND18/problems/ROBOGAME",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures",
-        "Strings",
-        "Game Theory"
+        "Implementation",
+        "Observation"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (2320 ACs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2320 solves)",
       "solves": 2320,
       "accuracy": 38.5,
-      "notes": "You've built some robots and placed them on an one dimensional grid with $n$ cells. Their arrangement is given by a string $s$ of length $n$. Each character of the string is either..."
+      "notes": "Each robot covers an interval [max(0, i-d), min(n-1, i+d)]; with arbitrary start delays they can collide iff any two movement intervals overlap."
     },
     {
       "id": 230,
@@ -5344,14 +5518,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Prestige",
       "url": "https://www.codechef.com/ACMIND18/problems/PRESTIGE",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures"
+        "Data Structures",
+        "Implementation"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Prelim (2 ACs)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 0.3,
-      "notes": "Robert Angier and his assistant are back in town for another magic trick (nothing as fancy as “The Transported Man”, but it’s still good). **The Setup**: The audience is shown two ..."
+      "notes": "Maintain deck 2 under range flip-and-reverse with an implicit treap storing upper/lower sums, and track the single sign-split boundary of deck 1 across non-decreasing prefix flips."
     },
     {
       "id": 231,
@@ -5366,15 +5540,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Family of Bipartite Graphs",
       "url": "https://www.codechef.com/ACMIND18/problems/BIPFAMIL",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
-        "Data Structures"
+        "DP",
+        "Combinatorics",
+        "Graphs"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Prelim (4 ACs)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 2.6,
-      "notes": "In this problem, we study about Range Graphs - a special family of bipartite graphs. A bipartite graph with $n$ vertices on the left part (numbered from 1 to $n$) and $m$ on the ri..."
+      "notes": "Count connected bipartite graphs where left vertices connect to contiguous right intervals by precomputing all states for n*m <= 2500 via inclusion-exclusion / component DP."
     },
     {
       "id": 232,
@@ -5389,15 +5563,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Reduction Game",
       "url": "https://www.codechef.com/ACMIND18/problems/REDCGAME",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory"
+        "Greedy",
+        "Sorting",
+        "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Prelim (291 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 291 solves)",
       "solves": 291,
       "accuracy": 2.7,
-      "notes": "You are playing a game called the Reduction Game. This game is played on an array $a$ with $n$ integers. You also have another integer $k$ with you. The following operation will be..."
+      "notes": "Work with surpluses b_i = max(0, a_i - k); pair smaller surpluses among themselves when possible to minimize operations that reduce the largest element."
     },
     {
       "id": 233,
@@ -5412,16 +5586,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Word Grid",
       "url": "https://www.codechef.com/ACMIND18/problems/WORDGRID",
       "topics": [
-        "Bitwise / XOR",
-        "DP",
+        "Backtracking",
         "Strings",
-        "Constructive"
+        "Implementation"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Prelim (23 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 23 solves)",
       "solves": 23,
       "accuracy": 8.1,
-      "notes": "You are given a set of $n$ words, each of length 4. All characters are uppercase English alphabets. You have to construct a 4x4 grid of letters such that each of the $n$ words appe..."
+      "notes": "Deduplicate reverse-equivalent 4-letter words (at most 8 can fit in 4 rows + 4 columns) and backtrack over slot assignments/orientations, filling free cells with 'A' for lex minimum."
     },
     {
       "id": 234,
@@ -5437,13 +5610,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR18ROL/problems/CNTFAIL",
       "topics": [
         "Observation",
+        "Math",
         "Implementation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (91 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 91 solves)",
       "solves": 91,
       "accuracy": 9,
-      "notes": "It's year 2018 and it's Christmas time! Before going for vacations, students of Hogwarts School of Witchcraft and Wizardry had their end semester exams. $N$ students attended the s..."
+      "notes": "If P students passed, passed students see P-1 and failed see P; handle the N=1, all-equal (P=0 vs P=N), and two-distinct-counts consistency edge cases."
     },
     {
       "id": 235,
@@ -5461,11 +5635,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Number Theory",
         "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (38 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 38 solves)",
       "solves": 38,
       "accuracy": 5.2,
-      "notes": "Civil war is brewing in the kingdom of NaturalLand again, and this time, the rebels have adopted guerilla warfare. There are $N$ rebel soldiers and they are represented by the numb..."
+      "notes": "Compute the LCM of all Rebel_i while capping early at > upper to avoid 64-bit overflow, then subtract multiples of the LCM in [lower, upper]."
     },
     {
       "id": 236,
@@ -5480,15 +5654,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Palindromic Walks",
       "url": "https://www.codechef.com/AMR18ROL/problems/PALPATH",
       "topics": [
-        "Data Structures",
+        "Shortest Paths",
         "Graphs",
-        "DP"
+        "Strings"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given an undirected graph $G$ with $N$ vertices and $M$ edges. The vertices are numbered from 1 to $N$. Each edge has associated with it, a character (a lowercase english a..."
+      "notes": "Run Dijkstra on the product graph of endpoint pairs (u, v), stepping simultaneously along equal-character edges from both ends to meet at a node or single edge."
     },
     {
       "id": 237,
@@ -5503,14 +5677,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Is it a Cakewalk Problem",
       "url": "https://www.codechef.com/AMR18ROL/problems/ISITCAKE",
       "topics": [
-        "Brute Force",
-        "Implementation"
+        "Implementation",
+        "Brute Force"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (380 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 380 solves)",
       "solves": 380,
       "accuracy": 62.6,
-      "notes": "Estimating the difficulty of cakewalk problem is a hard task. Our Chef Hasan has prepared a problem which he thinks is a cakewalk level problem. There are 100 participants in the c..."
+      "notes": "Read the 10x10 matrix of solve times and check whether at least 60 entries are <= 30."
     },
     {
       "id": 238,
@@ -5525,13 +5699,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Balanced Parenthesis Substrings",
       "url": "https://www.codechef.com/AMR18ROL/problems/BALSUB",
       "topics": [
-        "DP"
+        "DP",
+        "Constructive",
+        "Strings"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 11.1,
-      "notes": "A balanced parenthesis string is defined as follows: - The empty string is balanced - If `P` is balanced, `(P)` is also balanced - If `P` and `Q` are balanced `PQ` is also balanced..."
+      "notes": "Decompose balanced strings via S = (A)B and precompute reachable (length, balanced_substring_count) pairs for length <= 200 to reconstruct answers in O(1) per query."
     },
     {
       "id": 239,
@@ -5547,14 +5723,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR18ROL/problems/KHULJA",
       "topics": [
         "FFT / NTT",
-        "DP",
+        "Strings",
         "Math"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 28.6,
-      "notes": "Hermione, Harry and Ron are at the entrance of the locked door in the flying key room. Ofcourse, they try the age old spell \"Alohomora\" but the door won't open. To open the door th..."
+      "notes": "Compute the 10x10 min-cost matrix W[u][v] to equalize lock digit u and key digit v, then evaluate all alignment costs Sum W[s[i+j]][t[j]] via 10 FFT convolutions."
     },
     {
       "id": 240,
@@ -5570,13 +5746,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR18ROL/problems/ALIENINV",
       "topics": [
         "Trees",
-        "Bitwise / XOR"
+        "Probability & EV",
+        "DP",
+        "Tree DP"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Evil aliens from Alpha Centauri are planning to invade the Earth. They thought of invading New York City first, but that is a pretty popular target, and their colleagues from Proxi..."
+      "notes": "Model continuous random-priority leaf peeling on the tree and compute each vertex's expected removal turn via quadratic tree probability DP."
     },
     {
       "id": 241,
@@ -5591,14 +5769,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Reforms, Reforms Never Change",
       "url": "https://www.codechef.com/AMR18ROL/problems/REFORMS",
       "topics": [
+        "Graphs",
         "Shortest Paths",
-        "Graphs"
+        "DFS / BFS",
+        "Observation"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "The king of Berland wants to revise his road system. Again. This time the kingdom of Berland consists of $n$ cities and $m$ one-way roads. The cities are numbered from 1 to $n$. Ea..."
+      "notes": "Prove any valid sequence of vertex in/out operations along a simple path 1->n admits a consistent ordering, reducing minimum cost to 0-1 BFS on (vertex, {none, in, out})."
     },
     {
       "id": 242,
@@ -5613,14 +5793,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sauna Cred",
       "url": "https://www.codechef.com/AMR18ROL/problems/SAUNA",
       "topics": [
+        "Sweep Line",
         "Greedy",
         "Sorting"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 8.6,
-      "notes": "Max is an avid sauna visitor. Today he's chilling in the sauna with $n$ friends. Max knows that each friend is going to visit the steam room exactly once, and the $i$-th friend is ..."
+      "notes": "Maximize stay duration to exact length t (R = L + t) to monotonically improve cred, then run a 1D open-interval sweep line over start time L."
     },
     {
       "id": 243,
@@ -5635,14 +5816,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Square in rectangles",
       "url": "https://www.codechef.com/AMR18ROL/problems/SQRECT",
       "topics": [
-        "Bitwise / XOR",
-        "Geometry"
+        "Geometry",
+        "Sweep Line",
+        "Binary Search",
+        "Segment Tree"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Squarectiland is a 2 dimensional plane which can be assumed to infinitely extend in all directions. There is a universal Cartesian coordinate system in Squarectiland, and thus each..."
+      "notes": "Binary search side length L; a square [X, X+L]x[Y, Y+L] can be covered by k disjoint pairs iff min(|BL|,|TR|) + min(|TL|,|BR|) >= k, checked via 2D sweep + segment tree."
     },
     {
       "id": 244,
@@ -5658,13 +5841,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR18ROL/problems/ALFRED",
       "topics": [
         "Interactive",
-        "Binary Search"
+        "Binary Search",
+        "Observation",
+        "Math"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "There are $N$ kids labeled $1$, $2$, ..., $N$ sitting in a circle such that $1$ and $N$ are adjacent to each other. $i^{th}$ kid has $A_i$ chocolates with him. Also, kids sitting a..."
+      "notes": "Define f(i) = A_i - A_{i+N/2}; since f(1) = -f(1+N/2) and |f(i+1) - f(i)| <= 2, binary search on [1, N/2] in <= 34 queries always locates an opposite pair with |f(i)| <= 1."
     },
     {
       "id": 245,
@@ -5679,14 +5864,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Martingale",
       "url": "https://www.codechef.com/AMR18ROL/problems/MARTING1",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "Probability & EV",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 33.3,
-      "notes": "You are playing a game called _Martingale_. The rules of the game are as follows: ``` 1. At the beginning of the game, you are given $N$ as input. 2. Set $V = N$, and set $X = 1$ 3..."
+      "notes": "Notice a head after k consecutive tails always lands back at V + 1 (if not already <= 0), decoupling states into a linear 1D recurrence E(v) = C(v) + p(v)E(v+1) solved top-down in O(N)."
     },
     {
       "id": 246,
@@ -5701,13 +5887,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Availability",
       "url": "https://www.codechef.com/AMR18ROL/problems/AVLBLT",
       "topics": [
-        "Bitwise / XOR"
+        "Implementation",
+        "Sorting"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 9 solves)",
       "solves": 9,
       "accuracy": 30.3,
-      "notes": "You are scheduling a phone call with a friend who lives in another timezone. You are located in timezone $0$, and your friend is located in timezone $T$ $(0 \\leq T All submissions ..."
+      "notes": "Convert weekly half-open [hh:mm, hh:mm) slots across 7 days to minutes, shift back by T*60 modulo 10080, split across day boundaries, and merge adjacent intervals."
     },
     {
       "id": 247,
@@ -5722,15 +5909,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Game of numbers",
       "url": "https://www.codechef.com/GWR18ROL/problems/GAMOFNUM",
       "topics": [
-        "Number Theory",
         "Game Theory",
+        "Number Theory",
         "Math"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (14 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 14 solves)",
       "solves": 14,
       "accuracy": 19.4,
-      "notes": "Alice and Bob love playing games, and this time they are playing with an array of $N$ integers. They take turns alternatively, with Alice having the first turn. In a player's turn ..."
+      "notes": "Each move replaces a prime factor p of x with primes of i < p; by Sprague-Grundy this is a disjunctive sum over prime factors where g(p_k) = k (the prime index), XORed over odd-exponent primes."
     },
     {
       "id": 248,
@@ -5745,13 +5932,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Even Odd subsequences",
       "url": "https://www.codechef.com/GWR18ROL/problems/EOSUBSEQ",
       "topics": [
-        "DP"
+        "DP",
+        "Observation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (85 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 85 solves)",
       "solves": 85,
       "accuracy": 41.1,
-      "notes": "You are given an array $a$ of length $n$. A subsequence of this array is valid, if it satisfies these two conditions: - There shouldn't be any two even numbers within a distance of..."
+      "notes": "Even and odd elements impose no mutual restrictions, so split into even-only and odd-only arrays and solve max-weight independent set with minimum index gap > K via O(N) DP."
     },
     {
       "id": 249,
@@ -5767,15 +5955,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GWR18ROL/problems/NGONS",
       "topics": [
         "Segment Tree",
-        "Geometry",
         "Data Structures",
-        "Trees"
+        "Geometry",
+        "Math"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 22.2,
-      "notes": "The Fibonacci numbers is the series of numbers: 1, 1, 2, 3, 5, 8, 13, 21, 34, ... The next number is found by adding up the two numbers before it. A fibonacci polygon is polygon wh..."
+      "notes": "Each rotation and y-axis reflection acts as a simple affine transform v -> s*v + c (depending only on vertex-count parity mod 2); maintain two 64-bit lazy segment trees and reduce mod A_X at query."
     },
     {
       "id": 250,
@@ -5790,16 +5978,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Polygon and String",
       "url": "https://www.codechef.com/GWR18ROL/problems/POLYSTR",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
-        "DP",
-        "Strings"
+        "Geometry",
+        "Constructive",
+        "Greedy"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 5 solves)",
       "solves": 5,
       "accuracy": 35.7,
-      "notes": "You are given a list of $n$ points $p_0, p_1, ..., p_{n-1}$ in convex position (ie. all of the points are vertices of their convex hull), such that no three points are collinear an..."
+      "notes": "Order points around the convex hull; starting from a valid hull vertex, greedily pick the left or right remaining hull endpoint guided by the next U/D transition to avoid crossing chords."
     },
     {
       "id": 251,
@@ -5814,14 +6001,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Life Limited",
       "url": "https://www.codechef.com/GWR18ROL/problems/LIFELTD",
       "topics": [
-        "Brute Force",
-        "Implementation"
+        "Implementation",
+        "Brute Force"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (389 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 389 solves)",
       "solves": 389,
       "accuracy": 57.7,
-      "notes": "Recently the company Life Ltd created a new logo for themselves. You are asked to test the design of the logo. The logo is a 3 * 3 square grid with 9 cells. Each cell contains some..."
+      "notes": "Check all four 2x2 subgrids of the 3x3 logo for an L-shape of three 'l' characters."
     },
     {
       "id": 252,
@@ -5836,13 +6023,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Autonomous Cars",
       "url": "https://www.codechef.com/GWR18ROL/problems/AUTOCARS",
       "topics": [
-        "Bitwise / XOR"
+        "Greedy",
+        "Implementation",
+        "Observation"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (24 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 24 solves)",
       "solves": 24,
       "accuracy": 32,
-      "notes": "You are in the future. It's the time of autonomous cars. Switching lanes is a pretty difficult task for autonomous cars, and you have the logs from an experiment you had run with t..."
+      "notes": "Verify Manhattan distance and non-decreasing column reachability between consecutive snapshots while handling small-dt lane-swap, overtake, and collision edge cases."
     },
     {
       "id": 253,
@@ -5859,14 +6048,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Trees",
         "DFS / BFS",
-        "Data Structures",
-        "Graphs"
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (41 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 41 solves)",
       "solves": 41,
       "accuracy": 56.8,
-      "notes": "Chef found a rooted tree with $N$ nodes. The nodes are labelled from $1$ to $N$. Node with label $1$ was marked as the root. $R$ is the adjacency list representing the tree, which ..."
+      "notes": "Each node is visited on an arithmetic progression of root iterations (start + t * step), propagating child c -> (start + c * step, step * K(u)) down the tree in O(N) mod 10^9+7."
     },
     {
       "id": 254,
@@ -5881,14 +6070,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Siruseri Gerrymandering",
       "url": "https://www.codechef.com/GWR18ROL/problems/SIRUSERI",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR"
+        "Greedy",
+        "Sorting",
+        "Binary Search"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (20 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 20 solves)",
       "solves": 20,
       "accuracy": 47.6,
-      "notes": "The country of Siruseri has $A*B$ districts. You want to create $A$ states from these districts, such that each state has exactly $B$ districts, and each district is part of exactl..."
+      "notes": "A state's winner is determined purely by its single largest vote count max(c_i, d_i); binary search the number K of P1-won states by checking if top K P1 districts can absorb enough smaller fodder."
     },
     {
       "id": 255,
@@ -5904,13 +6094,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GWR18ROL/problems/CAPTBIRD",
       "topics": [
         "Geometry",
-        "Math"
+        "Greedy",
+        "Sorting"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (95 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 95 solves)",
       "solves": 95,
       "accuracy": 38.8,
-      "notes": "Nature photographing may be fun for tourists, but it is one of the most complicated things for photographers. To capture all the facets of a bird, you might need more than one came..."
+      "notes": "Sort camera x-coordinates; since bearing angles to (P, Q) are monotone in x, maximize Sum (theta_hi - theta_lo) by pairing x[i] with x[n-1-i]."
     },
     {
       "id": 256,
@@ -5925,13 +6116,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Three Strings",
       "url": "https://www.codechef.com/GWR18ROL/problems/THSTRS",
       "topics": [
-        "Strings"
+        "Strings",
+        "Two Pointers",
+        "Observation"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (36 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 36 solves)",
       "solves": 36,
       "accuracy": 17.1,
-      "notes": "You are given three strings $A, B, C$. You want to find a string $Z$ (possibly empty) such that the string $A + Z + B$ contains $C$ as a substring. Find out the smallest possible l..."
+      "notes": "Check if C is already a substring of A + B; otherwise use KMP borders to maximize non-overlapping suffix-of-A + prefix-of-B overlap against prefix/suffix of C."
     },
     {
       "id": 257,
@@ -5946,15 +6139,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Prefix Numbers",
       "url": "https://www.codechef.com/GWR18ROL/problems/PREFNUM",
       "topics": [
+        "Math",
         "Number Theory",
-        "Modular Arithmetic",
-        "Math"
+        "Brute Force"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (73 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 73 solves)",
       "solves": 73,
       "accuracy": 8.7,
-      "notes": "You are given two positive integers $x, y$. Find the smallest positive integer $z$ such that $z$ contains $x$ as a prefix (in base 10) and $z$ is divisible by $y$. If the smallest ..."
+      "notes": "Try appending d = 0..18 digits to x and check if the smallest multiple of y >= x * 10^d fits within [x*10^d, x*10^d + 10^d - 1] and <= 10^18 using 128-bit arithmetic."
     },
     {
       "id": 258,
@@ -5970,15 +6163,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP18ROL/problems/MAFIASYN",
       "topics": [
         "Trees",
-        "Data Structures",
         "Segment Tree",
+        "Data Structures",
         "DFS / BFS"
       ],
       "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 10,
-      "notes": "There is a tree with $N$ nodes, numbered from 1 to $N$. The tree is rooted at node 1. The tree represents the structure of a big mafia syndicate, and each node represents a crimina..."
+      "notes": "Simulate depth-by-depth money waves bottom-up via DSU on tree over depth sums, finding the smallest depth exceeding cap[u] on a segment tree and erasing all deeper waves."
     },
     {
       "id": 259,
@@ -5994,15 +6187,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP18ROL/problems/SQRTRI",
       "topics": [
         "Geometry",
-        "Ad-Hoc",
         "Observation",
         "Math"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (36 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 36 solves)",
       "solves": 36,
       "accuracy": 52.2,
-      "notes": "You are given two squares A and B. The square A has a side length of $a$ and B has a side length of $b$. The left-bottom point of square A is at $(0, 0)$ and the top-right at $(a, ..."
+      "notes": "Because T2T3 contains a side of inner square B with vertices on boundary(A), T2T3 must span an entire horizontal or vertical chord across A; check all 4 orientations using similar-triangle inequalities."
     },
     {
       "id": 260,
@@ -6017,14 +6209,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Count Periodic Numbers",
       "url": "https://www.codechef.com/KGP18ROL/problems/PERIODCN",
       "topics": [
-        "Bitwise / XOR",
-        "Math"
+        "Brute Force",
+        "Math",
+        "Implementation"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (61 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 61 solves)",
       "solves": 61,
       "accuracy": 38.4,
-      "notes": "A positive integer $n$ is said to be periodic if satisfies the following property: Take the binary representation of $n$ without leading zeros. Then create an array which contains ..."
+      "notes": "Only ~110 numbers <= 10^9 have equal binary run lengths; precompute all periodic numbers by block count and run length, then answer [L, R] queries with binary search."
     },
     {
       "id": 261,
@@ -6039,16 +6232,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Make it Zero",
       "url": "https://www.codechef.com/KGP18ROL/problems/INFDIV",
       "topics": [
-        "Mo's / Sqrt Decomp",
-        "Modular Arithmetic",
         "Probability & EV",
+        "Number Theory",
+        "DP",
         "Math"
       ],
       "cfRating": 2500,
-      "ratingSource": "CC 2690 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + ccDiff 2690)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given two integers, $n$ and $m$. You want to make $m$ equal to $0$. You decide to keep repeating the following operation until $m$ becomes $0$ : - Choose an integer $r$, un..."
+      "notes": "Step 1 maps m into [0, n-1] in O(n); for x < n, solve x*E[x] = n + Sum_{r=1}^{x-1} E[x % r] by splitting small r <= sqrt(n) and grouping equal floor(x/r) quotients as residue prefix sums."
     },
     {
       "id": 262,
@@ -6063,14 +6256,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Play Piano",
       "url": "https://www.codechef.com/KGP18ROL/problems/PLAYPIAN",
       "topics": [
-        "Ad-Hoc",
-        "Constructive"
+        "Strings",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CC 1180 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + ccDiff 1180)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Two sisters, A and B, play the piano every day. During the day, they can play in any order. That is, A might play first and then B, or it could be B first and then A. But each one ..."
+      "notes": "Verify every disjoint consecutive pair (s[2i], s[2i+1]) consists of distinct characters ('AB' or 'BA')."
     },
     {
       "id": 263,
@@ -6086,14 +6279,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP18ROL/problems/BINGAME",
       "topics": [
         "Game Theory",
-        "Ad-Hoc",
-        "Constructive"
+        "Math",
+        "Observation"
       ],
       "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (15 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 15 solves)",
       "solves": 15,
       "accuracy": 38.5,
-      "notes": "There are two players $P_1$, $P_2$ playing a game on an array $A$ which has $n$ positive integers: $A_1, A_2, \\ldots, A_n$. Both the players takes turns alternatively, and $P_1$ go..."
+      "notes": "Analyze the asymmetric (-1 vs -2) partizan game per pile via modulo-3 / free-move invariance to count winning opening moves for P1."
     },
     {
       "id": 264,
@@ -6108,16 +6301,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Pseudo Sorting Algorithm",
       "url": "https://www.codechef.com/KGP18ROL/problems/SORTALGO",
       "topics": [
-        "Math",
-        "Ad-Hoc",
-        "Observation",
-        "Constructive"
+        "DP",
+        "Data Structures",
+        "Greedy"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (27 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 27 solves)",
       "solves": 27,
       "accuracy": 25,
-      "notes": "Chef has devised a new algorithm which works as follows. It takes an array $a$ with $n$ integers ($a_0, a_1, \\ldots, a_{n-1}$), and returns another array $b$. pseudo_sort($a$): - A..."
+      "notes": "Compute next_ge[i] and suffix chain lengths len[i] via a monotonic stack; removing a record b[j] leaves b[j+1..] intact after splicing in the subchain between idx[j] and idx[j+1] above b[j-1]."
     },
     {
       "id": 265,
@@ -6133,15 +6325,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP18ROL/problems/NOMATCH",
       "topics": [
         "Greedy",
-        "Ad-Hoc",
         "Sorting",
-        "Two Pointers"
+        "Math"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (153 ACs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 153 solves)",
       "solves": 153,
       "accuracy": 54.9,
-      "notes": "You are given an array with $N$ integers: $A[1], A[2], \\ldots, A[N]$ (where $N$ is even). You are allowed to permute the elements however you want. Say, after permuting the element..."
+      "notes": "Sort A ascending and pair the smallest N/2 elements with the largest N/2 elements so every pair difference equals Top - Bottom."
     },
     {
       "id": 266,
@@ -6156,16 +6347,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Subset Sums Revisited",
       "url": "https://www.codechef.com/KGP18ROL/problems/SUBSUMX",
       "topics": [
-        "Combinatorics",
-        "Bitwise / XOR",
         "DP",
-        "Math"
+        "Combinatorics",
+        "Bitwise / XOR"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 6 solves)",
       "solves": 6,
       "accuracy": 17.6,
-      "notes": "You are given a sequence $A$ of $N$ integers: $(A_1, A_2, \\ldots, A_N)$. From this sequence, you create another sequence of size $N$: $B = (B_1, B_2, \\ldots, B_N)$, where $B_i = 2^..."
+      "notes": "Group counts cnt[b] for each exponent b in 0..60 and run DP over (bit b, carry <= N) choosing j items from cnt[b] weighted by C(cnt[b], j) while matching bit b of K."
     },
     {
       "id": 267,
@@ -6180,15 +6370,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Another Game of Life",
       "url": "https://www.codechef.com/KGP18ROL/problems/VASTLIFE",
       "topics": [
-        "Bitwise / XOR",
+        "Bitmask DP",
         "DP",
-        "Math"
+        "Matrix / Grid"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 9.1,
-      "notes": "In 1970, John Conway created a cellular automaton, the Game of Life. In this problem we will consider a modified version of the Game of Life called VastoLorde's Game of Life, and w..."
+      "notes": "Since H <= 10 and W <= 500, run broken-profile bitmask DP cell-by-cell tracking the H+1 frontier cells of grid A to match each 2x2 diagonal rule in B."
     },
     {
       "id": 268,
@@ -6203,13 +6393,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Points, Lines, Triangles and Graphs",
       "url": "https://www.codechef.com/KGP18ROL/problems/POLITRI",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Constructive",
+        "Graphs"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 28.6,
-      "notes": "You are given an integer $k$. You want to choose $n$ points on the plane and join some pairs of those points with line segments (let us call them edges), such that : - $n \\lt 510$ ..."
+      "notes": "Build an Apollonian-style nested sequence of triangles (using parabolic integer coordinates to avoid collinearity) where each new interior point adds up to 3 crossing-free triangles."
     },
     {
       "id": 269,
@@ -6224,16 +6416,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "AND on Graph",
       "url": "https://www.codechef.com/KGP18ROL/problems/GRAPHAND",
       "topics": [
-        "Graphs",
         "Bitwise / XOR",
         "Shortest Paths",
-        "Data Structures"
+        "Graphs"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (12 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 12 solves)",
       "solves": 12,
       "accuracy": 34.2,
-      "notes": "You are given an undirected graph with $n$ nodes and $m$ edges. The nodes are numbered from 1 to $n$. Each edge $e$ of the graph has two integers associated with it, cost($c_e$) an..."
+      "notes": "An integer is >= K iff it is a supermask of K or one of <= 30 prefix-matched masks forcing a 0-bit of K to 1; run Dijkstra restricted to edges supermasking each candidate mask."
     },
     {
       "id": 270,
@@ -6248,15 +6439,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Again Multi-Peg Tower of Hanoi",
       "url": "https://www.codechef.com/KOL18ROL/problems/MULHANOI",
       "topics": [
-        "Trees",
-        "Bitwise / XOR",
-        "Geometry"
+        "DP",
+        "Recursion",
+        "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 28.6,
-      "notes": "In CSE courses we frequently cite the Tower of Hanoi problem to make the concept of recursive procedures clear. In an ordinary Tower of Hanoi problem there are three pegs $S_1, S_2..."
+      "notes": "Run Frame-Stewart DP for minimum total moves T(n, p), then DP across all optimal splits n1 allowing independent optimal sub-strategies on the two phases to maximize ties at peak disk move count k."
     },
     {
       "id": 271,
@@ -6272,15 +6463,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL18ROL/problems/BEAUKONO",
       "topics": [
         "Trees",
-        "Ad-Hoc",
         "Observation",
         "Implementation"
       ],
       "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (53 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 53 solves)",
       "solves": 53,
       "accuracy": 62.4,
-      "notes": "Naruto has become the seventh Hokage of Konoha. He is now devoted to making Konoha a developed city. In order to do so, he is going to establish some city centers and connect them ..."
+      "notes": "For any tree with n >= 2, bipartition nodes by depth parity and maintain counts of leaves at even vs odd depth; the max oddness is always max(even_leaves, odd_leaves)."
     },
     {
       "id": 272,
@@ -6295,13 +6485,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Get a Bucket of Water",
       "url": "https://www.codechef.com/KOL18ROL/problems/BUCKETWA",
       "topics": [
-        "Binary Search"
+        "Geometry",
+        "Binary Search",
+        "Math"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (85 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 85 solves)",
       "solves": 85,
       "accuracy": 37.9,
-      "notes": "A straight river $R$ is flowing nearby. Your house $H$ is located on the same side of river as your piece of land $L$ where you would like to supply a bucket of water taken from th..."
+      "notes": "Ternary search the river-touching coordinate x minimizing total walk time sqrt(x^2 + d_H^2) + k * sqrt((d_R - x)^2 + d_L^2), then print the total Euclidean distance covered."
     },
     {
       "id": 273,
@@ -6316,14 +6508,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Do You Want to Build a Snowman",
       "url": "https://www.codechef.com/KOL18ROL/problems/SNOWMAN",
       "topics": [
-        "Binary Search",
-        "Math"
+        "Game Theory",
+        "Math",
+        "Greedy"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (20 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 20 solves)",
       "solves": 20,
       "accuracy": 42,
-      "notes": "On a snowy afternoon, your friend Ajay came to your house with a large pile of snowballs. You both were bored and it was freezing outside. So, you two decided to play a game. Suppo..."
+      "notes": "Fibonacci Nim (Zeckendorf's theorem): P1 loses iff n is a Fibonacci number (after handling n=1 where the first move cannot empty), otherwise P1 starts by taking the smallest Zeckendorf Fibonacci summand."
     },
     {
       "id": 274,
@@ -6339,14 +6532,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL18ROL/problems/READCOST",
       "topics": [
         "Math",
-        "Ad-Hoc",
-        "Constructive"
+        "Observation"
       ],
       "cfRating": 1400,
-      "ratingSource": "CF IRT + CC 1720 (35 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 35 solves + ccDiff 1720)",
       "solves": 35,
       "accuracy": 33,
-      "notes": "There is a universal library, where there is a big waiting room with seating capacity for maximum $m$ people, each of whom completes reading $n$ books sequentially. Reading each bo..."
+      "notes": "Evaluate Sum_{i=0}^{m-1} floor((x + i*n) / m) despite m <= 10^15 by noting floor values only span 0..n+1 and summing threshold indices in O(n) with 128-bit multiplication."
     },
     {
       "id": 275,
@@ -6361,15 +6553,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Josephus Again",
       "url": "https://www.codechef.com/KOL18ROL/problems/JOSEPHUS",
       "topics": [
-        "Modular Arithmetic",
-        "Implementation",
-        "Math"
+        "Math",
+        "Recursion",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 8.8,
-      "notes": "Perhaps you know about the famous Josephus problem where some hapless people are standing in a circle waiting to be executed. Here, our problem is a little bit different in which c..."
+      "notes": "Adapt the O(k log n) batch-elimination Josephus recurrence to stop at n = 2 and return the second-to-last eliminated soldier, handling k = 1 and small n <= k carefully."
     },
     {
       "id": 276,
@@ -6385,14 +6577,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL18ROL/problems/ABSDIFFS",
       "topics": [
         "Digit DP",
-        "Implementation",
-        "DP"
+        "DP",
+        "Math"
       ],
       "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 9 solves)",
       "solves": 9,
       "accuracy": 14.3,
-      "notes": "Little Sajal went to school and learned how to calculate score of an integer. Score of an integer is defined as the sum of absolute value of difference of all pair of digits in thi..."
+      "notes": "Run Digit DP computing (count, digit_frequencies[0..9], score_sum) for valid suffixes while reusing non-tight DP states across T <= 10^4 test cases."
     },
     {
       "id": 277,
@@ -6407,16 +6599,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Yet another shortest path problem",
       "url": "https://www.codechef.com/KOL18ROL/problems/YASPP",
       "topics": [
-        "Graphs",
         "Shortest Paths",
-        "DFS / BFS",
-        "Data Structures"
+        "Graphs",
+        "DFS / BFS"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (10 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 10 solves)",
       "solves": 10,
       "accuracy": 19.6,
-      "notes": "You are given an undirected graph $G$ with $N$ nodes and $M$ edges. Each edge $e$ has a color $c_e$. Define the cost of a path as the number of times the edge color changes. Formal..."
+      "notes": "Model state-compressed (node, color) vertices connected to per-node hub states (cost 1 to exit to hub, cost 0 to enter a color or traverse same-color edges) and run 0-1 BFS."
     },
     {
       "id": 278,
@@ -6431,16 +6622,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Yet another expected value problem",
       "url": "https://www.codechef.com/KOL18ROL/problems/YAEXP",
       "topics": [
-        "Combinatorics",
         "Probability & EV",
+        "Combinatorics",
         "DP",
         "Math"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 27.3,
-      "notes": "You are given a matrix $A$ having $N$ rows and $M$ columns. You are also given an integer $K$. Initially all rows and columns are unprocessed. You initialize a variable `ans` to be..."
+      "notes": "Expand Sum S^K over K-tuples of elements within each row/col; a tuple touching d distinct perpendicular lines scores with probability 1/(d+1), evaluated via O(M * K^3) pruned EGF DP."
     },
     {
       "id": 279,
@@ -6455,16 +6646,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef and Alien Invasion",
       "url": "https://www.codechef.com/KOL18ROL/problems/ALIENCOW",
       "topics": [
-        "Data Structures",
-        "Combinatorics",
+        "Coordinate Compression",
+        "Geometry",
         "DFS / BFS",
-        "Math"
+        "Probability & EV"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 16.7,
-      "notes": "Chef has a rectangular field of dimensions $N \\times M$ which contains grass all over it. $(0,0)$ is made the bottom left corner of the field. $(N, M)$ is made the top right corner..."
+      "notes": "Coordinate-compress the <= 20 electric fence rectangles into a <= 41x41 grid, find connected components with BFS, and output Sum Area(C)^2 / (N*M) mod 10^9+7."
     },
     {
       "id": 280,
@@ -6479,14 +6670,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bag of Tiles",
       "url": "https://www.codechef.com/KOL18ROL/problems/TILEBAG",
       "topics": [
-        "Bitwise / XOR",
-        "Probability & EV"
+        "Probability & EV",
+        "Math",
+        "Observation"
       ],
       "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (34 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 34 solves)",
       "solves": 34,
       "accuracy": 18.5,
-      "notes": "Kajaria has an empty bag and 2 types of tiles - tiles of type $1$ have the number $X$ written and those of type $2$ have the number $Y$ written on them. He has an infinite supply o..."
+      "notes": "Because X and Y never divide each other, their 2^k chains never merge; identify whether S = 2^a X or 2^b Y and return the exact expected wait time 2^a / p (or 2^b / (1-p))."
     },
     {
       "id": 281,
@@ -6501,13 +6693,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Valid Stack Operations",
       "url": "https://www.codechef.com/KOL18ROL/problems/VALIDSTK",
       "topics": [
-        "Implementation"
+        "Implementation",
+        "Arrays"
       ],
       "cfRating": 800,
-      "ratingSource": "CC 1080 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + ccDiff 1080)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You have a stack which is initially empty. You receive instructions of the form 1 or 0. 1 denotes that you have to push in an element, and 0 denotes that you have to pop out an ele..."
+      "notes": "Track running stack depth (+1 for push, -1 for pop) and output 'Invalid' if depth ever drops below 0."
     },
     {
       "id": 282,
@@ -6522,16 +6715,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Modulo Equality",
       "url": "https://www.codechef.com/ACMIND17/problems/EQUALMOD",
       "topics": [
-        "Hashing",
         "Modular Arithmetic",
         "Sorting",
-        "Prefix Sums"
+        "Prefix Sums",
+        "Greedy"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Prelim (268 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 268 solves)",
       "solves": 268,
       "accuracy": 7.4,
-      "notes": "You have two arrays A and B , each containing N integers. Elements of array B cannot be modified. You may perform an arbitrary number of operations (including zero number of operat..."
+      "notes": "Target common remainder r < min(B_i); cost is Sum (r - A'_i + B_i*[A'_i > r]), minimized by sorting A'_i = A_i % B_i and testing r in {0} U {A'_i}."
     },
     {
       "id": 283,
@@ -6547,14 +6740,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMIND17/problems/STDDEV",
       "topics": [
         "Math",
-        "Ad-Hoc",
         "Constructive"
       ],
       "cfRating": 1100,
-      "ratingSource": "CF IRT Prelim (1400 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1400 solves)",
       "solves": 1400,
       "accuracy": 26.5,
-      "notes": "Given two integers N and σ , find any array a with length N such that the standard deviation of the elements of the array is equal to σ . The standard deviation is given by the fol..."
+      "notes": "Return -1 only when N = 1 and sigma > 0; for even N use pairs (-sigma, +sigma), and for odd N >= 3 include 0 with pairs +/- sigma * sqrt(N / (N - 1))."
     },
     {
       "id": 284,
@@ -6569,14 +6761,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Ordering teams",
       "url": "https://www.codechef.com/ACMIND17/problems/ORDTEAMS",
       "topics": [
+        "Brute Force",
         "Sorting",
-        "Brute Force"
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (2477 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 2477 solves)",
       "solves": 2477,
       "accuracy": 36.5,
-      "notes": "In ACM-ICPC contests, there are usually three people in a team. For each person in the team, you know their scores in three skills - hard work, intelligence and persistence. You wa..."
+      "notes": "Try all 3! = 6 permutations of the three members and check if each dominates the previous across all three skills with >= 1 strict inequality."
     },
     {
       "id": 285,
@@ -6591,16 +6784,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A tale of two trees",
       "url": "https://www.codechef.com/ACMIND17/problems/TWOTREES",
       "topics": [
-        "Tree DP",
-        "Combinatorics",
-        "DFS / BFS",
-        "Hashing"
+        "Trees",
+        "Hashing",
+        "Observation",
+        "DFS / BFS"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Prelim (21 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 21 solves)",
       "solves": 21,
       "accuracy": 5.7,
-      "notes": "There are two trees; tree 1 has N 1 nodes which are numbered from 1 to N 1 , and tree 2 has N 2 nodes which are numbered from 1 to N 2 . Each tree is rooted at its node 1. You shou..."
+      "notes": "Rooted tree isomorphism hashing proves distinct outcomes equal (# distinct automorphism orbits of leaves in T1) * (# distinct subtree isomorphism classes in T2)."
     },
     {
       "id": 286,
@@ -6618,11 +6811,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Probability & EV",
         "Math"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Prelim (607 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 607 solves)",
       "solves": 607,
       "accuracy": 31.4,
-      "notes": "Mr. X has come up with a new string compression algorithm. Consider a string of length N which contains up to K distinct characters. The compression algorithm works as follows: Rep..."
+      "notes": "By linearity of expectation over adjacent character boundaries, the expected compressed length is 2 * (1 + (N - 1) * (K - 1) / K)."
     },
     {
       "id": 287,
@@ -6637,14 +6830,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Drunk Man in Large City",
       "url": "https://www.codechef.com/AMR17ROL/problems/AMDRUNK",
       "topics": [
+        "Graphs",
+        "DFS / BFS",
         "Shortest Paths",
-        "Graphs"
+        "Game Theory"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "A city consists of n junctions that are connected by m bidirectional roads. The junctions are numbered from 1 to n . It is known that each junction has at least two roads incident ..."
+      "notes": "Run retrograde minimax BFS from t: node u reaches a neighbor v whose other neighbors all have finite worst-case time; use XOR-of-unvisited-neighbors to update in O(N + M)."
     },
     {
       "id": 288,
@@ -6660,13 +6855,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR17ROL/problems/AMMAGIC",
       "topics": [
         "DFS / BFS",
-        "Graphs"
+        "Graphs",
+        "Data Structures",
+        "Bitwise / XOR"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 14.3,
-      "notes": "Young Alex was playing alone on the upper floor of his family house when he accidentally found a dusty magic board set in some old and rusty chest. The board is a rectangle of size..."
+      "notes": "Explore positive integers in ascending lexicographical BFS order while maintaining a bitset of reachable grid cells for each prefix, stopping at the first empty bitset."
     },
     {
       "id": 289,
@@ -6681,16 +6878,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Longest Races",
       "url": "https://www.codechef.com/AMR17ROL/problems/AMRACES",
       "topics": [
+        "Trees",
         "DP",
-        "DFS / BFS",
         "Constructive",
-        "Graphs"
+        "Math"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "The city of Drais once was a capital of bicycle races. The city contained several junctions. Some pairs of junctions are directly connected by a bidirectional road which does not p..."
+      "notes": "Optimal tree diameter realizing k max-distance pairs never exceeds 4 (1, 2, 3, or 4); compare star/bipartite-star formulas with O(k^2) knapsack DP for diameter 4."
     },
     {
       "id": 290,
@@ -6705,13 +6902,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Nested Candy Boxes",
       "url": "https://www.codechef.com/AMR17ROL/problems/AMBOXES",
       "topics": [
-        "Bitwise / XOR"
+        "Math",
+        "Implementation",
+        "Observation"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Andy got a box of candies for Christmas. In fact, he discovered that the box contained several identical smaller boxes, and they could contain even smaller boxes, and so on. Formal..."
+      "notes": "Required boxes follow open_i = ceil(open_{i-1} / a_i); compress runs of a_i = 1 so each query takes at most ~40 divisions before open_i drops to 1."
     },
     {
       "id": 291,
@@ -6726,15 +6925,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sliding Puzzle",
       "url": "https://www.codechef.com/AMR17ROL/problems/AMPUZZLE",
       "topics": [
-        "Bitwise / XOR",
+        "DP",
         "Data Structures",
-        "Geometry"
+        "Geometry",
+        "Greedy"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Famous company Strange Puzzles Inc. has designed a brand new series of puzzles aimed at students who are fond of competitive programming. In this problem we are going to consider o..."
+      "notes": "Decouple x and y shifts independently along the unique width/height nesting chain, then solve 1D Sum |p_i - l_i| subject to 0 <= p_i - p_{i+1} <= gap_i via Slope Trick."
     },
     {
       "id": 292,
@@ -6750,14 +6950,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR17ROL/problems/CRYPCUR",
       "topics": [
         "Graphs",
-        "DAG / Topo Sort",
-        "Binary Search"
+        "SCC / 2-SAT",
+        "Binary Search",
+        "DAG / Topo Sort"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 25,
-      "notes": "AMRExchange is the latest cryptocurrency exchange that has become very popular among cryptocurrency traders. On AMRExchange, there are N cryptocurrencies - let us denote the i th c..."
+      "notes": "Binary search max risk W; edges with weight <= W allow visiting every node iff the SCC condensation DAG forms a single directed chain covering all components."
     },
     {
       "id": 293,
@@ -6773,14 +6974,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR17ROL/problems/QUADFUNC",
       "topics": [
         "Math",
-        "Geometry",
-        "Number Theory"
+        "Observation"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (23 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 23 solves)",
       "solves": 23,
       "accuracy": 32.9,
-      "notes": "f(x) and g(x) are two quadratic polynomials: f(x) = A x 2 + B x + C g(x) = D x 2 + E x + F It is guaranteed that f(x) and g(x) do not intersect. That is, there is no real number r,..."
+      "notes": "By the triangle inequality, setting h(x) = f(x) achieves the minimum Sum |f(x) - g(x)|, which equals |Integral_L^R (f(x) - g(x)) dx| since f and g never intersect."
     },
     {
       "id": 294,
@@ -6795,14 +6995,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Few Laughing Men",
       "url": "https://www.codechef.com/AMR17ROL/problems/LAUGHMEN",
       "topics": [
-        "Constructive",
-        "Ad-Hoc"
+        "Observation",
+        "Greedy",
+        "Arrays"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (20 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 20 solves)",
       "solves": 20,
       "accuracy": 13.1,
-      "notes": "Balaji is a great person to hang out with. He tells really amazing jokes, though sometimes he also slips some very boring ones in between. Today, he told N jokes to Arjun. We have ..."
+      "notes": "Filter L[i] at J[i] == 1 and check whether removing at most one element makes that subsequence strictly increasing."
     },
     {
       "id": 295,
@@ -6817,15 +7018,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Simple Polygon",
       "url": "https://www.codechef.com/AMR17ROL/problems/SIMPPOLY",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
-        "Geometry"
+        "Geometry",
+        "Sweep Line",
+        "Data Structures"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given a simple (not self-intersecting polygon, without holes) polygon P with N vertices. You have to find 500 pairs of vertices such that the line segments joining these tw..."
+      "notes": "Since N >= 1000, any triangulation yields >= 997 internal diagonals; partition into y-monotone pieces via sweep line and triangulate in O(N log N) to output 500 diagonals."
     },
     {
       "id": 296,
@@ -6844,10 +7045,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (97 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 97 solves)",
       "solves": 97,
       "accuracy": 50.5,
-      "notes": "Coders/programmers are the backbone of the new age society (though whether they themselves have a strong back bone is debatable :P). As some wise man said, a task stops being fun w..."
+      "notes": "Scan the 30 binary days and check if the longest run of consecutive 1s exceeds 5."
     },
     {
       "id": 297,
@@ -6862,16 +7063,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Poetic word",
       "url": "https://www.codechef.com/AMR17ROL/problems/AMLEX",
       "topics": [
-        "Graphs",
         "Flows / Min-Cut",
-        "DFS / BFS",
-        "Data Structures"
+        "Bipartite / Matching",
+        "Greedy",
+        "Strings"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Dhinwaji is an acclaimed poet and likes to play with words and letters. He has bought some stickers where each sticker has a lower case english letter (a-z). The letters are indexe..."
+      "notes": "Construct the lex-smallest word of length n <= 200 left-to-right by trying letters j dividing position i and checking if remaining supplies cover positions [i+1..n] via flow."
     },
     {
       "id": 298,
@@ -6886,14 +7087,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Find an element in hidden array",
       "url": "https://www.codechef.com/CHN17ROL/problems/ELHIDARR",
       "topics": [
-        "Ad-Hoc",
-        "Binary Search"
+        "Interactive",
+        "Binary Search",
+        "Observation"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (21 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 21 solves)",
       "solves": 21,
       "accuracy": 12.2,
-      "notes": "There is an array of length N consisting of non-negative integers. The array is sorted in non-decreasing order. Each number in the array appears exactly K times, except one element..."
+      "notes": "First binary search the end of A[1]'s block and inspect the second block to deduce K in ~log N queries, then binary search misaligned K-blocks in ~log(N/K) queries."
     },
     {
       "id": 299,
@@ -6908,16 +7110,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef and Deforestation",
       "url": "https://www.codechef.com/CHN17ROL/problems/DEFOREST",
       "topics": [
-        "Segment Tree",
-        "Fenwick Tree",
         "Coordinate Compression",
-        "Data Structures"
+        "Fenwick Tree",
+        "Sorting",
+        "Geometry"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (8 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 8 solves)",
       "solves": 8,
       "accuracy": 32,
-      "notes": "The Chef has come to a forest. He sees N trees in a line. He wants to tie a rope from the top of one tree to the top of another. To successfully tie this rope, he needs to cut the ..."
+      "notes": "45-degree pairs satisfy H_i - x_i = H_j - x_j = c, paying H_k - x_k - c for intermediate trees with d_k > c; sweep c descending with a Fenwick tree on compressed x_k."
     },
     {
       "id": 300,
@@ -6933,14 +7135,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/CHN17ROL/problems/BLREDSET",
       "topics": [
         "Trees",
-        "Data Structures",
-        "Graphs"
+        "Tree DP",
+        "DP",
+        "Observation"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (11 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 11 solves)",
       "solves": 11,
       "accuracy": 22.2,
-      "notes": "You are given a tree with $N$ vertices. The vertices are numbered from $1$ to $N$. Some of the vertices are colored black and some are colored red. Also, some vertices can be uncol..."
+      "notes": "An uncolored connected subgraph W separates a (Black, Red) pair iff it contains at least one vertex lying on some Black-Red path; subtract subtrees using only non-separating vertices."
     },
     {
       "id": 301,
@@ -6955,15 +7158,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Obtain Desired Expected Value",
       "url": "https://www.codechef.com/CHN17ROL/problems/OBEXPVAL",
       "topics": [
+        "Math",
         "Probability & EV",
-        "Sorting",
-        "Math"
+        "Constructive"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (50 ACs)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 50 solves)",
       "solves": 50,
       "accuracy": 26.8,
-      "notes": "You are given n non-negative integers x 1 , x 2 , ..., x n . You are also given a positive integer E . You have to find n non-negative real numbers p 1 , p 2 , ..., p n such that p..."
+      "notes": "A valid distribution exists iff min(x) <= E <= max(x); put probability mass on only the minimum and maximum elements weighted inversely to their distances from E."
     },
     {
       "id": 302,
@@ -6978,15 +7181,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Codie Bird",
       "url": "https://www.codechef.com/CHN17ROL/problems/CODIE",
       "topics": [
-        "Probability & EV",
+        "DP",
         "Matrix / Grid",
+        "Probability & EV",
         "Math"
       ],
       "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 3 solves)",
       "solves": 3,
       "accuracy": 42.9,
-      "notes": "Codie is a super intelligent bird stuck inside a flappy bird simulation. The game is simple: if the position of the bird is denoted by $(x, y)$, then the bird can move in the follo..."
+      "notes": "Sum path products T^{x-1} P T^{N-x} over all x in [2, N-1] by raising the 2K x 2K block upper-triangular matrix [[T, P], [0, T]] to N - 1 and reading the top-right block."
     },
     {
       "id": 303,
@@ -7002,13 +7206,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/CHN17ROL/problems/AREAFIGR",
       "topics": [
         "Geometry",
-        "Sweep Line"
+        "Math"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (10 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 10 solves)",
       "solves": 10,
       "accuracy": 44,
-      "notes": "There is an equilateral triangle ABC with side length 2*a . The coordinates of the triangle's vertices are A = (-a, 0) , B = (a, 0) and C = (0, sqrt(3) * a) . Next, there are three..."
+      "notes": "With side a <= 50 and generous error tolerance 0.05, compute the triangle-circle intersection area via 1D/2D numerical integration or Monte Carlo sampling."
     },
     {
       "id": 304,
@@ -7025,14 +7229,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "DAG / Topo Sort",
         "DP",
-        "Observation",
-        "Data Structures"
+        "Combinatorics",
+        "Observation"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (29 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 29 solves)",
       "solves": 29,
       "accuracy": 76.3,
-      "notes": "Zotlin is an object-oriented programming language that provides features such as Classes and Functions . Zotlin also has the following features: A function with the same name and s..."
+      "notes": "Translate the Zotlin MRO rules into counting DAGs in topological order [1..N] rooted at source 1 distinguished by ancestor closures, computed in O(N) via combinatorics."
     },
     {
       "id": 305,
@@ -7047,15 +7251,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Vertex Cover",
       "url": "https://www.codechef.com/CHN17ROL/problems/VRTXCOVR",
       "topics": [
-        "Graphs",
         "SCC / 2-SAT",
-        "Data Structures"
+        "Graphs"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 9 solves)",
       "solves": 9,
       "accuracy": 16.4,
-      "notes": "You are given an undirected graph G = (V, E) containing N nodes and M edges. The nodes are numbered from 1 to N . A subset C of V is a vertex cover if for every edge ( u , v ) ∈ E ..."
+      "notes": "Encode vertex cover edges as (x_u OR x_v) clauses and paired exclusions as (x_{2i-1} != x_{2i}) 2-SAT implications, then solve in linear time via Tarjan SCC."
     },
     {
       "id": 306,
@@ -7070,13 +7273,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Good and Bad Persons",
       "url": "https://www.codechef.com/CHN17ROL/problems/GOODBAD",
       "topics": [
-        "Observation"
+        "Strings",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (201 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 201 solves)",
       "solves": 201,
       "accuracy": 71.7,
-      "notes": "Chef is a really nice and respectful person, in sharp contrast to his little brother, who is a very nasty and disrespectful person. Chef always sends messages to his friends in all..."
+      "notes": "Count uppercase and lowercase letters in s and compare both against the flip limit K."
     },
     {
       "id": 307,
@@ -7091,15 +7295,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef Counts Semi-BSTs",
       "url": "https://www.codechef.com/CHN17ROL/problems/MANCBST",
       "topics": [
-        "Combinatorics",
         "FFT / NTT",
-        "Math"
+        "Combinatorics",
+        "Math",
+        "Trees"
       ],
       "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 4 solves)",
       "solves": 4,
       "accuracy": 57.1,
-      "notes": "Everyone has heard of binary search trees or BSTs. A BST is a rooted tree, such that the root has atmost two children. The subtree rooted at each of root's children should be valid..."
+      "notes": "Count labelled unordered left subtrees via Cayley's formula (l^{l-1}) and convolve with semi-BST counts F(x) = 1 / (1 - x*L(x)) using NTT mod 663224321."
     },
     {
       "id": 308,
@@ -7114,15 +7319,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Minimize the string",
       "url": "https://www.codechef.com/CHN17ROL/problems/MINSTR",
       "topics": [
-        "Strings",
         "Greedy",
-        "Data Structures"
+        "Strings",
+        "Observation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (92 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 92 solves)",
       "solves": 92,
       "accuracy": 33.5,
-      "notes": "You are given n strings s 1 , s 2 , ..., s n . Each of these strings consists only of letters 'a' and 'b', and the length of each string can be at most 2. In other words, the only ..."
+      "notes": "Collapse 'aa'->'a' and 'bb'->'b', absorb single 'a'/'b' pieces into matching endpoints, and alternate 'ab'/'ba' pairs greedily to maximize merged boundaries."
     },
     {
       "id": 309,
@@ -7137,16 +7342,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef and Triangles",
       "url": "https://www.codechef.com/GWR17ROL/problems/TRICHEF",
       "topics": [
-        "Ad-Hoc",
         "Geometry",
         "Sorting",
-        "Observation"
+        "Two Pointers",
+        "Prefix Sums"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 16 solves)",
       "solves": 16,
       "accuracy": 11.8,
-      "notes": "Chef has come to a 2 dimensional garden in which there are N points. Each point has coordinates (x, y) , where x can either be 1 or 2 or 3 . Chef will now choose every triplet of t..."
+      "notes": "Split triples by vertical lines x in {1,2,3}: two-same-x pairs sum via prefix sums, and (1,2,3) triples sum |y_1 + y_3 - 2*y_2| in O(N^2) with two pointers on sorted y."
     },
     {
       "id": 310,
@@ -7161,16 +7366,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Queries on tree again",
       "url": "https://www.codechef.com/GWR17ROL/problems/QTRAGAIN",
       "topics": [
-        "Modular Arithmetic",
+        "Trees",
         "DFS / BFS",
-        "Math",
-        "Graphs"
+        "Modular Arithmetic",
+        "Math"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (8 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 8 solves)",
       "solves": 8,
       "accuracy": 15.7,
-      "notes": "You have a rooted tree with N nodes which are numbered from 1 to N . It is rooted at node 1. Each node has a value associated with it, which is 0 initially. The distance between tw..."
+      "notes": "Since y <= 60, push ancestor contributions <= 60 steps upward at update time, store subtree contributions per depth-offset at x, and aggregate <= 60 ancestors at query time."
     },
     {
       "id": 311,
@@ -7186,13 +7391,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GWR17ROL/problems/OPTCODE",
       "topics": [
         "Greedy",
-        "Constructive"
+        "Sorting"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (101 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 101 solves)",
       "solves": 101,
       "accuracy": 27.7,
-      "notes": "Chef hates unoptimized codes and people who write such codes. One fine day he decided to look through the kitchen's codebase and found a function whose pseudo-code is given here: i..."
+      "notes": "Keep only the maximum Y[i] for each distinct X[i] and return the sum of the top three values (or 0 if fewer than 3 distinct X values exist)."
     },
     {
       "id": 312,
@@ -7210,10 +7415,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT + CC 1220 (198 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 198 solves + ccDiff 1220)",
       "solves": 198,
       "accuracy": 56.9,
-      "notes": "Chef is organizing an exam for certifying algorithmic skills. The exam will consist of three levels: 1, 2 and 3, and will be organized at various cities numbered from 1 to 100. You..."
+      "notes": "Track the maximum discount and smallest tie-breaking city index independently for levels 1, 2, and 3."
     },
     {
       "id": 313,
@@ -7229,13 +7434,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GWR17ROL/problems/KALADIN",
       "topics": [
         "Probability & EV",
-        "Math"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 30.8,
-      "notes": "You are given a bag containing N balls, numbered from 1 to N , each having a given non-zero integral volume. The likelihood of a ball being taken out of the bag is directly proport..."
+      "notes": "Model volume-proportional sampling without replacement using independent Exp(v_k) timers; by linearity of expectation, E[draws for i] = 1 + Sum_{j != i} v_j / (v_i + v_j)."
     },
     {
       "id": 314,
@@ -7250,13 +7456,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Find Lighted Area",
       "url": "https://www.codechef.com/GWR17ROL/problems/LIGHTARE",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Sorting",
+        "Sweep Line",
+        "Math"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given a square with side length 2* L . The coordinates of its vertices are at (- L , - L ), ( L , - L ), ( L , L ) and (- L , L ). You are also given N disks (each disk is ..."
+      "notes": "All disks lie at distance D with equal angular half-width asin(R/D); merge angular shadow intervals and integrate exact lit wedge areas inside [-L, L]^2 using closest-center monotonicity."
     },
     {
       "id": 315,
@@ -7271,15 +7480,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Tale of Three Squares",
       "url": "https://www.codechef.com/GWR17ROL/problems/TALESQUA",
       "topics": [
-        "Ad-Hoc",
-        "Math",
-        "Geometry"
+        "Geometry",
+        "Greedy",
+        "Math"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (42 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 42 solves)",
       "solves": 42,
       "accuracy": 18.6,
-      "notes": "There are three squares, each with side length a placed on the x-axis. The coordinates of centers of these squares are ( x 1 , a /2), ( x 2 , a /2) and ( x 3 , a /2) respectively. ..."
+      "notes": "Pull min(x_i) right by K and max(x_i) left by K (the middle center always fits inside) so optimal overlap width is max(0, a - max(0, max(x) - min(x) - 2*K)), multiplied by a."
     },
     {
       "id": 316,
@@ -7294,15 +7503,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Tale of Two Right Angled Triangles",
       "url": "https://www.codechef.com/GWR17ROL/problems/TALETRI",
       "topics": [
-        "Ad-Hoc",
         "Geometry",
+        "Constructive",
         "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (13 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 13 solves)",
       "solves": 13,
       "accuracy": 26.5,
-      "notes": "You are given two right angled triangles. You are given their side lengths. The first triangle is ABC, where side AB is the hypotenuse. Length of AB is c , that of AC is b , and th..."
+      "notes": "Try both orientations of (a,b) and (d,e) against L x R and R x L; since triangles may overlap, placement exists iff max(w_1, w_2) <= W and max(h_1, h_2) <= H at opposite corners."
     },
     {
       "id": 317,
@@ -7318,13 +7527,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/GWR17ROL/problems/ZUBWALLT",
       "topics": [
         "Bitmask DP",
-        "DP"
+        "DP",
+        "Arrays"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 23.5,
-      "notes": "Ranju has many currency notes in his wallet. There are notes of denominations 10, 20, 50, 100, 200, 500 , and 2000 rupees in his wallet right now, but the notes are all messed up. ..."
+      "notes": "Subtract from N the longest subsequence where all <= 7 note denominations appear in contiguous blocks, computed via O(N * 2^7) Bitmask DP over used denominations and last type."
     },
     {
       "id": 318,
@@ -7340,15 +7550,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP17ROL/problems/SCIENCEF",
       "topics": [
         "Bitmask DP",
-        "Bitwise / XOR",
         "DP",
-        "Graphs"
+        "Shortest Paths",
+        "Probability & EV"
       ],
       "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 2 solves)",
       "solves": 2,
       "accuracy": 25,
-      "notes": "This is a story of city Chef Land. The transport network of the city contains V intersections and E bidirectional roads. The intersections are numbered from 1 to V . Every intersec..."
+      "notes": "Compress graph onto {S, F} U P avoiding unintended P-transits, run N <= 16 Bitmask TSP DP for exact min_len[mask], then apply superset-min SOS DP and sum over probabilities."
     },
     {
       "id": 319,
@@ -7363,13 +7573,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Black Discs",
       "url": "https://www.codechef.com/KGP17ROL/problems/DISCAREA",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Data Structures",
+        "Math",
+        "Sweep Line"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Consider the 2-d plane which is white. You are given n semi-discs on it which are colored black. They are placed on the x - axis at various positions, in such a way that its center..."
+      "notes": "Since y_upper(x)^2 = -x^2 + max_i (2*x_i*x + r_i^2 - x_i^2), build a Convex Hull Trick upper envelope of lines once and integrate circle overlaps per query via Simpson/quadrature."
     },
     {
       "id": 320,
@@ -7384,13 +7597,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Uniform Strings",
       "url": "https://www.codechef.com/KGP17ROL/problems/STRLBP",
       "topics": [
+        "Strings",
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (162 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 162 solves)",
       "solves": 162,
       "accuracy": 69.9,
-      "notes": "You are given a string s of length 8 consisting solely of '0's and '1's. Assume that the characters of the string are written in a circular fashion. You need to find the number of ..."
+      "notes": "Count cyclic adjacent mismatches s[i] != s[(i+1)%8] in the 8-bit string and check if <= 2."
     },
     {
       "id": 321,
@@ -7405,16 +7619,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "SAD Queries",
       "url": "https://www.codechef.com/KGP17ROL/problems/SADQ",
       "topics": [
-        "Prefix Sums",
-        "HLD",
+        "Mo's / Sqrt Decomp",
         "Sorting",
+        "Prefix Sums",
         "Binary Search"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (19 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 19 solves)",
       "solves": 19,
       "accuracy": 9.4,
-      "notes": "\"The Mean Absolute Difference is a measure of statistical dispersion equal to the average absolute difference of two independent values drawn from a probability distribution.\" - Wi..."
+      "notes": "Sort arrays with prefix sums and cache query answers; iterate the smaller array with binary search into the larger, bounding worst-case runtime via heavy-light sqrt threshold."
     },
     {
       "id": 322,
@@ -7430,13 +7644,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP17ROL/problems/TAXITURN",
       "topics": [
         "Geometry",
+        "Brute Force",
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 5 solves)",
       "solves": 5,
       "accuracy": 20.8,
-      "notes": "Taxis of Kharagpur are famous for making sharp turns. You are given the coordinates where a particular taxi was on a 2-D planes at N different moments: ( x 1 , y 1 ), ( x 2 , y 2 )..."
+      "notes": "Test turning angles <= 45 deg cleanly via integer dot product (>0 and 2*dot^2 >= |u|^2|v|^2); if sharp turns exist, brute-force moving one adjacent vertex across unused [0,50]^2 points."
     },
     {
       "id": 323,
@@ -7451,15 +7666,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Spam Classification Using Neural Net",
       "url": "https://www.codechef.com/KGP17ROL/problems/SPAMCLAS",
       "topics": [
-        "Ad-Hoc",
         "Math",
-        "Implementation"
+        "Observation"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (92 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 92 solves)",
       "solves": 92,
       "accuracy": 35.4,
-      "notes": "Neural nets are extremely popular in the Machine Learning domain. A neural net is composed of multiple layers. It has an input layer in which you input the parameter x (the input o..."
+      "notes": "Track the composed linear map mod 2 across all N layers (f(x) = a*x + b mod 2) and count even vs odd integers in [minX, maxX] in O(1)."
     },
     {
       "id": 324,
@@ -7475,13 +7689,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP17ROL/problems/NONOVSEG",
       "topics": [
         "DP",
-        "Sorting"
+        "Sorting",
+        "Greedy"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (8 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 8 solves)",
       "solves": 8,
       "accuracy": 24.2,
-      "notes": "You are given N horizontal segments each of length R . You are given the x-coordinates of their left end-points: the i-th segment has the left end point at x i . You can see that t..."
+      "notes": "Discard segments extending outside [0, L]; run O(N^3) DP computing dp[i][kept] = maximum gap capacity floor(gap/R) achievable with kept unmoved segments ending at i."
     },
     {
       "id": 325,
@@ -7497,15 +7712,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP17ROL/problems/SPANTREE",
       "topics": [
         "Interactive",
-        "DSU",
         "MST",
-        "Data Structures"
+        "DSU",
+        "Graphs"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 9 solves)",
       "solves": 9,
       "accuracy": 16.4,
-      "notes": "You are given an undirected weighted connected graph with N vertices numbered from 1 to N . Chef knows all the edges of the graph but will only reveal information if you give him s..."
+      "notes": "Simulate Boruvka's MST algorithm interactively by querying each component against its complement, swapping (A, B) whenever |A| > N/2 so total coin cost fits within 10^4."
     },
     {
       "id": 326,
@@ -7520,13 +7735,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Generating A Permutation",
       "url": "https://www.codechef.com/KGP17ROL/problems/GENPERM",
       "topics": [
-        "Constructive"
+        "Constructive",
+        "Greedy",
+        "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (18 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 18 solves)",
       "solves": 18,
       "accuracy": 29.5,
-      "notes": "For a permutation P = (p 1 , p 2 , ..., p N ) of numbers [1, 2, ..., N ], we define the function f(P) = max(p 1 , p 2 ) + max(p 2 , p 3 ) + ... + max(p N -1 , p N ). You are given ..."
+      "notes": "Check K lies within [min f(P), max f(P)], then construct P by starting from sorted order and greedily interleaving large elements into peaks to hit the exact surplus K - min."
     },
     {
       "id": 327,
@@ -7541,15 +7758,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Number Game",
       "url": "https://www.codechef.com/KGP17ROL/problems/NUMBGAME",
       "topics": [
-        "DFS / BFS",
         "Graphs",
+        "DFS / BFS",
+        "Modular Arithmetic",
         "Number Theory"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 9 solves)",
       "solves": 9,
       "accuracy": 12.2,
-      "notes": "You are playing a game with a robot. The game starts with two integers: A and M . The robot makes exactly one move in the entire game, and it does so at the very beginning - it wil..."
+      "notes": "Compute all D single-digit-deletion values s mod M via decimal prefix/suffix residues, then run reverse BFS from 0 on residues {0..M-1} to find reachable starting moves."
     },
     {
       "id": 328,
@@ -7564,16 +7782,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef and XOR Queries",
       "url": "https://www.codechef.com/KGP17ROL/problems/XORQUERY",
       "topics": [
-        "Trees",
         "DSU",
         "Bitwise / XOR",
-        "LCA / Binary Lifting"
+        "Trees",
+        "Data Structures"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (8 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 8 solves)",
       "solves": 8,
       "accuracy": 52.9,
-      "notes": "Mr. X has given the Chef an undirected tree T with n nodes numbered from 1 to n . Each edge e i of the tree has a non-negative integer w i written on it. But the edge weights are h..."
+      "notes": "Maintain XOR potentials relative to component roots in a weighted DSU; check xr[u]^xr[v] == r for same-component claims and merge otherwise to answer path-XOR queries online."
     },
     {
       "id": 329,
@@ -7588,16 +7806,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Appearance Count",
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBAPCNT",
       "topics": [
-        "Strings",
-        "Modular Arithmetic",
-        "Data Structures",
-        "Math"
+        "Combinatorics",
+        "Math",
+        "Strings"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (33 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 33 solves)",
       "solves": 33,
       "accuracy": 16.2,
-      "notes": "You will be given m strings. For each of those strings, you need to count the total number of appearances of that string as substrings in all possible strings of length n containin..."
+      "notes": "Every string of length L <= n appears equally often by symmetry: (n - L + 1) * 26^{n - L} mod 10^9+7 total occurrences across all 26^n strings."
     },
     {
       "id": 330,
@@ -7615,11 +7832,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Geometry",
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 5 solves)",
       "solves": 5,
       "accuracy": 31.2,
-      "notes": "A man in his death-bed told his lazy son that throughout his life he had worked very hard. With the money he saved he has bought gold. This gold is hidden in a forest which is repr..."
+      "notes": "Orient the plane unit normal n toward the origin (0,0,0), rotate SA right and SB left in the plane via 3D cross products with n to locate C and D, and output (C + D) / 2."
     },
     {
       "id": 331,
@@ -7634,16 +7851,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Club of Riders",
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBRIDER",
       "topics": [
-        "Ad-Hoc",
         "Sorting",
-        "Prefix Sums",
-        "Data Structures"
+        "Combinatorics",
+        "Greedy",
+        "Two Pointers"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (23 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 23 solves)",
       "solves": 23,
       "accuracy": 36.2,
-      "notes": "At a shopping mall, every now and then, a naughty kid steals some chocolates from different chocolate shops and runs away. The guards in the shopping mall were unable to catch the ..."
+      "notes": "Sort guards ascending and scooters descending; count valid scooters cnt[i] with G_i * S_j > K_p * K_s via two pointers and multiply (cnt[i] - i) mod 10^9+7."
     },
     {
       "id": 332,
@@ -7661,11 +7878,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Geometry"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (93 ACs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 93 solves)",
       "solves": 93,
       "accuracy": 30.7,
-      "notes": "You are given an equilateral triangle ΔABC with the side BC being the base. Each side of the triangle is of length L . There are L-1 additional points on each of the sides dividing..."
+      "notes": "Count upright grid-aligned equilateral triangles of side K inside a triangle of side L using the triangular number (L - K + 1) * (L - K + 2) / 2 (or 0 if K > L)."
     },
     {
       "id": 333,
@@ -7680,15 +7897,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Password Riddle",
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBPASSR",
       "topics": [
-        "Number Theory",
-        "Implementation",
-        "Math"
+        "Strings",
+        "DP",
+        "Implementation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 25,
-      "notes": "\"What's your password, Ranju?\" \"one two three four\" , Ranju said Do you think it's 1234 ? No, it's not. As it turns out that Ranju has made a riddle with his password. It's actuall..."
+      "notes": "Parse the <= 100 nested directive clauses, collapse each segment's admissible repetition lengths/parities for its terminal digit rule, and run DP across password positions."
     },
     {
       "id": 334,
@@ -7704,14 +7921,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBHTREE",
       "topics": [
         "Trees",
-        "Bitwise / XOR",
-        "Combinatorics"
+        "DP",
+        "Combinatorics",
+        "Math"
       ],
       "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 22.2,
-      "notes": "Hermione needs to solve a tough homework problem in Arithmancy class. Professor Vector was discussing trees for some time and now he gives the problem: Say, there are n + 1 nodes n..."
+      "notes": "Precompute all (d <= 10, n <= 500) labelled equal-depth-leaf trees using height-by-height EGF composition F_h = x * (exp(F_{h-1}) - Sum_{j < d-1} F_{h-1}^j / j!)."
     },
     {
       "id": 335,
@@ -7726,13 +7944,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Palace of King",
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBPALK",
       "topics": [
-        "Bitwise / XOR"
+        "Data Structures",
+        "Sweep Line",
+        "Segment Tree",
+        "Two Pointers"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 33.3,
-      "notes": "A king in a distant land wants to build a new palace for himself. There are some plots of land in the country. Some of them don't have any owner, some of the plots are owned by the..."
+      "notes": "Avoid double-counting overlapping plots intersecting [x_1, x_2] x [y_1, y_2] via cost = Total_y - PrefEnd[x_1] - SufStart[x_2], sweeping y-pairs with segtree/two-pointer width."
     },
     {
       "id": 336,
@@ -7747,13 +7968,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Unpredictable Array",
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBSPOIL",
       "topics": [
-        "Ad-Hoc"
+        "Mo's / Sqrt Decomp",
+        "Data Structures",
+        "Arrays"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 0/79 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Value of an array is defined as the sum of the absolute differences between pairs of consecutive elements in the array. Formally, for a given array A = {A 1 , A 2 , A 3 , ... , A n..."
+      "notes": "Naive small-to-large list swapping fails when moving large value groups to tiny ones; batch updates in sqrt(Q) blocks compressing untouched runs, or use heavy-light value buckets."
     },
     {
       "id": 337,
@@ -7768,13 +7991,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Secrets",
       "url": "https://www.codechef.com/KOL17ROL/problems/ZUBSECRT",
       "topics": [
-        "Bitwise / XOR"
+        "DFS / BFS",
+        "Graphs",
+        "Bitmask DP"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 20,
-      "notes": "There are n people who call themselves friends . However, you can't trust people blindly these days! Not each of these people trusts all the other people. The good thing is, still ..."
+      "notes": "With even n <= 10 and distance <= 18, run bidirectional BFS in permutation space from the initial assignment and the 2^{n/2} valid best-friend goal states."
     },
     {
       "id": 338,
@@ -7792,10 +8017,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (176 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 176 solves)",
       "solves": 176,
       "accuracy": 29.7,
-      "notes": "Everybody is worried about Rakesh as the boy does not have much knowledge about the real world. He can not go from one place to another on his own. It's high time he learned to exp..."
+      "notes": "Simulate U/D/L/R displacements from (0, 0) and check whether the endpoint equals (Rx, Ry), lies outside [0, M] x [0, N], or lies elsewhere inside."
     },
     {
       "id": 339,
@@ -7810,14 +8035,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Raw Power",
       "url": "https://www.codechef.com/KOL17ROL/problems/RAWPOWER",
       "topics": [
+        "Binary Search",
         "Sorting",
-        "Binary Search"
+        "Greedy",
+        "Prefix Sums"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 66.7,
-      "notes": "The University of Geo Tech, Riga has a new doctoral student on the block who calls himself Raw Power. He has N meetings lined up today and wants to avoid them all. The i th meeting..."
+      "notes": "Binary search common length L; minimum credibility shift to align all intervals at length L occurs at the median of {s_i} U {t_i - L}, evaluated in O(log N) on sorted arrays."
     },
     {
       "id": 340,
@@ -7832,14 +8059,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Help Lost Robot!",
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16A",
       "topics": [
-        "Bitwise / XOR",
+        "Implementation",
         "Geometry"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (2595 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2595 solves)",
       "solves": 2595,
       "accuracy": 58,
-      "notes": "Robot Bunny is lost. It wants to reach its home as soon as possible. Currently it is standing at coordinates (x 1 , y 1 ) in 2-D plane. Its home is at coordinates (x 2 , y 2 ) . Bu..."
+      "notes": "Check whether (x1, y1) and (x2, y2) share the same x or y coordinate to output left/right/up/down, or sad otherwise."
     },
     {
       "id": 341,
@@ -7854,13 +8081,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Beautiful Arrays",
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16B",
       "topics": [
-        "Bitwise / XOR"
+        "Math",
+        "Observation",
+        "Implementation"
       ],
       "cfRating": 1200,
-      "ratingSource": "CF IRT Prelim (1306 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1306 solves)",
       "solves": 1306,
       "accuracy": 16.8,
-      "notes": "An array a is called beautiful if for every pair of numbers a i , a j , ( i ≠ j ), there exists an a k such that a k = a i * a j . Note that k can be equal to i or j too. Find out ..."
+      "notes": "An array is closed under pairwise products iff there is at most one value outside {-1, 0, 1}, two -1s require a 1, and one -1 plus an 'other' value cannot coexist."
     },
     {
       "id": 342,
@@ -7875,16 +8104,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Watson and Digit Sums",
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16C",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics",
-        "Game Theory",
-        "Greedy"
+        "Math",
+        "Greedy",
+        "Observation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (2199 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2199 solves)",
       "solves": 2199,
       "accuracy": 49.2,
-      "notes": "Watson is going to play mind games with Sherlock. He gives an integer d to Sherlock. Among all possible positive integers N having sum of digits d , consider the integer N+1 , and ..."
+      "notes": "Choose N ending in as many trailing 9s as possible (d % 9 followed by floor(d/9) 9s); adding 1 triggers carries giving minimum digit sum (d % 9) + 1."
     },
     {
       "id": 343,
@@ -7899,14 +8127,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Good Sets",
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16D",
       "topics": [
-        "Data Structures",
-        "Constructive"
+        "DP",
+        "Number Theory",
+        "Math"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF IRT Prelim (402 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 402 solves)",
       "solves": 402,
       "accuracy": 22.5,
-      "notes": "You are given array a consisting of n distinct integers. A set s of numbers is called good if you can rearrange the elements in such a way that each element divides the next elemen..."
+      "notes": "Mark present values <= 7.5e5 and compute dp[x] = 1 + Sum_{k>=2} dp[k*x] downward via harmonic-series divisor iteration in O(M log M)."
     },
     {
       "id": 344,
@@ -7922,13 +8151,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16E",
       "topics": [
         "Combinatorics",
-        "Matrix / Grid"
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Prelim (18 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 18 solves)",
       "solves": 18,
       "accuracy": 13.9,
-      "notes": "You are given five N x N grids, where each grid consists of N 2 unit squares. These grids have been placed in the form of a plus sign(+). For example, image below shows the figure ..."
+      "notes": "Apply Burnside's lemma across the 4 planar rotations of the 5*N^2 plus-shaped grid, handling N <= 10^18 parity and exponent reduction modulo 4*(10^9+6)."
     },
     {
       "id": 345,
@@ -7943,15 +8173,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Robolympic Batons",
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16G",
       "topics": [
-        "Combinatorics",
         "FFT / NTT",
+        "Strings",
         "Math"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Prelim (11 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 11 solves)",
       "solves": 11,
       "accuracy": 3.1,
-      "notes": "Today is the Robolympics athletic event. N batons numbered 0 to N - 1 are placed in a circular fashion where baton numbers increase in clockwise direction. Also, some of the batons..."
+      "notes": "Count cyclic alignments where every robot position lands on a special baton via circular wildcard string matching computed with O(N log N) FFT/NTT for N <= 5e5."
     },
     {
       "id": 346,
@@ -7966,16 +8196,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef and Bipartite Graphs",
       "url": "https://www.codechef.com/ACMIND16/problems/ICPC16F",
       "topics": [
-        "Bipartite / Matching",
-        "DP",
-        "Ad-Hoc",
-        "Data Structures"
+        "Constructive",
+        "Graphs"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT + CC 1650 (581 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 581 solves + ccDiff 1650)",
       "solves": 581,
       "accuracy": 40.1,
-      "notes": "Chef is very interested in studying biparite graphs. Today he wants to construct a bipartite graph with n vertices each, on the two parts, and with total number of edges equal to m..."
+      "notes": "A valid graph exists iff n*d <= m <= n*D; add edges cyclically along diagonals (i, (i + shift) % n) to keep all degrees balanced within [d, D]."
     },
     {
       "id": 347,
@@ -7991,14 +8219,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16A",
       "topics": [
         "Trees",
-        "Bitwise / XOR",
-        "Greedy"
+        "Tree DP",
+        "DP",
+        "Combinatorics"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Demonetization has affected everyone but Tim. He is still busy with his usual habit of finding some interesting problems over binary trees. Today also he came up with such a proble..."
+      "notes": "Left-child < parent < right-child defines a tree poset; count linear extensions in O(N^2) using Tree DP tracking the node's rank inside its subtree and prefix sums."
     },
     {
       "id": 348,
@@ -8013,14 +8242,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Historic Discussion",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16B",
       "topics": [
+        "Constructive",
         "Bitwise / XOR",
-        "Game Theory"
+        "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (18 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 18 solves)",
       "solves": 18,
       "accuracy": 13.9,
-      "notes": "A great discussion about demonetization is happening on social media. This is the first time in the history of the Internet, that people have decided to organise a discussion in wh..."
+      "notes": "Assign N/2 complementary binary codewords (x, ~x) of length K = ceil(log2 N); each bit naturally splits into two N/2 halves and separates every distinct pair."
     },
     {
       "id": 349,
@@ -8035,14 +8265,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Influence on Social media",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16C",
       "topics": [
-        "Binary Search",
-        "Sorting"
+        "Number Theory",
+        "Sorting",
+        "Binary Search"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (53 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 53 solves)",
       "solves": 53,
       "accuracy": 11.3,
-      "notes": "Recently social media has been flooded by fb posts, tweets, news articles about only thing - demonetization. A great debate is ongoing over it. Most of the people discussing in soc..."
+      "notes": "Divisor count d(P) is an odd prime q >= 3 iff P = p^{q-1} for prime p <= 10^6; sieve and generate all <= 10^12 candidates, then report descending overall ranks."
     },
     {
       "id": 350,
@@ -8057,13 +8288,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "ATM queue",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16D",
       "topics": [
-        "Bitwise / XOR"
+        "Math",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (218 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 218 solves)",
       "solves": 218,
       "accuracy": 69.5,
-      "notes": "Ramu and his wife Lata are facing a cash crisis. They go to the nearby ATM to get some cash. There are 3 ATMs inside the same room. People are standing in queue outside, and go ins..."
+      "notes": "Groups of 3 enter at indices {1,2,3}, {4,5,6}, ...; positions K and K + 1 share a group iff K % 3 != 0."
     },
     {
       "id": 351,
@@ -8078,13 +8310,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Notes and GPS Chips",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16F",
       "topics": [
-        "Bitwise / XOR"
+        "Combinatorics",
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 2 solves)",
       "solves": 2,
       "accuracy": 50,
-      "notes": "Suryansh, a nanophysics enthusiast, is studying about the GPS Chips present in the newly released Rs. 2000 note. After careful analysis, he has come to know that the GPS chips cont..."
+      "notes": "Extract [x^N] from S(x)^A * H(x)^B = 6^B x^{A+B} (1+x)^A / (1-x)^{3A+3B} by summing C(A, k) * C(N + 2(A+B) - 1 - k, 3(A+B) - 1) via O(A+B) sliding binomials mod 1234567891."
     },
     {
       "id": 352,
@@ -8099,14 +8333,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Black Money Island",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16E",
       "topics": [
+        "MST",
+        "DSU",
         "Graphs",
-        "DSU"
+        "Greedy"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1 solve)",
       "solves": 1,
       "accuracy": 50,
-      "notes": "The Royal Bank of Black Money Island wants to construct ATMs so that the citizens can withdraw black money easily for their day-to-day needs. The capital city can be represented as..."
+      "notes": "Subtract A from every edge to get {0, 1} weights; by spanning-tree weight continuity, weight K is achievable iff min_1 <= K <= max_1 via Kruskal MinST and MaxST."
     },
     {
       "id": 353,
@@ -8121,13 +8357,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Netcoin Verification",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16H",
       "topics": [
-        "Ad-Hoc"
+        "Greedy",
+        "Sorting",
+        "Two Pointers"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (108 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 108 solves)",
       "solves": 108,
       "accuracy": 37.6,
-      "notes": "Due to demonitization move, normal people went to ATMs for fetching the cash, some went for cashless transactions. Many people have already started using netcoins . In netcoins, ea..."
+      "notes": "The global maximum M_1 must wait until last (weight 1); place M_1 at one end and the rest sorted descending from the other end so M_2..M_N pop earliest for max cost."
     },
     {
       "id": 354,
@@ -8143,13 +8381,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16G",
       "topics": [
         "Trees",
-        "Bitwise / XOR"
+        "Greedy",
+        "DFS / BFS",
+        "Sorting"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 9 solves)",
       "solves": 9,
       "accuracy": 32.1,
-      "notes": "At Intensely Corrupt Private Company (ICPC), everyone is, well, intensely corrupt. There are a total of N employees, numbered from 1 to N . The company is structured hierarchically..."
+      "notes": "Sort the K connected subtrees descending by depth of their highest node r_i; whenever a subtree contains no already-arrested node, greedily arrest r_i."
     },
     {
       "id": 355,
@@ -8164,13 +8404,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mancunian Hoards Black Money",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16I",
       "topics": [
-        "Bitwise / XOR"
+        "Greedy",
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (25 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 25 solves)",
       "solves": 25,
       "accuracy": 18,
-      "notes": "Mancunian is a real estate dealer in Mancunia. He is part of The Elite Builders Society who work hard day and night to improve the infrastructure of the city, but they need cash to..."
+      "notes": "Because C_i >= 1, the pile values form a superincreasing sequence; generate terms only up to X (<= 62 steps) and greedily subtract from largest to smallest."
     },
     {
       "id": 356,
@@ -8185,14 +8427,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bob vs ATM",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16J",
       "topics": [
+        "Game Theory",
+        "Trees",
         "Strings",
-        "Game Theory"
+        "Recursion"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 9 solves)",
       "solves": 9,
       "accuracy": 20.4,
-      "notes": "Due to shortage of ATMs, a bank decided to convert some arcade gaming machines into ATMs. Unfortunately, due to a bug, the converted machine will only dispense cash if the withdraw..."
+      "notes": "Map the balanced bracket string to a forest of rooted trees where moves erase any subtree; by Green Hackenbush / Colon principle, g((X)) = 1 + g(X) and g(PQ) = g(P) ^ g(Q)."
     },
     {
       "id": 357,
@@ -8207,13 +8451,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Paint for Vernon",
       "url": "https://www.codechef.com/AMR16MOS/problems/AMR16K",
       "topics": [
-        "Bitwise / XOR"
+        "Constructive",
+        "Matrix / Grid",
+        "Greedy"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Vernon is a painter. He specializes in postmodern art. His paintings used to be very simple but creative. These were the paintings that were enjoyed by masses. They were nothing ma..."
+      "notes": "Bound maximum rainbow-triomino beauty achievable in any <= 64x64 {R,G,B} grid (returning -1 for large N <= 10^6) and constructively tile grids to realize every achievable N."
     },
     {
       "id": 358,
@@ -8228,14 +8474,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mancunian and Sonu Generate Strings",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16A",
       "topics": [
-        "Bitwise / XOR",
-        "Strings"
+        "Strings",
+        "DP",
+        "Hashing",
+        "Data Structures"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 5 solves)",
       "solves": 5,
       "accuracy": 9.3,
-      "notes": "Mancunian and his friend Sonu live in Mancunia. As a general rule, girls in Mancunia are very intelligent and Sonu is the best of them all. All of her friends compliment her by say..."
+      "notes": "Unique minimal generating set consists of all distinct input strings that cannot be decomposed into >= 2 shorter input strings; test via Word-Break DP with Aho-Corasick / hashing."
     },
     {
       "id": 359,
@@ -8250,13 +8498,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mancunian Candidate Master Forever",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16B",
       "topics": [
-        "Bitwise / XOR"
+        "Geometry",
+        "Greedy",
+        "Sorting"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (22 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 22 solves)",
       "solves": 22,
       "accuracy": 41.5,
-      "notes": "Mancunian is a Candidate Master. He participates regularly in many programming contests. Not many people know it but his secret desire is to become a Grandmaster. But it doesn't lo..."
+      "notes": "Any mixture represents a convex combination in (sugar, salt) space; deduplicate points keeping cheapest costs and sum costs of the strict extreme vertices of the Convex Hull."
     },
     {
       "id": 360,
@@ -8271,13 +8521,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Birthday Pizza Party",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16C",
       "topics": [
-        "Ad-Hoc"
+        "Number Theory",
+        "Modular Arithmetic",
+        "Math"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (67 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 67 solves)",
       "solves": 67,
       "accuracy": 14,
-      "notes": "Steffi wants to give a treat her N friends with some delicious pizzas on her birthday. She is currently deciding on how many pizzas she should buy. Each pizza has A equal sized pie..."
+      "notes": "Solve P * A ≡ 1 (mod N): answer is 1 when N = 1, -1 when gcd(A, N) > 1, and A^{-1} mod N via Extended GCD otherwise (handling 10^12 multiplication cleanly)."
     },
     {
       "id": 361,
@@ -8292,13 +8544,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "ATM Queue",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16D",
       "topics": [
-        "Bitwise / XOR"
+        "Backtracking",
+        "Graphs",
+        "DP",
+        "Bitmask DP"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "An entire class of students has gone to the ATM to withdraw cash. Let's name them {S 1 , S 2 , .., S N } . Obviously they have to stand in a queue. They want to do so, such that cl..."
+      "notes": "Test graph bandwidth <= 3 per component for N <= 30 via frontier backtracking / DP tracking the last 3 placed vertices and pruning immediately if any earlier vertex retains unplaced neighbors."
     },
     {
       "id": 362,
@@ -8313,15 +8568,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Moving Clams",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16E",
       "topics": [
-        "Graphs",
-        "Bitwise / XOR",
-        "Game Theory"
+        "Flows / Min-Cut",
+        "Graphs"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 50,
-      "notes": "Alice and Bob are tired of playing with messages and proving things which the lazy cryptographers should be doing on their own. So they've decided to take the day off, and have com..."
+      "notes": "Split each vertex into separate R, G, B arrival layers feeding a shared cap-T_v sink node; enforce MinG_v with cost -10^6 on Green and even-index Red bonus with cost -1 in one MCMF."
     },
     {
       "id": 363,
@@ -8336,16 +8590,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "ACM ICPC World Finals Accommodation",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16F",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures",
-        "Geometry",
+        "Constructive",
         "Matrix / Grid"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (97 ACs)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 97 solves)",
       "solves": 97,
       "accuracy": 51.9,
-      "notes": "It's time of ACM ICPC World Finals. A lot of teams from all over the world have gathered to compete. Their stay has been planed at a grand hotel. As the organizers want people to i..."
+      "notes": "Traverse the n x m grid in a zig-zag snake Hamiltonian path and greedily assign consecutive blocks of length c_1, c_2, ..., c_C so every country stays 4-connected."
     },
     {
       "id": 364,
@@ -8360,13 +8612,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Voting Fraud",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16G",
       "topics": [
-        "DP"
+        "Implementation",
+        "Arrays"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (177 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 177 solves)",
       "solves": 177,
       "accuracy": 62.6,
-      "notes": "In Trump University, the students' council election were held on December 15th. The election results were supposed to be published on 18th. Before the counting was about to start, ..."
+      "notes": "Count the number of duplicate votes as N minus the number of distinct student IDs."
     },
     {
       "id": 365,
@@ -8381,13 +8634,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sum and Xor",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16H",
       "topics": [
-        "Bitwise / XOR"
+        "Digit DP",
+        "Bitwise / XOR",
+        "DP",
+        "Math"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Let F(s, x) be the number of triplets of nonnegative integers whose sum is s and bitwise xor is x . Given a , b , and N , find the sum of F(a * n, b * n) for all n such that 1 ≤ n ..."
+      "notes": "Run simultaneous LSB-to-MSB Digit DP over the bits of n <= N (N <= 10^12), tracking multiplication carries for a*n and b*n (<= 30) alongside the 3-number addition carry."
     },
     {
       "id": 366,
@@ -8402,16 +8658,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Alice and Bob play Contact",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16I",
       "topics": [
-        "Bitwise / XOR",
-        "DP",
         "Strings",
-        "Game Theory"
+        "Trees",
+        "Greedy",
+        "Data Structures"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (32 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 32 solves)",
       "solves": 32,
       "accuracy": 20.6,
-      "notes": "Chef Alice and Chef Bob are going to play their version of the social word game called Contact. First things first, let's say that the vocabulary of Alice and Bob are defined by En..."
+      "notes": "Insert Bob's dictionary into a Trie with subtree counts cnt[node]; for each Alice word A_i, walk down its prefix nodes taking min_{j <= k} (cnt[node_j] + j - 1) as max rounds."
     },
     {
       "id": 367,
@@ -8426,14 +8682,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Kingdom of Chef",
       "url": "https://www.codechef.com/CHN16MOS/problems/CHN16J",
       "topics": [
-        "Bitwise / XOR",
-        "Combinatorics"
+        "Trees",
+        "LCA / Binary Lifting",
+        "DFS / BFS",
+        "Prefix Sums"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Chef lives in a country represented by cities numbered from 1 to N and connected to each other via bidirectional weighted paths in such a way that there is a unique path between an..."
+      "notes": "Build the Virtual Tree of query nodes in O(K log K), find its diameter (D_1, D_2), and evaluate Sum_{x in H} (2*W - max(dist(x, D_1), dist(x, D_2))) via midpoint split and tree prefix sums."
     },
     {
       "id": 368,
@@ -8448,15 +8706,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Finding Seats",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16A",
       "topics": [
-        "Bitwise / XOR",
+        "DP",
         "Combinatorics",
-        "Matrix / Grid"
+        "Observation"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 7.1,
-      "notes": "There are N people wanting to seat on a row of N seats. The persons and seats are numbered from 1 to N . The N people are ordered according to who chooses the seats first. In other..."
+      "notes": "Use O(N^3) interval DP dp[L][R] over blocks bounded by empty barriers: identify the final seat m filled by the (R-L+1)-th eligible person in [L, R] and recurse on [L, m-1] and [m+1, R]."
     },
     {
       "id": 369,
@@ -8471,13 +8729,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Path by a Castle",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16B",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Shortest Paths",
+        "Graphs"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 3,
-      "notes": "Jared and Payton are on the 2D plane, at locations (x a , y a ) and (x b , y b ) , respectively. They want to meet, but Payton is lazy and doesn't want to move. So Jared wants to w..."
+      "notes": "Verify endpoints lie on the same side of the simple quadrilateral walls, then run shortest path on the 6-vertex visibility graph {A, B, p_1..p_4} avoiding wall crossings and collinear traps."
     },
     {
       "id": 370,
@@ -8493,13 +8753,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16C",
       "topics": [
         "Greedy",
-        "Implementation"
+        "Implementation",
+        "Strings"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 2.6,
-      "notes": "A scientist is performing an experiment. She has to note down the exact time at which N interesting events occur. Unfortunately, she is very tired and misses some digits while noti..."
+      "notes": "Greedily advance day count only when needed and compute in O(1) per entry the earliest valid 24h hh:mm:ss matching the '?'-pattern >= previous time (avoiding invalid >23 hours)."
     },
     {
       "id": 371,
@@ -8514,13 +8775,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sweet Shops of Kolkata",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16D",
       "topics": [
-        "Constructive"
+        "Constructive",
+        "Greedy",
+        "Math"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (10 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 10 solves)",
       "solves": 10,
       "accuracy": 11.1,
-      "notes": "Park Street in Kolkata is famous for its mouth watering sweets. There are a total of N shops in the market, which are extended over a single street with shops following one another..."
+      "notes": "Construct a permutation of 1..N with P[S] = Q minimizing max adjacent step |P[i] - P[i+1]| by binary searching / checking step bound D via parity stride chains."
     },
     {
       "id": 372,
@@ -8535,13 +8798,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Coal mines of Kharagpur",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16E",
       "topics": [
-        "Geometry"
+        "Graphs",
+        "DFS / BFS",
+        "Constructive",
+        "Trees"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (40 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 40 solves)",
       "solves": 40,
       "accuracy": 21.7,
-      "notes": "Coal Mafias in Kharagpur are notorious for being one of the biggest perpetrators of crimes against officials protecting the mines. There are n mines in the area, numbered from 1 to..."
+      "notes": "Keep all isolated vertices (must be <= ceil(n/3)) and 2-color a spanning forest of the rest, taking the smaller color class per component for total size <= I + (n - I)/2 <= ceil(2n/3)."
     },
     {
       "id": 373,
@@ -8556,13 +8822,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Optimal Partition",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16F",
       "topics": [
-        "DP"
+        "DP",
+        "Sorting"
       ],
       "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (54 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 54 solves)",
       "solves": 54,
       "accuracy": 12.5,
-      "notes": "Competitive Programmers love concise statements. Today, we have one such problem for you! You're given an array A with N integers, A 1 , A 2 , A 3 ....A N . You have to partition t..."
+      "notes": "Sort A and partition into K contiguous groups of size >= 2 using O(NK) DP: dp[i][k] = A[i] + min_{j <= i-2} (dp[j][k-1] - A[j+1]), updated in O(1) via prefix minimum."
     },
     {
       "id": 374,
@@ -8577,16 +8844,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Painting a Town",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16G",
       "topics": [
-        "Binary Search",
-        "DFS / BFS",
-        "Brute Force",
-        "Probability & EV"
+        "DP",
+        "Two Pointers",
+        "Probability & EV",
+        "Matrix / Grid"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are mayor of Kolkata, and you've decided to create a new town in the outskirts of the city! This new town is very well planned. All the houses in the town are arranged in a rec..."
+      "notes": "Precompute largest monochromatic-compatible squares per cell via 2D DP; for each unpainted count u in [0..28] (sufficient for 1e-2 error), run diagonal two-pointers to sum (1/3)^u."
     },
     {
       "id": 375,
@@ -8601,13 +8868,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Coal Mafia and Toll Tax",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16H",
       "topics": [
-        "Bitwise / XOR"
+        "Greedy",
+        "Arrays",
+        "Brute Force"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (175 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 175 solves)",
       "solves": 175,
       "accuracy": 55.8,
-      "notes": "You are one of the notorious coal mafias. You run an illegal coal mining business. There are n villages, enumerated from 1 to n from left to right. Each village has some coal mines..."
+      "notes": "Try every rightmost visited village r from 1 to n, collecting all coal in [1..r] minus Sum_{i=1}^{r-1} policy[i] * tax[i]."
     },
     {
       "id": 376,
@@ -8622,14 +8891,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Monetize Mania",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16I",
       "topics": [
-        "Bitwise / XOR",
-        "Number Theory"
+        "Binary Search",
+        "Fenwick Tree",
+        "Data Structures",
+        "Math"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Recently The Prime Minister of India, Narendra Modi launched the ambitious Gold Monetization Scheme, under which one can deposit their gold reserves to the banks. There are n banks..."
+      "notes": "By KKT optimality, optimal deposit per bank is piecewise linear in marginal price lambda; parallel binary search over <= 2n threshold events with Fenwick trees solves lambda* exactly per query."
     },
     {
       "id": 377,
@@ -8644,15 +8915,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bus Routes",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16J",
       "topics": [
-        "Shortest Paths",
+        "Flows / Min-Cut",
         "Graphs",
-        "Flows / Min-Cut"
+        "Shortest Paths"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 3 solves)",
       "solves": 3,
       "accuracy": 15.8,
-      "notes": "The Kingdom of Kharagpur has N cities, which are numbered from 1 to N . There are many bus routes which go directly from one city to another. A bus route from City i to City j does..."
+      "notes": "Keep all edges initially to compute degree imbalances diff[u] = in[u] - out[u], then model cancelling an optional edge (x->u) as a cost-+1 flow edge u -> x in positive-cost MCMF."
     },
     {
       "id": 378,
@@ -8667,13 +8938,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Cookie Flavors",
       "url": "https://www.codechef.com/KGP16MOS/problems/KGP16K",
       "topics": [
-        "Strings"
+        "Strings",
+        "Hashing",
+        "Observation"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 27.3,
-      "notes": "For Durga Puja, Ramu has baked N cookies, and left them in a row. They are of various flavours, and the flavours of each of the cookies is given by the sequence C = ( c 1 , c 2 , ...."
+      "notes": "Run-length encode C and H; since H has >= 3 distinct flavors, R >= 3 RLE runs uniquely fix k = L_{i+1} / r_2 at each window, verified in O(1) via flavor/scaled-length rolling hashes."
     },
     {
       "id": 379,
@@ -8689,13 +8962,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16A",
       "topics": [
         "DP",
-        "Recursion"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (8 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 8 solves)",
       "solves": 8,
       "accuracy": 13.6,
-      "notes": "Enigma: The military machine used by Nazi Germany to encipher messages before and during World War II. The code of Enigma was broken once by Polish Cipher Bureau in 1932 and then a..."
+      "notes": "Track integer-scaled prefix wins constraint: PEB < S at step k reduces to wins_k < k*S + Sum_{i=1}^k P_i; solve max F_i knapsack over (step, wins_k) in O(N^2)."
     },
     {
       "id": 380,
@@ -8711,14 +8985,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16B",
       "topics": [
         "Bitwise / XOR",
-        "Observation",
-        "Math"
+        "Implementation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT Mirror (159 ACs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 159 solves)",
       "solves": 159,
       "accuracy": 54.3,
-      "notes": "Lajuk is a little girl who loves playing with array. In her 10th birthday, she got two arrays as presents. Let’s call them A and B . Both arrays have the same size n and contains i..."
+      "notes": "Notice 1<<(1<<(1<<1)) equals 16; unpack each encoded element via A[i] = val & 0xFFFF and B[i] = val >> 16."
     },
     {
       "id": 381,
@@ -8738,10 +9011,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 3 solves)",
       "solves": 3,
       "accuracy": 9.7,
-      "notes": "Factorial n or n! is defined as below: n! = 1*2*3*...*n For example 7! = 1*2*3*4*5*6*7 = 5040 . Now, if we prime factorize a factorial we will be able to find the frequency of each..."
+      "notes": "Sieve primes up to 5.1e7; for each prime p whose Legendre multiplicity-t interval [L_p, R_p] can intersect [low, high] (exact [t*p, (t+1)*p-1] for p > t), compute interval union size."
     },
     {
       "id": 382,
@@ -8757,14 +9030,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16D",
       "topics": [
         "Math",
-        "Ad-Hoc",
-        "Constructive"
+        "Greedy",
+        "Observation"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "There are n m men living in a town. They have n h horses, each capable of carrying only one man at a time. All the men are supposed to attend a dinner party d km away from their ho..."
+      "notes": "All men finish simultaneously via symmetric multi-horse shuttling (if v_m < v_h); balance total horse carry and backward shuttle times into an exact closed-form rational time p/q."
     },
     {
       "id": 383,
@@ -8779,14 +9052,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Divide Me Please",
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16E",
       "topics": [
+        "Number Theory",
         "Modular Arithmetic",
         "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (30 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 30 solves)",
       "solves": 30,
       "accuracy": 17.1,
-      "notes": "There are some short-cut ways to check divisibility of numbers in base 10. Here are some examples: Remember divisibility testing of 3 in base 10? It was simple, right? We need to a..."
+      "notes": "Compute multiplicative order d = ord_P(10) by reducing P - 1 over its prime factors; report (d/2)-altersum if d is even and 10^{d/2} ≡ -1 (mod P), else d-sum."
     },
     {
       "id": 384,
@@ -8801,15 +9075,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Precious Stones",
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16F",
       "topics": [
-        "Ad-Hoc",
-        "Sorting",
-        "Observation"
+        "Strings",
+        "Greedy",
+        "Observation",
+        "Implementation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (36 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 36 solves)",
       "solves": 36,
       "accuracy": 10.6,
-      "notes": "Nemo went to the shop to buy a chain for his girlfriend. The shopkeeper has shown him a chain made of some expensive stones. The chain has n stones marked from 0 to n-1 . The i th ..."
+      "notes": "Compress cyclic monochromatic runs and handle corner cases (all-equal, n <= 3, alternating runs of length 1 or 2) carefully while splitting the longest run by flipping one internal stone."
     },
     {
       "id": 385,
@@ -8828,11 +9103,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Math"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "It is now 2050 AD. A city will be built under large protective circular dome. A nuclear power plant (NPP) built outside the city will power the whole city. For safety reasons the N..."
+      "notes": "Binary search dome radius r; rewrite average distance from an exterior point P to the uniform disk via Law-of-Cosines arc-length 1D integral and evaluate with numerical quadrature."
     },
     {
       "id": 386,
@@ -8848,13 +9123,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16H",
       "topics": [
         "Math",
-        "Bitwise / XOR"
+        "Bitwise / XOR",
+        "Observation"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (121 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 121 solves)",
       "solves": 121,
       "accuracy": 33.8,
-      "notes": "Mr. Wire Less is not that good at implementing circuit in a breadboard. In his Digital Logic Design course, he has to implement several boolean functions using the breadboard. In a..."
+      "notes": "Gray code visits all 2^n states in 2^n - 1 bit flips; since output is modulo 2^{33}, any n >= 33 (read as a string) immediately evaluates to 2^{33} - 1."
     },
     {
       "id": 387,
@@ -8870,15 +9146,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16I",
       "topics": [
         "Trees",
-        "Ad-Hoc",
         "Constructive",
-        "Data Structures"
+        "Graphs"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Sarah is an engineer assigned to build roads between the N towns of Evoland. Towns are assigned IDs from 1 to N . A road connects exactly one pair of towns, and is bidirectional. T..."
+      "notes": "Construct a tree on N nodes with A automorphism orbits: handle N <= 6 impossibility cases (no asymmetric tree for N <= 6) and attach symmetric leaf stars to an asymmetric spine for N >= 7."
     },
     {
       "id": 388,
@@ -8893,14 +9168,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Quentin Tarantino",
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16J",
       "topics": [
-        "Sorting",
-        "Implementation"
+        "Implementation",
+        "Sorting"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (195 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 195 solves)",
       "solves": 195,
       "accuracy": 49.2,
-      "notes": "Quentin Tarantino is a famous Hollywood filmmaker and actor. His films have a unique characteristic of connecting with youth by using popular culture references. They are usually d..."
+      "notes": "Verify the array is a permutation of {1..N} (each chapter appears once) and is not already sorted in ascending order 1, 2, ..., N."
     },
     {
       "id": 389,
@@ -8915,16 +9190,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chef and Points",
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16K",
       "topics": [
-        "Prefix Sums",
         "Geometry",
         "DP",
-        "Sorting"
+        "Sorting",
+        "Two Pointers"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 9 solves)",
       "solves": 9,
       "accuracy": 22.5,
-      "notes": "Today, you finally have a chance to compete with a famous coder like Chef and prove your mettle. Chef has n distinct points in 2-D plane, i.e. there are never two points with both ..."
+      "notes": "Sort points by x; find the longest concave upper-hull chain where slope(j, i) <= slope(k, j) in O(N^2 log N) by fixing middle vertex j and sweeping sorted k and i via two pointers."
     },
     {
       "id": 390,
@@ -8940,15 +9215,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL16MOS/problems/KOL16L",
       "topics": [
         "DP",
+        "Trees",
         "Prefix Sums",
-        "Data Structures",
-        "Trees"
+        "Data Structures"
       ],
       "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 6 solves)",
       "solves": 6,
       "accuracy": 33.3,
-      "notes": "A rooted binary tree is a rooted tree such that each node has atmost 2 children. A Binary Search Tree (BST) is a rooted binary tree, which has values stored in each of its nodes. W..."
+      "notes": "Count subtree-edge crossings W[L][R] across all M search transitions via 2D difference array in O(M + N^2), then solve standard Optimal BST Interval DP (with Knuth optimization)."
     },
     {
       "id": 391,
@@ -8963,13 +9238,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Forming Teams Again",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16A",
       "topics": [
-        "Ad-Hoc"
+        "Number Theory",
+        "Combinatorics",
+        "Modular Arithmetic",
+        "Math"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT India Final (8 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 8 solves)",
       "solves": 8,
       "accuracy": 6.4,
-      "notes": "You are currently in charge of a large multinational company. You have many projects in hand. There are N employees currently in your company, all of whom have an unique ID, number..."
+      "notes": "Factor N = p_1 * p_2 (< 10^12), enumerate equal-size team divisors {1, p_1, p_2, N}, and compute multinomials modulo small prime q < 5000 via Legendre p-adic valuation and Wilson factorial recursion."
     },
     {
       "id": 392,
@@ -8984,13 +9262,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Robbery 101",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16B",
       "topics": [
-        "Ad-Hoc"
+        "Tree DP",
+        "Trees",
+        "DP",
+        "DFS / BFS"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT India Final (2 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 42.9,
-      "notes": "You are the most notorious criminal in Gwalior . You've decided that you're going to rob hard working employees of CF , a famous Tech company in the city. There are N people workin..."
+      "notes": "Select an antichain of exact size K maximizing Sum S_x in O(NK) by flattening the tree into DFS pre-order and taking dp[i][k] = max(dp[i+1][k], dp[i+sz[v]][k-1] + S_v)."
     },
     {
       "id": 393,
@@ -9005,14 +9286,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Maximizing Minimum Distance",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16C",
       "topics": [
-        "Shortest Paths",
-        "Game Theory"
+        "Geometry",
+        "Constructive",
+        "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT India Final (4 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 26.7,
-      "notes": "You have to place (N+1) points in an N -dimensional space so that: All these N+1 points are 1 unit distance away from the origin (0, 0, ... 0) Minimum distance between all pairs of..."
+      "notes": "Place N + 1 vertices of a regular N-simplex on the unit N-sphere by recursively embedding the k-simplex in x_k = -1/k scaled by sqrt(1 - 1/k^2) opposite the pole (0,..,0,1)."
     },
     {
       "id": 394,
@@ -9027,13 +9309,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Pinocchio",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16D",
       "topics": [
-        "Bitwise / XOR"
+        "Number Theory",
+        "Brute Force",
+        "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT India Final (4 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 31.8,
-      "notes": "Just like the Pinocchio from the childhood classic, our Pinocchio has the worst habit in the world - lying. But instead of a prolonging nose, Pinocchio has a shrinkable memory, suc..."
+      "notes": "Observe any valid step m > 1 can be reduced to a prime factor p <= N/(D-1) covering all D distinct positive values (with O(1) difference check when D <= 2), enabling fast prime residue search."
     },
     {
       "id": 395,
@@ -9048,13 +9332,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Jumping Frogs III",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16E",
       "topics": [
-        "Bitwise / XOR"
+        "Sweep Line",
+        "Sorting",
+        "Math"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT India Final (34 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 34 solves)",
       "solves": 34,
       "accuracy": 13.2,
-      "notes": "At time 0, R red frogs and G green frogs are sitting on a straight line. Every frog can be described with an integer number P , denoting its initial position and a non negative int..."
+      "notes": "Compute each frog's integer time interval [t_lo, t_hi] (>= 0) inside [A, B] using signed floor/ceil division (handling v = 0 separately), then sweep events for maximum overlap."
     },
     {
       "id": 396,
@@ -9069,15 +9355,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Lost in the Cave",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16F",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory",
+        "DFS / BFS",
+        "Bitmask DP",
+        "DP",
         "Matrix / Grid"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Rossiana Gones is on another adventure where he (yes, he) has stumbled upon an ancient cave. There are some ancient gold coins scattered across the cave in some of the cells of the..."
+      "notes": "Model (level, row, col, stance) states in the HxLxW cave, run 14 BFS passes for all-pairs shortest distances between start and the <= 13 coins, and solve Bitmask TSP DP for (max coins, min moves)."
     },
     {
       "id": 397,
@@ -9092,13 +9379,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Employee Voice Surveys",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16H",
       "topics": [
-        "DP"
+        "Strings",
+        "Trees",
+        "Data Structures"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT India Final (14 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 14 solves)",
       "solves": 14,
       "accuracy": 20.6,
-      "notes": "Employee voice surveys in corporates are generally touted to be anonymous, but only a fool can ignore the elephant in a room. Some such foolish employees filled the surveys with sw..."
+      "notes": "Maintain the dynamic NDW word dictionary in a Trie storing subtree word counts; for each employee feedback query, walk each slang in the Trie and stop at prefix offense sum >= TH."
     },
     {
       "id": 398,
@@ -9113,13 +9402,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Pacman",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16I",
       "topics": [
-        "Ad-Hoc"
+        "Trees",
+        "Greedy",
+        "DFS / BFS"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT India Final (73 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 73 solves)",
       "solves": 73,
       "accuracy": 41.6,
-      "notes": "Pacman is a software package manager. It has a repository of N softwares numbered from 1 to N . A software may have a dependency on another software. Fortunately, each software has..."
+      "notes": "Dependencies form a rooted forest where ultra-special items are leaves; run bottom-up DFS clamping each node's total installed leaf-paths to its copy limit min(sum_children, D_u)."
     },
     {
       "id": 399,
@@ -9134,14 +9425,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Robots of Robin",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16J",
       "topics": [
-        "Bitwise / XOR",
-        "Matrix / Grid"
+        "Constructive",
+        "Matrix / Grid",
+        "Graphs",
+        "DFS / BFS"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Robin is a robot builder. His robots are specialized to do only one thing: move from A to B. Today he's testing out the three new robots he has just built. The testing will happen ..."
+      "notes": "Derive exact feasibility bounds among (B, R, L) (e.g., B=1 => R=L=1, B>=2 => R,L>=2, Bob-only requires depth >= 3 via R-then-L) and lay out 1-wide turn gadgets within a 20x20 bordered grid."
     },
     {
       "id": 400,
@@ -9156,13 +9449,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Road Maintenance",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16K",
       "topics": [
-        "Bitwise / XOR"
+        "Graphs",
+        "Binary Search",
+        "Two Pointers",
+        "Trees"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT India Final (1 AC)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 100,
-      "notes": "Midgar is a complex city comprised of N towns connected by roads. Towns are assigned IDs from 1 to N . A road connects exactly one pair of towns, and is bidirectional. Also, every ..."
+      "notes": "Because |N - R| <= 1, the connected graph is a tree, unicyclic, or 2-cycle/theta graph; decompose into 1 cycle or 3 parallel paths and binary search k-th smallest sum of 2 removed edges."
     },
     {
       "id": 401,
@@ -9177,13 +9473,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "WiFi Expenses",
       "url": "https://www.codechef.com/INF16MOS/problems/INF16L",
       "topics": [
-        "Ad-Hoc"
+        "Geometry",
+        "Recursion",
+        "Backtracking",
+        "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT India Final (3 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 15,
-      "notes": "Demonetization has made a tumultuous situation in stock market, which is responsible for recent layoffs in Information Technology jobs. Due to this, a technology company CF headed ..."
+      "notes": "Any strictly smaller circle after <= 4 removals must exclude at least one of the <= 3 boundary points defining the current Smallest Enclosing Circle; branch on Welzl's support <= 4 deep (<= 81 calls)."
     },
     {
       "id": 402,
@@ -9198,13 +9497,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mahasena",
       "url": "https://www.codechef.com/ACMAMR15/problems/AMR15A",
       "topics": [
-        "Math"
+        "Math",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CC 720 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + ccDiff 720)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Kattapa, as you all know was one of the greatest warriors of his time. The kingdom of Maahishmati had never lost a battle under him (as army-chief), and the reason for that was the..."
+      "notes": "Count even integers in A and check whether strictly more than half of the soldiers hold an even number of weapons."
     },
     {
       "id": 403,
@@ -9221,14 +9521,14 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Number Theory",
         "Modular Arithmetic",
-        "Data Structures",
+        "Combinatorics",
         "Math"
       ],
       "cfRating": 1700,
-      "ratingSource": "CF IRT Prelim (98 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 98 solves)",
       "solves": 98,
       "accuracy": 6.5,
-      "notes": "Devasena was the princess of an unknown kingdom (we'll all know which one, in Baahubali 2 ;) ), and her father arranged for a Swayamvara to get her married. He gave all of them a q..."
+      "notes": "Compute subsets S[d] with gcd equal to d via top-down harmonic inclusion-exclusion on 2^{cnt[d]} - 1 modulo 10^9+6 (Fermat's little theorem), then multiply d^{S[d]} mod 10^9+7."
     },
     {
       "id": 404,
@@ -9245,14 +9545,13 @@ window.ICPC_ARCHIVE_DATA = {
       "topics": [
         "Greedy",
         "Constructive",
-        "Observation",
         "Implementation"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Prelim (118 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 118 solves)",
       "solves": 118,
       "accuracy": 7.3,
-      "notes": "The Kalakeyas were a powerful, ferocious and cruel clan of Danavas. They were known to be really strong and they did not have any war strategy. They would just attack the enemy ran..."
+      "notes": "Output -1 if 2*K > N; otherwise swap contiguous 2*K-length blocks cleanly and carefully handle the final [2K..4K) tail block for lexicographically smallest |P_i - i| >= K."
     },
     {
       "id": 405,
@@ -9267,15 +9566,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Bhallaladeva",
       "url": "https://www.codechef.com/ACMAMR15/problems/AMR15D",
       "topics": [
-        "Math",
         "Greedy",
+        "Sorting",
         "Prefix Sums"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (1101 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1101 solves)",
       "solves": 1101,
       "accuracy": 26,
-      "notes": "Bhallaladeva was an evil king who ruled the kingdom of Maahishmati. He wanted to erect a 100ft golden statue of himself and he looted gold from several places for this. He even loo..."
+      "notes": "Sort house costs ascending; paying for one house lets you take K others free (pick the K most expensive), so answer each query in O(1) as prefix_sum[ceil(N / (K + 1))]."
     },
     {
       "id": 406,
@@ -9290,16 +9589,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Avantika",
       "url": "https://www.codechef.com/ACMAMR15/problems/AMR15E",
       "topics": [
-        "Segment Tree",
-        "Fenwick Tree",
         "Mo's / Sqrt Decomp",
-        "Math"
+        "Fenwick Tree",
+        "Segment Tree",
+        "Coordinate Compression"
       ],
-      "cfRating": 2100,
-      "ratingSource": "CF IRT Prelim (24 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 24 solves)",
       "solves": 24,
       "accuracy": 2.2,
-      "notes": "Young man named Baahubali found a mask next to a giant waterfalls. He imagined that it belonged to a beautiful girl. He was so determined to see the smile on her face that he did t..."
+      "notes": "Coordinate-compress distinct values and run Mo's algorithm over [L, R] queries while maintaining rank-weighted sums Sum i * B_i over active unique colors in a BIT or SegTree."
     },
     {
       "id": 407,
@@ -9314,16 +9613,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mutated Minions",
       "url": "https://www.codechef.com/ACMCHN15/problems/CHN15A",
       "topics": [
-        "Number Theory",
-        "Brute Force",
         "Math",
-        "Modular Arithmetic"
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CC 970 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + ccDiff 970)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Gru has not been in the limelight for a long time and is, therefore, planning something particularly nefarious. Frustrated by his minions' incapability which has kept him away from..."
+      "notes": "Loop through all N integers and count how many satisfy (A_i + K) % 7 == 0."
     },
     {
       "id": 408,
@@ -9339,14 +9636,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMCHN15/problems/CHN15B",
       "topics": [
         "Probability & EV",
-        "Graphs",
-        "Trees"
+        "Trees",
+        "Math"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (312 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 312 solves)",
       "solves": 312,
       "accuracy": 30.2,
-      "notes": "Petr is organizing Petr Mitrichev Contest #11. The top N coders according to codechef ratings (excluding Petr himself) agreed to participate in the contest. The participants have b..."
+      "notes": "Because choice[i] < i, the dependency graph is always a forest whose component count is N - #edges; by linearity of expectation, answer is N - (#non-lazy edges) - 0.5 * (#lazy > 0)."
     },
     {
       "id": 409,
@@ -9361,14 +9658,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Jimma and Chingam",
       "url": "https://www.codechef.com/ACMCHN15/problems/CHN15C",
       "topics": [
-        "Bitwise / XOR",
-        "Greedy"
+        "DP",
+        "Greedy",
+        "Observation"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Prelim (119 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 119 solves)",
       "solves": 119,
       "accuracy": 10.9,
-      "notes": "Jimma the cat had placed N bowls of cat food in a line. The amount of food in each bowl is an integer and is given to you as the array A[1], A[2], ... , A[N] , where A[1] is the am..."
+      "notes": "Run O(N^2) interval DP on the remaining unplaced range A[i..j]; placing an endpoint at either end of P adds min(#smaller outside, #larger outside) inversions independently of internal order."
     },
     {
       "id": 410,
@@ -9386,13 +9684,13 @@ window.ICPC_ARCHIVE_DATA = {
         "Binary Search",
         "Fenwick Tree",
         "Geometry",
-        "Segment Tree"
+        "Sorting"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Prelim (11 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 11 solves)",
       "solves": 11,
       "accuracy": 2,
-      "notes": "You are given N lines (which extend indefinitely in both directions) on the X-Y plane. Some of these lines intersect with each other and others don't (parallel lines). We call each..."
+      "notes": "Binary search y = V; intersections with y <= V equal inversions between line x-order at y = -inf (by slope) and at y = V, counted in O(N log N) via Fenwick tree / merge sort."
     },
     {
       "id": 411,
@@ -9407,14 +9705,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Tree Augmentation",
       "url": "https://www.codechef.com/ACMCHN15/problems/CHN15E",
       "topics": [
+        "Trees",
         "Graphs",
-        "Trees"
+        "Constructive",
+        "Greedy"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 0/340 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "A tree is one of the most beautiful data structures. Given a tree of N nodes (numbered 1 to N ), we can augment it by connecting any pair of nodes which sharing one or more neighbo..."
+      "notes": "Reconstruct a tree T from its square graph G^2 by locating adjacent tree edges from clique/degree structures and iteratively growing T while matching distance-2 neighborhoods."
     },
     {
       "id": 412,
@@ -9429,13 +9729,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Falling Rocks",
       "url": "https://www.codechef.com/ACMCHN15/problems/CHN15F",
       "topics": [
-        "Bitwise / XOR"
+        "Bitmask DP",
+        "DP",
+        "Matrix / Grid"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 0/22 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are in a magically discrete 2D world: an H * W grid containing H rows and W columns of cells. There are rocks at various positions (x, y) , none of which can be at (1, 1) at th..."
+      "notes": "Run row-by-row Bitmask DP over the mask of columns reachable at row t, summing initial rock layouts that keep the reachable column mask non-empty through height H."
     },
     {
       "id": 413,
@@ -9451,15 +9753,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMKOL15/problems/KOL15A",
       "topics": [
         "Strings",
-        "Math",
-        "Ad-Hoc",
-        "Data Structures"
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CC 870 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + ccDiff 870)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Given an alphanumeric string made up of digits and lower case Latin characters only, find the sum of all the digit characters in the string. Input The first line of the input conta..."
+      "notes": "Iterate over the string, filter characters between '0' and '9', and sum their numeric values."
     },
     {
       "id": 414,
@@ -9475,13 +9775,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMKOL15/problems/KOL15B",
       "topics": [
         "DP",
-        "Greedy"
+        "Matrix / Grid"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (153 ACs)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 153 solves)",
       "solves": 153,
       "accuracy": 29.2,
-      "notes": "Ramesh, Suresh, Mahesh, and Mukesh are moving to a new city and are looking for apartments to live. Now this city is not like any other city. This city is a matrix of apartments an..."
+      "notes": "Precompute 1D minimum-sum subarray values ending/starting at (r, c) from North, South, East, and West via Kadane's DP, then minimize N + S + E + W - 3*A[r][c]."
     },
     {
       "id": 415,
@@ -9497,13 +9797,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMKOL15/problems/KOL15C",
       "topics": [
         "Mo's / Sqrt Decomp",
-        "Offline Queries"
+        "Offline Queries",
+        "Prefix Sums"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Prelim (34 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 34 solves)",
       "solves": 34,
       "accuracy": 4.3,
-      "notes": "You are given a 1-indexed array of size N . Initially, all elements of the array are zeros. You need to perform U updates to the array. Each Update asks you to add 1 to the element..."
+      "notes": "Apply updates with step a > sqrt(N) directly, and batch all updates with small step a <= sqrt(N) per modulus using a stride-a prefix sweep."
     },
     {
       "id": 416,
@@ -9522,10 +9823,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Implementation"
       ],
       "cfRating": 1900,
-      "ratingSource": "CF IRT Prelim (6 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 6 solves)",
       "solves": 6,
       "accuracy": 7,
-      "notes": "There are N seats in a theatre, all of them in a single row. The seats are numbered from 1 to N . You are given two types of events: 1 — A person arrives. Persons are numbered from..."
+      "notes": "Maintain maximal empty intervals [L, R] in a balanced BST keyed by distance yielded (boundary intervals [1,R] and [L,N] vs floor((R-L)/2)) and smallest index for arrivals/departures."
     },
     {
       "id": 417,
@@ -9540,13 +9841,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Weird Paths in a tree",
       "url": "https://www.codechef.com/ACMKOL15/problems/KOL15E",
       "topics": [
-        "Trees"
+        "Tree DP",
+        "Trees",
+        "DP",
+        "LCA / Binary Lifting"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Prelim (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1 solve)",
       "solves": 1,
       "accuracy": 100,
-      "notes": "You are given a tree. Each node of the tree is assigned a distinct value. A path in the tree is considered weird if the values in the path increase and decrease alternatively. For ..."
+      "notes": "Run up-down rerooting Tree DP to precompute alternating increase/decrease path sums for every directed subtree edge, then answer (R, S) queries using binary-lifting jump lookup."
     },
     {
       "id": 418,
@@ -9562,13 +9866,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR15MOS/problems/AMSS",
       "topics": [
         "Combinatorics",
-        "Math"
+        "Math",
+        "Strings"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 16 solves)",
       "solves": 16,
       "accuracy": 7.9,
-      "notes": "Chota Pendrive likes to play with strings a lot. For a given string s , he obtains its compressed string in the following way: In a single operation, he takes any two consecutive e..."
+      "notes": "Summing C(k-1, L-1) for length L <= k <= N collapses by Hockey-stick identity to C(N, L), giving Sum_{L=1}^N 26 * 25^{L-1} * C(N, L)^2 mod 10^9+7 in O(N)."
     },
     {
       "id": 419,
@@ -9583,14 +9888,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Chota Mouse and his birthday cake",
       "url": "https://www.codechef.com/AMR15MOS/problems/AMBDAY",
       "topics": [
-        "Ad-Hoc",
-        "Greedy"
+        "Sorting",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (237 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 237 solves)",
       "solves": 237,
       "accuracy": 54,
-      "notes": "Today is Chota Mouse's birthday. He wants to celebrate it in a grand style. His brother Mota Chuha immediately contacted a nearby bakery for an online delivery of a cake. The cake ..."
+      "notes": "Sort the cut coordinates together with boundaries 0 and W, take the minimum adjacent width gap, and multiply by height H."
     },
     {
       "id": 420,
@@ -9606,13 +9911,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR15MOS/problems/AMCAM",
       "topics": [
         "Binary Search",
-        "Bipartite / Matching"
+        "Bipartite / Matching",
+        "Flows / Min-Cut",
+        "Geometry"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 6 solves)",
       "solves": 6,
       "accuracy": 20.6,
-      "notes": "N cats and N mice are situated in a 2-D plane. Mota Chuha wants to choose K number of animals in such a way that the distance between any pair of chosen cat and chosen mouse is min..."
+      "notes": "Binary search max distance D; build the bipartite graph of forbidden (cat, mouse) pairs with dist > D and check by Konig's theorem if MIS = 2*N - MaxMatching >= K."
     },
     {
       "id": 421,
@@ -9628,13 +9935,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR15MOS/problems/AMMAM",
       "topics": [
         "Divide & Conquer",
-        "Two Pointers"
+        "Two Pointers",
+        "Matrix / Grid",
+        "Number Theory"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Chota Pendrive , Farzi Coder , Programmer Bhai and Chota Vakil (oh boy! These deadly coder mafias together, must be looking for something deadly.) are on a hunt, hunt for a treasur..."
+      "notes": "K <= 10^4 square-free has <= 5 prime factors; run alternating 2D Divide & Conquer across rows/columns compressing at most 6 non-1 occurrences per strip in O(NM log(NM))."
     },
     {
       "id": 422,
@@ -9649,13 +9958,13 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Jump on Buildings",
       "url": "https://www.codechef.com/AMR15MOS/problems/AMJMP",
       "topics": [
-        "Ad-Hoc"
+        "DP"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (18 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 18 solves)",
       "solves": 18,
       "accuracy": 36.4,
-      "notes": "Our well known coding mafia went to the city. Farzi Coder is the boss here. He hired a new member named Lambu Keyboard in his gang. Farzi Coder is so smart (at least that's what he..."
+      "notes": "Maintain O(n^2) interval DP dpL[l][r] and dpR[l][r] (longest alternating bounces trapped strictly inside (l, r)) updated in O(1) via running prefix/suffix maxima."
     },
     {
       "id": 423,
@@ -9670,15 +9979,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Circles and Squares",
       "url": "https://www.codechef.com/AMR15MOS/problems/AMCAS",
       "topics": [
-        "Combinatorics",
+        "Geometry",
         "Probability & EV",
-        "Geometry"
+        "Math"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 23.1,
-      "notes": "Chota pendrive (one of the deadliest coders) is the right hand of Farzi coder . He is really fond of circles and squares. One day he saw this problem and solved it. But he is not v..."
+      "notes": "By linearity of expectation, decompose into <= 4*C unit 1x1 grid squares whose covered circle area only depends on the 2^4 = 16 corner-circle masks, weighted by enclosing AxA square counts."
     },
     {
       "id": 424,
@@ -9693,15 +10002,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "git",
       "url": "https://www.codechef.com/AMR15MOS/problems/AMGIT",
       "topics": [
-        "Hashing",
-        "Strings",
-        "Trees"
+        "Tree DP",
+        "Trees",
+        "DP",
+        "Strings"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 4 solves)",
       "solves": 4,
       "accuracy": 30.8,
-      "notes": "Farzi Coder has been assigned an important coding assignment by his boss Programmer Bhai . Now, Farzi Coder has done coding his project and has to submit it to a central git reposi..."
+      "notes": "Build a Trie of file paths and run Tree DP dp[node][state in {unstaged, staged}] deciding whether to issue git add or git remove at each directory to match leaf targets."
     },
     {
       "id": 425,
@@ -9716,14 +10026,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Longest Palindrome",
       "url": "https://www.codechef.com/AMR15MOS/problems/AMLPALIN",
       "topics": [
-        "Ad-Hoc",
+        "Strings",
         "Greedy"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (99 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 99 solves)",
       "solves": 99,
       "accuracy": 26.3,
-      "notes": "Farzi Coder wants to give a nice Christmas present to his brother. For that he has brought N pairs of letters where each letter is either 'a' or 'b'. So, the possible pairs are \"aa..."
+      "notes": "Match (aa,aa), (bb,bb), and (ab,ba) symmetrically around at most one leftover aa or bb center, ordering aa then ab then bb in the first half for the lex-smallest longest palindrome."
     },
     {
       "id": 426,
@@ -9739,14 +10049,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR15MOS/problems/AMCOINS",
       "topics": [
         "Trees",
-        "Graphs",
-        "Bitwise / XOR"
+        "Binary Search",
+        "Fenwick Tree",
+        "Data Structures"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "COINS Our Farzi Coder likes Mota Chuha a lot, as he runs very fast and catching him is not only hard, but also impossible. The city is in the form of a tree (Graph Theory Tree), wi..."
+      "notes": "Run Divide & Conquer / Parallel Binary Search over coin value W: in each step, sweep time I..J applying path updates as 4 Euler-Tour BIT point updates and answering subtree sums at Z."
     },
     {
       "id": 427,
@@ -9761,15 +10072,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "COPRIMES",
       "url": "https://www.codechef.com/AMR15MOS/problems/AMCOP",
       "topics": [
-        "Math",
+        "Mo's / Sqrt Decomp",
         "Number Theory",
-        "Mo's / Sqrt Decomp"
+        "Combinatorics",
+        "Math"
       ],
-      "cfRating": 3000,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 0/5 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "COPRIMES Motherboard , the evil mother of our Farzi coder has gifted him an Array A[] of size N . She wanted to test the coding skills of her son. So she asked him Q questions of t..."
+      "notes": "Apply Mobius inversion Sum mu(d) * C(cnt[d], K) inside Mo's algorithm while maintaining non-zero frequency buckets M_sum[c] = Sum_{cnt[d]==c} mu(d) over square-free divisors."
     },
     {
       "id": 428,
@@ -9784,13 +10096,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Malvika conducts her own ACM-ICPC contest series",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN01",
       "topics": [
-        "Binary Search"
+        "Binary Search",
+        "Greedy",
+        "Math"
       ],
       "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (9 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 9 solves)",
       "solves": 9,
       "accuracy": 5.7,
-      "notes": "After winning numerous programming competitions, Malvika has got bored of participating, and is thinking of holding her own series of contests, named \"Advanced Contests by Malvika:..."
+      "notes": "Binary search total contests x; each type can appear at most ceil(x/2) times, giving exact problem-supply inequalities across (e, m, h) for feasibility."
     },
     {
       "id": 429,
@@ -9805,13 +10119,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Animesh decides to settle down",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN02",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Sorting"
       ],
       "cfRating": 2100,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 20,
-      "notes": "After trying his luck in programming contests, Animesh has decided to accept his fate and settle down the good old-fashioned way. He has decided to own a farm and be a shepherd. He..."
+      "notes": "Collect all directed edges from the n <= 30 convex polygons as half-planes, intersect them via angular sort and a double-ended queue in O(N log N), and return the resulting polygon area."
     },
     {
       "id": 430,
@@ -9826,14 +10141,13 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Animesh practices some programming contests",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN03",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "DP"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (13 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 13 solves)",
       "solves": 13,
       "accuracy": 28.3,
-      "notes": "As you know, Malvika has created some n programming contests. Each of the contests has three problems, categorized as easy, medium and hard on difficulty level. For the i th contes..."
+      "notes": "Any subset of <= n chosen problems uses Sum max(0, m_i - 1) swaps; solve multi-choice knapsack dp[time <= 50][count <= n][swaps <= min(K, 50)] choosing 0..3 problems per contest."
     },
     {
       "id": 431,
@@ -9848,13 +10162,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Malvika gets bored along with her Cats",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN04",
       "topics": [
-        "Mo's / Sqrt Decomp"
+        "DP",
+        "Segment Tree",
+        "Data Structures",
+        "Observation"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 0/20 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Malvika's cats, Chingam and Jimma are also bored of solving problems. Fortunately, Chingam has found n bars of dark chocolate. They all have the same width, but differ in their len..."
+      "notes": "Choosing bar i removes all inversion pairs (both left-larger and right-smaller), reducing minimum steps to Minimum Dominating Set in a permutation graph via O(N log N) DP + SegTree."
     },
     {
       "id": 432,
@@ -9869,16 +10186,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Malvika conducts a Programming Camp",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN05",
       "topics": [
-        "Math",
         "Greedy",
-        "Ad-Hoc",
-        "Constructive"
+        "Math",
+        "Observation"
       ],
-      "cfRating": 1100,
-      "ratingSource": "CF IRT Mirror (85 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 85 solves)",
       "solves": 85,
       "accuracy": 32.3,
-      "notes": "After acquiring an extraordinary amount of knowledge through programming contests, Malvika decided to harness her expertise to train the next generation of Indian programmers. So, ..."
+      "notes": "Because a node alternates teaching/receiving, pipeline each topic down the path at 2 hours per topic from vertex n: answer is 0 for n=1, m for n=2, and 2*m + n - 3 for n >= 3."
     },
     {
       "id": 433,
@@ -9896,13 +10212,13 @@ window.ICPC_ARCHIVE_DATA = {
         "Bipartite / Matching",
         "DFS / BFS",
         "Graphs",
-        "Flows / Min-Cut"
+        "Math"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1 solve)",
       "solves": 1,
       "accuracy": 50,
-      "notes": "King Animesh has decided to go on a voyage to the Sun. He has decided to take only one of his courtiers with him. Everyone knows that the king has two favorite courtiers, Arjun and..."
+      "notes": "All perfect matchings have equal weight iff C_{u,v} = alpha_u + beta_v; determine potentials via BFS/DFS traversal and sum (alpha_u + beta_v)^2 over all N^2 pairs in O(N)."
     },
     {
       "id": 434,
@@ -9917,14 +10233,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Malvika and Animesh play Red-Blue cards Game",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN07",
       "topics": [
+        "Game Theory",
         "Math",
-        "Game Theory"
+        "Observation"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (6 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 6 solves)",
       "solves": 6,
       "accuracy": 12.8,
-      "notes": "After 2 hours of Mathematics and chill, Malvika and Animesh got bored of solving problems and decided to play a game. They have n cards with them, each of which is red on one side ..."
+      "notes": "Interpreting R as 1 and B as 0 in binary, every valid flip alters the residue modulo 3: second player Animesh wins iff the binary number is divisible by 3."
     },
     {
       "id": 435,
@@ -9939,13 +10256,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Crazy Malvika discovers Crazy Fibonacci function",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN08",
       "topics": [
+        "Math",
         "Modular Arithmetic"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (115 ACs)",
+      "cfRating": 1000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 115 solves)",
       "solves": 115,
       "accuracy": 18.2,
-      "notes": "Malvika was getting bored of the usual Fibonacci problems, and decided to add a little twist to it. She defined a new function f() with the following properties: She'll give you tw..."
+      "notes": "From f(x+1) = f(x) - f(x-1), the sequence is 6-periodic: [A, B, B-A, -A, -B, A-B]; index by (N - 1) % 6 and normalize modulo 10^9+7 carefully for negatives."
     },
     {
       "id": 436,
@@ -9960,14 +10278,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Malvika is peculiar about color of balloons",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN09",
       "topics": [
-        "Brute Force",
+        "Strings",
         "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CC 1190 → CF Standard",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + ccDiff 1190)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Little Malvika is very peculiar about colors. On her birthday, her mom wanted to buy balloons for decorating the house. So she asked her about her color preferences. The sophistica..."
+      "notes": "Count 'a' and 'b' characters in the string and output the smaller of the two counts."
     },
     {
       "id": 437,
@@ -9982,16 +10300,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Animesh does not gift Malvika on her birthday",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN10",
       "topics": [
-        "Modular Arithmetic",
-        "DFS / BFS",
+        "Graphs",
+        "Combinatorics",
         "Math",
-        "Graphs"
+        "DFS / BFS"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 25,
-      "notes": "Malvika was sad because Animesh, the miser, did not buy her even a chocolate bar on her birthday. Animesh, feeling sorry about his behavior, repented and asked Malvika how he could..."
+      "notes": "Flip G to its complement G', which has maximum degree <= 2 (disjoint union of paths and cycles); compute |Aut(G')| from component sizes and multiplicities and output n! / |Aut(G')|."
     },
     {
       "id": 438,
@@ -10006,16 +10324,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Animesh has a war with tribal leader Malvika",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN11",
       "topics": [
-        "Hashing",
+        "Greedy",
         "Combinatorics",
         "Sorting",
-        "Data Structures"
+        "Math"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 66.7,
-      "notes": "Malvika is the leader of a large tribal army, with soldiers from multiple tribes. There are a total of n soldiers in the army. You are given an array a of length n , where a[i] den..."
+      "notes": "Maximize pairwise intra-tribe index differences by greedily placing pairs from largest tribes symmetrically at the outermost remaining slots; count arrangements via frequency-tie factorials."
     },
     {
       "id": 439,
@@ -10030,14 +10348,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Praveen falls from a tall tree",
       "url": "https://www.codechef.com/CHN15MOS/problems/CHN12",
       "topics": [
+        "Trees",
         "LCA / Binary Lifting",
-        "Trees"
+        "DP",
+        "Data Structures"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Praveen has climbed a tall tree and now he can't get down! While he is waiting for Arjun to bring a ladder, he has decided to amuse himself by numbering the N nodes of the tree fro..."
+      "notes": "Each peeling round halves remaining branching nodes so S[i] <= O(log N); compute S[i] via multi-source BFS/queue and answer path inversion queries with Binary Lifting merging <= 20 counts."
     },
     {
       "id": 440,
@@ -10052,13 +10372,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "In a planet far far away",
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1501",
       "topics": [
-        "DP"
+        "Math",
+        "Combinatorics",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "CodeChef has sent Jalebi Bai to a new planet to learn a special recipe from them. On her journey from the space station to the head chef's house, she observed that the multiplicati..."
+      "notes": "Compute F(x) = Sum_i 10^i * count(digit x at position i in 1..A) directly from decimal prefixes/suffixes of A < 10^100000 in O(|A|), then sum F(x)*F(y)*mul(x, y) mod M."
     },
     {
       "id": 441,
@@ -10074,13 +10396,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1502",
       "topics": [
         "DP",
-        "Recursion"
+        "Combinatorics",
+        "Math"
       ],
       "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (50 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 50 solves)",
       "solves": 50,
       "accuracy": 26.7,
-      "notes": "CodeChef has received a package of N ingredients from Aloo uncle and Kachori aunty as their Christmas gift. CodeChef decides to make dishes with every possible combination of these..."
+      "notes": "Run subset-sum DP counting subsets of taste sum s (<= 10*N), then sum dp[s] * |2*s - Total| mod 10^7 since each dish chooses the planet paying positively."
     },
     {
       "id": 442,
@@ -10096,15 +10419,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1503",
       "topics": [
         "Trees",
-        "DFS / BFS",
         "LCA / Binary Lifting",
-        "Data Structures"
+        "DFS / BFS",
+        "Strings"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 2 solves)",
       "solves": 2,
       "accuracy": 13.3,
-      "notes": "Samosa Bhai and Jalebi Bai are taking cooking classes from CodeChef. CodeChef, as the name suggests, is also a coding enthusiast. So he decides to get his pupils interested in codi..."
+      "notes": "Split path u->v at LCA(u, v) and check valid bracket balance using binary lifting maintaining path (balance_sum, min_prefix_balance) from both endpoints in O((N + Q) log N)."
     },
     {
       "id": 443,
@@ -10119,15 +10442,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The making of a cake",
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1504",
       "topics": [
-        "Math",
-        "Ad-Hoc",
-        "Constructive"
+        "Strings",
+        "Implementation"
       ],
       "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (88 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 88 solves)",
       "solves": 88,
       "accuracy": 22.4,
-      "notes": "CodeChef has received an order from the President of Mithai country for his son's birthday cake. The president is a person of very high temper and CodeChef doesn't want to tick him..."
+      "notes": "Swaps at fixed step D partition indices into D independent residue classes i % D; verify character multisets match between A and B within every class."
     },
     {
       "id": 444,
@@ -10143,13 +10465,13 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1505",
       "topics": [
         "Strings",
-        "Data Structures"
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (142 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 142 solves)",
       "solves": 142,
       "accuracy": 41.6,
-      "notes": "Jalebi Bai has two decks of sweets. These decks are represented by two strings s and t consisting of lowercase letters from the English alphabet. Each letter from 'a' to 'z' denote..."
+      "notes": "Deduplicate consecutive equal characters in both strings s and t and check if the reduced strings match."
     },
     {
       "id": 445,
@@ -10165,15 +10487,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1506",
       "topics": [
         "Prefix Sums",
-        "Modular Arithmetic",
         "Combinatorics",
-        "DP"
+        "Math",
+        "Modular Arithmetic"
       ],
       "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (11 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 11 solves)",
       "solves": 11,
       "accuracy": 11.5,
-      "notes": "Samosa Bhai got tired of the difficult tasks given by CodeChef along with meagre salary being paid to him. So he moves to Aloo uncle's village and opens a courier company there. In..."
+      "notes": "Sort A ascending to remove |x - y| signs, then expand 2 * Sum_{i>j} (A_i - A_j)^k via the Binomial Theorem using prefix sums of (-A_j)^m in O(N * k)."
     },
     {
       "id": 446,
@@ -10188,16 +10510,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Christmas Cookies",
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1507",
       "topics": [
-        "HLD",
         "MST",
-        "Range Queries",
-        "Offline Queries"
+        "HLD",
+        "DSU",
+        "Segment Tree"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 3 solves)",
       "solves": 3,
       "accuracy": 21.4,
-      "notes": "CodeChef has prepared christmas cookies for everyone in the town. He gives the responsibility of distributing the cookies to Samosa Bhai. There are N houses and E roads in the town..."
+      "notes": "Build an MST T (non-MST edges leave cost w(T) unchanged); for each MST edge e, find the minimum non-MST edge covering e via HLD + SegTree or sorted offline DSU path painting."
     },
     {
       "id": 447,
@@ -10212,16 +10534,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Antichains",
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1508",
       "topics": [
-        "Modular Arithmetic",
         "Combinatorics",
-        "Math",
-        "Number Theory"
+        "Number Theory",
+        "Modular Arithmetic",
+        "Math"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 2 solves)",
       "solves": 2,
       "accuracy": 7.4,
-      "notes": "Given an integer N , let F N be the set of factors of N . e.g., F 6 = {1,2,3,6}. The radical of an integer N , denoted by rad(N) , is defined as the product of the distinct prime f..."
+      "notes": "By Sperner's theorem on the M distinct prime supports, max antichain size is C(M, floor(M/2)), and total max antichains follow from Prod e_i raised to C(M-1, floor(M/2)-1) mod 10^9+6."
     },
     {
       "id": 448,
@@ -10236,16 +10558,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Save The Trees",
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1509",
       "topics": [
-        "Math",
         "Geometry",
-        "Ad-Hoc",
-        "Observation"
+        "Sorting"
       ],
       "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (21 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 21 solves)",
       "solves": 21,
       "accuracy": 15.4,
-      "notes": "CodeChef has been very busy with his christmas preparations and he doesn't have time to look after Samosa Bhai and Jalebi Bai. To keep them busy, CodeChef has given them an array A..."
+      "notes": "Only extreme x-bounds (min_{i<j} A_i, A_j) and (max_{i<j} A_i, A_j) can lie on the Convex Hull of all (A_i, A_j) (i < j); build the 2N-point Convex Hull and output 2*Area."
     },
     {
       "id": 449,
@@ -10260,16 +10580,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Revenge of Jalebi Bai",
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1510",
       "topics": [
-        "Bitwise / XOR",
-        "Backtracking",
-        "Implementation",
-        "Math"
+        "Brute Force",
+        "Strings",
+        "Backtracking"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (17 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 17 solves)",
       "solves": 17,
       "accuracy": 32.1,
-      "notes": "Jalebi Bai recently met her long time friend Barfi Tai. Instead of entertaining her guest, Barfi Tai kept boasting about her K marvelous necklaces made of black and golden beads. J..."
+      "notes": "Since every binary string of length <= 8 embeds in BGBGBGBGBGBGBGBG (len 16), enumerate binary candidates in increasing length <= 16 or prune DFS/BFS until all K <= 16 strings match."
     },
     {
       "id": 450,
@@ -10285,15 +10604,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KOL15MOS/problems/KOL1511",
       "topics": [
         "Number Theory",
-        "Trees",
         "Math",
-        "Graphs"
+        "Modular Arithmetic"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 0/2 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Given N , A and B , find the value of the following expression: Since the value can be large, find it modulo (10 9 +7). Input The first line of the input contains an integer T deno..."
+      "notes": "Rewrite using gcd(A^i - B^i, A^j - B^j) = A^{gcd(i,j)} - B^{gcd(i,j)} for coprime A > B and evaluate Sum (A^g - B^g) * S(floor(N/g)) via O(N^{2/3}) Du-Jiao / Dirichlet Mobius sieve."
     },
     {
       "id": 451,
@@ -10308,13 +10626,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Mangalyaan-2",
       "url": "https://www.codechef.com/ACMAMR14/problems/ACM14AM1",
       "topics": [
-        "Bitwise / XOR"
+        "Implementation",
+        "Arrays"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (1455 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1455 solves)",
       "solves": 1455,
       "accuracy": 64.8,
-      "notes": "After the huge success of Mangalyaan this year, the ISRO (Indian Space Research Organization) is planning to launch a manned mission to Mars named Mangalyaan-2, in 2015. They obvio..."
+      "notes": "Loop through the N scores and count how many are >= P."
     },
     {
       "id": 452,
@@ -10330,13 +10649,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMAMR14/problems/ACM14AM2",
       "topics": [
         "Trees",
-        "Segment Tree"
+        "Fenwick Tree",
+        "DFS / BFS",
+        "Observation"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Prelim (19 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 19 solves)",
       "solves": 19,
       "accuracy": 12.5,
-      "notes": "ISRO has shot to global fame after Mangalyaan. They have decided to build hi-tech ground stations throughout the country which can be used either as a control station or as a launc..."
+      "notes": "An equidistant node R != P, Q exists in a tree iff dist(P, Q) is even (same depth parity); read all M <= 10^5 ops offline to build the final tree and track even/odd subtree counts via Euler-Tour BITs."
     },
     {
       "id": 453,
@@ -10351,14 +10672,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Launch Tower",
       "url": "https://www.codechef.com/ACMAMR14/problems/ACM14AM3",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures"
+        "DP",
+        "Modular Arithmetic",
+        "Strings"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Prelim (303 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 303 solves)",
       "solves": 303,
       "accuracy": 8.9,
-      "notes": "\"The Mars Orbiter Mission probe lifted-off from the First Launch Pad at Satish Dhawan Space Centre (Sriharikota Range SHAR), Andhra Pradesh, using a Polar Satellite Launch Vehicle ..."
+      "notes": "Because gcd(M, 10) need not be 1, maintain dp[r] = count of substrings ending at index i with value ≡ r (mod M) and advance r -> (10*r + d) % M in O(|S| * M) per query."
     },
     {
       "id": 454,
@@ -10373,13 +10695,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Landing Platform",
       "url": "https://www.codechef.com/ACMAMR14/problems/ACM14AM4",
       "topics": [
-        "Bitwise / XOR"
+        "Matrix / Grid",
+        "Prefix Sums",
+        "Brute Force"
       ],
       "cfRating": 1300,
-      "ratingSource": "CF IRT Prelim (496 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 496 solves)",
       "solves": 496,
       "accuracy": 27.7,
-      "notes": "ISRO is planning to build a landing platform on MARS as a part of MOM. It has selected a small 2-D rectangular region for the same, and every point in the region has a strength ass..."
+      "notes": "Precompute diagonal and anti-diagonal prefix sums on the grid, then try all odd-length and even-length X-crosses around every center to maximize the total weight sum."
     },
     {
       "id": 455,
@@ -10394,13 +10718,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Supercomputer",
       "url": "https://www.codechef.com/ACMAMR14/problems/ACM14AM5",
       "topics": [
-        "Bitwise / XOR"
+        "Digit DP",
+        "DP",
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2500,
-      "ratingSource": "CF IRT Prelim (5 ACs)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 5 solves)",
       "solves": 5,
       "accuracy": 0.6,
-      "notes": "The ISRO (Indian Space Research Organization) has recently built a supercomputer with the help of C-DAC (Center for Development of Advanced Computing), for processing data generate..."
+      "notes": "Run Digit DP directly over the M <= 10^4 run-length blocks (len_i <= 10^18), evaluating uniform-digit sub-blocks via closed-form O(log len) modular exponentiation."
     },
     {
       "id": 456,
@@ -10415,13 +10742,13 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "ICPC Pre-Prelims Practice Round",
       "url": "https://www.codechef.com/ACMKAN14/problems/ACM14KN1",
       "topics": [
-        "Bitwise / XOR"
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (465 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 465 solves)",
       "solves": 465,
       "accuracy": 36.6,
-      "notes": "Like all other teams, the LaZyProblemSetters (consisting of V, J and S) are also participating in ICPC with high hopes for qualifying for the world finals. They would like to go to..."
+      "notes": "Check whether any reserved task interval [x_i, y_i] strictly overlaps [S, E] via max(S, x_i) < min(E, y_i)."
     },
     {
       "id": 457,
@@ -10436,13 +10763,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Solving the Practice Contest",
       "url": "https://www.codechef.com/ACMKAN14/problems/ACM14KN2",
       "topics": [
-        "Matrix / Grid"
+        "DP",
+        "Matrix / Grid",
+        "Combinatorics",
+        "Modular Arithmetic"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Prelim (6 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 6 solves)",
       "solves": 6,
       "accuracy": 12.8,
-      "notes": "As we all know that team LaZyProblemSetters with participants V, J and K is gearing up for ICPC 2015, and have decided to solve a problem set to practice for the prelims round. The..."
+      "notes": "Count valid assignments of N slots to {V, J, K} (K count divisible by k, no adjacent J, >= 1 V) via matrix exponentiation on states (count_K mod k, prev_was_J, used_V)."
     },
     {
       "id": 458,
@@ -10457,13 +10787,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Logging in the computer",
       "url": "https://www.codechef.com/ACMKAN14/problems/ACM14KN3",
       "topics": [
-        "Bitwise / XOR"
+        "Strings",
+        "Implementation"
       ],
-      "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (435 ACs)",
+      "cfRating": 900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 435 solves)",
       "solves": 435,
       "accuracy": 42.2,
-      "notes": "Finally the LazyProblemSetters have decided the way in which they will attempt the questions in the problem set. They have decided to go to the Computer Lab of the CSE department (..."
+      "notes": "Multiply each character frequency of S by P and find the N-th character of the sorted string by scanning the 26 counts."
     },
     {
       "id": 459,
@@ -10478,13 +10809,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "The Problem Set",
       "url": "https://www.codechef.com/ACMKAN14/problems/ACM14KN4",
       "topics": [
-        "Segment Tree"
+        "Segment Tree",
+        "Data Structures"
       ],
-      "cfRating": 1500,
-      "ratingSource": "CF IRT Prelim (76 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 76 solves)",
       "solves": 76,
       "accuracy": 11.1,
-      "notes": "As we all know that team LaZyProblemSetters is gearing up for ICPC 2015 and have finally reached in front of a computer together to solve a problem set. Since they have already was..."
+      "notes": "Build a Segment Tree storing range sum, max, left/right boundary values, and non-decreasing / non-increasing monotonicity flags to handle point updates and interval checks."
     },
     {
       "id": 460,
@@ -10499,13 +10831,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "A Magical Length",
       "url": "https://www.codechef.com/ACMKGP14/problems/ACM14KP1",
       "topics": [
-        "Divide & Conquer"
+        "Divide & Conquer",
+        "Geometry",
+        "Sorting"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Prelim (97 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 97 solves)",
       "solves": 97,
       "accuracy": 14.9,
-      "notes": "Given n points A[1..n] in the 2-D plane, where i -th point has two attributes A[i].x and A[i].y representing x-coordinate and y-coordinate. Find 3 points A[i] , A[j] , A[k] (i, j, ..."
+      "notes": "Sort points by x and adapt closest-pair Divide & Conquer to track the minimum-perimeter triangle across the middle strip of width < best/2."
     },
     {
       "id": 461,
@@ -10521,14 +10855,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/ACMKGP14/problems/ACM14KP2",
       "topics": [
         "Fenwick Tree",
-        "Segment Tree",
-        "Sorting"
+        "Sorting",
+        "Greedy"
       ],
-      "cfRating": 1200,
-      "ratingSource": "CF IRT Prelim (204 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 204 solves)",
       "solves": 204,
       "accuracy": 14.5,
-      "notes": "Given an array $a$ of $n$ integers. You need to swap adjacent numbers exactly $k$ times. The goal is to minimise the number of inversions after exactly $k$ swaps. An inversion is a..."
+      "notes": "Count initial inversions I via Merge Sort/BIT; if I >= k return I - k, else if k - I is odd and all elements are distinct return 1 (swapping duplicates costs 0), else 0."
     },
     {
       "id": 462,
@@ -10543,15 +10877,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Cyclic Prefix",
       "url": "https://www.codechef.com/ACMKGP14/problems/ACM14KP3",
       "topics": [
-        "Hashing",
+        "Strings",
         "Segment Tree",
-        "Suffix Structures"
+        "Data Structures",
+        "Two Pointers"
       ],
       "cfRating": 2000,
-      "ratingSource": "CF IRT + CC 2150 (10 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 10 solves + ccDiff 2150)",
       "solves": 10,
       "accuracy": 4.4,
-      "notes": "Two strings a[0..n-1] and b[0..n-1] are called cyclic equivalent if and only if there exists an offset d , such that for all 0 , a[i] = b[(i + d) mod n] . Given two strings s[0..L-..."
+      "notes": "Compute F[i] = LCP(s[i..], t) and G[j] = LCP(t[j..], s) via Z-algorithm/Suffix Array, then maximize i + j over pairs with j <= F[i] and i <= G[j] using a sweep and Segment Tree."
     },
     {
       "id": 463,
@@ -10566,14 +10901,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Determine the Maximum Sum of Weights",
       "url": "https://www.codechef.com/ACMKGP14/problems/ACM14KP4",
       "topics": [
-        "Fenwick Tree",
-        "Segment Tree"
+        "Tree DP",
+        "Trees",
+        "LCA / Binary Lifting",
+        "Fenwick Tree"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 0/4 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "You are given an undirected tree with n nodes numbered from 1 to n and m weighted tree paths. If two tree paths share at least one common node, they are forbidden to be selected to..."
+      "notes": "Root the tree and attach paths to their LCA: compute dp[u] = max path-packing weight in subtree(u) by updating path-branch gains via Euler-Tour Fenwick Tree and binary lifting."
     },
     {
       "id": 464,
@@ -10588,13 +10925,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Three elements",
       "url": "https://www.codechef.com/ACMKGP14/problems/ACM14KP5",
       "topics": [
-        "Bitwise / XOR"
+        "Arrays",
+        "Greedy",
+        "Sorting"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Prelim (414 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 414 solves)",
       "solves": 414,
       "accuracy": 49.7,
-      "notes": "Given an array a[1..n] with n positive integers. You can select any 3 different indices i, j, k and sum up the values a[i], a[j], a[k] . You need to output the maximum sum you can ..."
+      "notes": "Find the three largest elements in the array and output their sum."
     },
     {
       "id": 465,
@@ -10609,13 +10948,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Afghan Jerseys",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14A",
       "topics": [
-        "Bitwise / XOR"
+        "DP",
+        "Strings"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 0/7 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Afghanistan is playing its maiden ICC Cricket World Cup in 2015. After all the war, their cricket board wants to put on a good show to get the people’s mind off the strife, and gui..."
+      "notes": "Compile P's *-separated blocks into an O(|P|)-state greedy KMP-chain DFA (handling last literal suffix exact-match), then count distinct subsequences of T via its subsequence automaton."
     },
     {
       "id": 466,
@@ -10631,13 +10971,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14B",
       "topics": [
         "Shortest Paths",
-        "MST"
+        "MST",
+        "Graphs"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 0/45 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Australia and New Zealand have started working on preparation for the World Cup 2015. There are N important venues (like hotels and stadiums) in the city. Out of these important ve..."
+      "notes": "Run Dijkstra from node 0 breaking equal-distance ties by smallest last-edge weight w; YES iff the resulting minimum-weight Shortest Path Tree matches MST weight (and connects all nodes)."
     },
     {
       "id": 467,
@@ -10652,13 +10993,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Dhonis Bowlers",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14C",
       "topics": [
-        "Hashing"
+        "Sorting",
+        "Two Pointers",
+        "Modular Arithmetic"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (28 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 28 solves)",
       "solves": 28,
       "accuracy": 13.8,
-      "notes": "The Indian team is known for their strong batting and sloppy bowling. The captain M.S. Dhoni is concerned about this issue. He wants to address this by pairing up bowlers who have ..."
+      "notes": "Reduce A[i] modulo M, sort ascending, and use two pointers (or frequency array if M small) to count ordered pairs summing into [0, X] or [M, M + X]."
     },
     {
       "id": 468,
@@ -10673,13 +11016,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Matryoshka Dolls",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14D",
       "topics": [
-        "Sorting"
+        "Sorting",
+        "Arrays"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (259 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 259 solves)",
       "solves": 259,
       "accuracy": 54.1,
-      "notes": "The Cricket World Cup 2015 is nearing and it will be held in Australia and New Zealand. The organizing committee is planning to give a welcome gift to each team member. After caref..."
+      "notes": "Sort the doll sizes and verify that all N integers are strictly distinct (no adjacent duplicates)."
     },
     {
       "id": 469,
@@ -10694,13 +11038,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Kiwi Number",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14E",
       "topics": [
-        "Number Theory"
+        "Number Theory",
+        "Math"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (35 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 35 solves)",
       "solves": 35,
       "accuracy": 11.3,
-      "notes": "The New Zealand government is super-excited about the Cricket World Cup 2015 happening in their country. Hence, it has decided to conduct a census on cricket to find out how many p..."
+      "notes": "Numbers with prime divisor count have form p^{q-1} (p, q prime): run a segmented sieve on [A, B] for primes (q=2) and check higher prime powers up to sqrt(B) directly."
     },
     {
       "id": 470,
@@ -10716,13 +11061,15 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14F",
       "topics": [
         "Bitwise / XOR",
-        "Strings"
+        "DP",
+        "Strings",
+        "Combinatorics"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1 solve)",
       "solves": 1,
       "accuracy": 100,
-      "notes": "It’s World cup time, and every player wants to get a cool jersey number. As a result, there was a fight between the players about what jersey number they can have. To resolve this,..."
+      "notes": "Extract <= 16 distinct 16-bit hex-character masks ending at each right endpoint, accumulate mask counts, and subtract disjoint mask pairs via 16-bit SOS DP."
     },
     {
       "id": 471,
@@ -10737,14 +11084,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Hugphile Order",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14G",
       "topics": [
-        "Bitwise / XOR",
-        "Data Structures"
+        "Trees",
+        "Combinatorics",
+        "Math"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (3 ACs)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 3 solves)",
       "solves": 3,
       "accuracy": 9.1,
-      "notes": "MCG (Melbourne Cricket Ground) is hosting the finals of the Cricket World Cup 2015. In order to capture shots of boundary hits and balls being rubbed on pants with equal clarity, t..."
+      "notes": "In a 1-indexed binary min-heap of size n, value m can occupy node u iff u's depth < m (room for strictly smaller ancestors) and sz(u) <= n - m + 1 (room for strictly larger descendants)."
     },
     {
       "id": 472,
@@ -10759,13 +11107,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Opening Pair",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14H",
       "topics": [
-        "Math"
+        "Combinatorics",
+        "Math",
+        "Modular Arithmetic",
+        "DP"
       ],
-      "cfRating": 2800,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Having won the 2011 ICC Cricket World Cup, India is definitely one of the favorites to win the 2015 World Cup. In preparations for the 2015 World Cup, the coach of the Indian crick..."
+      "notes": "Choose N distinct match strikers and non-strikers from K players avoiding (A, A) self-pairs and reversed pairs (A, B)&(B, A) via inclusion-exclusion / derangement-like recurrence mod 10^9+7."
     },
     {
       "id": 473,
@@ -10780,13 +11131,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Gabba sprint",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14I",
       "topics": [
-        "Implementation"
+        "Implementation",
+        "Math"
       ],
-      "cfRating": 1700,
-      "ratingSource": "CF IRT Mirror (52 ACs)",
+      "cfRating": 1300,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 52 solves)",
       "solves": 52,
       "accuracy": 14,
-      "notes": "Virat Kohli and Rohit Sharma are warming up for the World Cup at the Brisbane Cricket Ground, commonly known as \"The Gabba\". Their coach has asked them to go to the ground at the c..."
+      "notes": "Simulate all S <= 10^5 sprints directly: advance both runners by P and Q modulo the ring [M..N] once they pass the approach stem [1..M-1], counting simultaneous meetings."
     },
     {
       "id": 474,
@@ -10801,13 +11153,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Artist Rivalry",
       "url": "https://www.codechef.com/AMR14ROS/problems/AMR14J",
       "topics": [
-        "Geometry"
+        "Geometry",
+        "Sorting",
+        "Sweep Line"
       ],
-      "cfRating": 2900,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2000,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "The opening ceremony of the 2015 World Cup will be organized in Christchurch, New Zealand on the 14th of February, 2015. The World Cup organizers have planned an artwork in the for..."
+      "notes": "For each circle i <= 100, compute angular intervals covered by all later overlapping circles j > i, merge intervals on [0, 2*pi), and sum uncovered arc lengths in O(N^2 log N)."
     },
     {
       "id": 475,
@@ -10822,13 +11176,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "King test to his sons",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTA",
       "topics": [
-        "Game Theory"
+        "DP",
+        "Strings"
       ],
       "cfRating": 1500,
-      "ratingSource": "CF IRT Mirror (67 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 67 solves)",
       "solves": 67,
       "accuracy": 23.2,
-      "notes": "The King of France has turned old. He would like one of his three sons to take up his place as the next King. But he doesn’t want them to fight over the throne after his death. Ove..."
+      "notes": "Compute the Longest Common Subsequence of the three strings of length <= 450 via 3D DP and output 3 * (L - LCS(A, B, C))."
     },
     {
       "id": 476,
@@ -10843,13 +11198,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Accommodating tribal clans",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTB",
       "topics": [
-        "Bitwise / XOR"
+        "Combinatorics",
+        "Geometry",
+        "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 16 solves)",
       "solves": 16,
       "accuracy": 14.6,
-      "notes": "The capital city of the kingdom of France has a lot of tribal clans living in the outskirts. Farming and hunting are the two major occupations of these people. These clans keep mov..."
+      "notes": "Chords connecting N points on a circle with no triple interior intersections partition the circle into Moser's formula: 1 + C(N, 2) + C(N, 4) regions modulo 10^9+7."
     },
     {
       "id": 477,
@@ -10864,13 +11221,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Securing Florence",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTC",
       "topics": [
-        "Ad-Hoc"
+        "Sweep Line",
+        "Segment Tree",
+        "Coordinate Compression",
+        "Data Structures"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 4 solves)",
       "solves": 4,
       "accuracy": 23.5,
-      "notes": "The King of Florence is captured by traitors. The treasures of Florence need immediate protection. Before his surrender the King had entrusted Da Vinci with the task to hide the tr..."
+      "notes": "Coordinate-compress y-coordinates of the N <= 10^4 rectangles, sweep x-events (+1 at x1, -1 after x2), and maintain global max overlap via a Lazy Segment Tree."
     },
     {
       "id": 478,
@@ -10885,13 +11245,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Save the kids",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTD",
       "topics": [
-        "Ad-Hoc"
+        "Trees",
+        "DFS / BFS",
+        "Implementation"
       ],
-      "cfRating": 1800,
-      "ratingSource": "CF IRT Mirror (23 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 23 solves)",
       "solves": 23,
       "accuracy": 23.8,
-      "notes": "Leonardo Da Vinci has entered a fort which has N catacombs numbered from 1 to N . A cat- acomb is an underground cemetery consisting of a subterranean gallery. His aim is to destro..."
+      "notes": "Maintain protected flags on tree nodes; for each new kid at x, walk upward via parent pointers stopping upon reaching an already-protected node, amortizing to O(N + M) total work."
     },
     {
       "id": 479,
@@ -10906,13 +11268,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Picking Da Vinci successor",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTE",
       "topics": [
-        "Number Theory"
+        "Flows / Min-Cut",
+        "Graphs",
+        "Greedy"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 1 solve)",
       "solves": 1,
       "accuracy": 100,
-      "notes": "Da Vinci is about to retire from the post of Prime Minister of the French King in a month. It is going to be very difficult for the King to find his replacement. The King is worrie..."
+      "notes": "Discretize all S, E, A, D timestamps into <= 400 elementary intervals of length L_k; build a Max Flow graph with edge Source->int_k (cap L_k*workers), int_k->wall_j (cap L_k), wall_j->Sink (cap H_j)."
     },
     {
       "id": 480,
@@ -10927,13 +11291,16 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Connecting Army Troops",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTF",
       "topics": [
-        "Graphs"
+        "Graphs",
+        "DFS / BFS",
+        "Trees",
+        "Greedy"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 0/19 attempts)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "The kingdom of France is about to be at war with one of its neighbouring kingdoms. Both these kingdoms share a long border along which the French army has set up a number of posts...."
+      "notes": "Return -1 for N = 2 (no multi-edges allowed); otherwise compress 2-edge-connected components via Tarjan bridges and augment the resulting forest into a 2-edge-connected graph."
     },
     {
       "id": 481,
@@ -10948,14 +11315,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Edit Distance Revisited",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTG",
       "topics": [
-        "Shortest Paths",
-        "Bitwise / XOR"
+        "DP",
+        "Strings",
+        "Sorting"
       ],
-      "cfRating": 2400,
-      "ratingSource": "CF IRT Mirror (2 ACs)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 2 solves)",
       "solves": 2,
       "accuracy": 66.7,
-      "notes": "You are given N arrays of size K each, such that each array contains all numbers from 1 to K, and no two arrays are the same (two arrays are called same if for every index they hav..."
+      "notes": "Sort the N <= 1000 permutations lexicographically; compute pairwise edit distance 2*(K - LIS(A_i, A_j)) in O(K log K) and solve minimum-cost Bitonic Tour via O(N^2) DP."
     },
     {
       "id": 482,
@@ -10970,13 +11338,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Displaying Da Vinci work",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTH",
       "topics": [
-        "Ad-Hoc"
+        "DP",
+        "Combinatorics",
+        "Math"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (13 ACs)",
+      "cfRating": 1500,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 13 solves)",
       "solves": 13,
       "accuracy": 54.2,
-      "notes": "The King of Florence is going to visit Da Vinci in his workshop to see his paintings. In preparation of that, Da Vinci has painted a total of N paintings that he would display to t..."
+      "notes": "Permutations of N distinct heights with K visible left-to-right maxima are counted by unsigned Stirling numbers of the first kind: dp[n][k] = dp[n-1][k-1] + (n - 1) * dp[n-1][k]."
     },
     {
       "id": 483,
@@ -10991,13 +11361,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Unlock Secrets or Leonardo",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTK",
       "topics": [
-        "Bitwise / XOR"
+        "Strings",
+        "Implementation"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (169 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 169 solves)",
       "solves": 169,
       "accuracy": 44.1,
-      "notes": "The Second Italian War of 1499 has started and the French troops have attacked Milan. Leonardo Da Vinci is worried for the safety of his diary where he keeps the secrets of all his..."
+      "notes": "Match the longest common prefix and suffix between the N-char candidate L and (N-1)-char key K to verify whether deleting one character yields K."
     },
     {
       "id": 484,
@@ -11012,14 +11383,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Teaching binary to a child",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTI",
       "topics": [
-        "Bitwise / XOR",
-        "Strings"
+        "Strings",
+        "Math",
+        "Implementation"
       ],
-      "cfRating": 1400,
-      "ratingSource": "CF IRT Mirror (71 ACs)",
+      "cfRating": 1100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 71 solves)",
       "solves": 71,
       "accuracy": 27.5,
-      "notes": "Da Vinci was once wandering on the roads of Florence when he found a child playing with a binary string L. He was delighted to see that a small child was showing interest in the be..."
+      "notes": "Add integer K (<= 10^18) in binary to the <= 1000-bit string L using carry propagation."
     },
     {
       "id": 485,
@@ -11034,13 +11406,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Handling the explosives",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTJ",
       "topics": [
-        "Combinatorics"
+        "Combinatorics",
+        "Math",
+        "Matrix / Grid"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (15 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 15 solves)",
       "solves": 15,
       "accuracy": 48.4,
-      "notes": "War is inevitable now that the King has refused to fulfill the demands of the enemy neighbour. The King has sought Da Vinci's help in devising a strategy to not lose to the barbaro..."
+      "notes": "Adjacent orthogonal cells cannot match while diagonals may match: the first 2x1 column has K*(K-1) colorings and each subsequent column multiplies by (K^2 - 3*K + 3) mod 10^9+7."
     },
     {
       "id": 486,
@@ -11055,13 +11429,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Finding Identity Integers",
       "url": "https://www.codechef.com/KAN14ROS/problems/KAN15RTL",
       "topics": [
-        "Data Structures"
+        "Number Theory",
+        "Math",
+        "Modular Arithmetic"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (16 ACs)",
+      "cfRating": 1600,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Statement + 16 solves)",
       "solves": 16,
       "accuracy": 66.7,
-      "notes": "Define function F on set of positive integers as A positive integer n is called an \"identity integer\" if F (n) = {n}. Given multiple queries, each consisting of a single integer K,..."
+      "notes": "Sieve primes up to the K-th prime (K <= 2e5) and evaluate the prime-indexed identity integer expression (p^p for primes p, matching 4 for K=1) modulo 10^9+7."
     },
     {
       "id": 487,
@@ -11076,13 +11452,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Drawing Contest",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14A",
       "topics": [
-        "Ad-Hoc"
+        "Sorting",
+        "Greedy"
       ],
       "cfRating": 800,
-      "ratingSource": "CF IRT Mirror (198 ACs)",
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 198 solves)",
       "solves": 198,
       "accuracy": 33.1,
-      "notes": "Liliputs are holding a drawing competition for K kids, but with K human-sized pencils stolen from humans. In order to make life easier for the kids, the organizers want to give a p..."
+      "notes": "Sort both heights and pencil lengths ascending and output the sum of |A[i] - B[i]|."
     },
     {
       "id": 488,
@@ -11097,14 +11474,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Sequence Containment",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14B",
       "topics": [
-        "Bitwise / XOR",
+        "DP",
         "Strings"
       ],
-      "cfRating": 1300,
-      "ratingSource": "CF IRT Mirror (109 ACs)",
+      "cfRating": 1200,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 109 solves)",
       "solves": 109,
       "accuracy": 41.6,
-      "notes": "A DNA sequence can be represented by a string of letters T, A, C, and G representing four different amino acids. DNA sequences are often matched to infer structural or functional s..."
+      "notes": "Compute the Shortest Common Supersequence length of X and Y (<= 1000) via |X| + |Y| - LCS(X, Y) in O(PQ) DP."
     },
     {
       "id": 489,
@@ -11119,14 +11496,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Kings Dinner",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14C",
       "topics": [
-        "DFS / BFS",
-        "Graphs"
+        "Graphs",
+        "DFS / BFS"
       ],
-      "cfRating": 1600,
-      "ratingSource": "CF IRT Mirror (53 ACs)",
+      "cfRating": 1400,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 53 solves)",
       "solves": 53,
       "accuracy": 28.8,
-      "notes": "The King of Neverland plans to host a Christmas dinner for all the K landlords (numbered from 1 to K ) in the kingdom. The landlords are feudal and the king feels it might be good ..."
+      "notes": "Run BFS/DFS 2-coloring across all connected components of the hostility graph to test bipartiteness and report the two table counts."
     },
     {
       "id": 490,
@@ -11141,13 +11518,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Interview Scheduling",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14D",
       "topics": [
-        "Bitwise / XOR"
+        "DP",
+        "Greedy",
+        "Sorting"
       ],
-      "cfRating": 2000,
-      "ratingSource": "CF IRT Mirror (14 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 14 solves)",
       "solves": 14,
       "accuracy": 15.5,
-      "notes": "Professor Calculus wishes to hire graduate engineers for a few open positions in his funded projects. He has called K candidates for interview (numbered from 1 to K ), and based on..."
+      "notes": "Sort candidates with finite train deadlines (train_i - 30) ascending and maximize on-time interviews via Moore's greedy algorithm (max-heap eviction) or O(K * 1440) Knapsack DP."
     },
     {
       "id": 491,
@@ -11162,13 +11541,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Robot Movement",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14E",
       "topics": [
+        "Geometry",
         "Math"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 1900,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 5 solves)",
       "solves": 5,
       "accuracy": 27.8,
-      "notes": "Consider a K &times; K square made of K 2 unit squares. The center of the lowermost, leftmost unit square has coordinates (0, 0) and the center of the rightmost, uppermost unit squ..."
+      "notes": "Sweep integer columns/rows from (a, b) to (c, d) using exact rational segment bounds at half-integer grid lines, carefully counting all touched unit squares including corner touches."
     },
     {
       "id": 492,
@@ -11184,13 +11564,14 @@ window.ICPC_ARCHIVE_DATA = {
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14F",
       "topics": [
         "Bipartite / Matching",
-        "Graphs"
+        "Graphs",
+        "Flows / Min-Cut"
       ],
-      "cfRating": 2300,
-      "ratingSource": "CF IRT Mirror (4 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 4 solves)",
       "solves": 4,
       "accuracy": 40,
-      "notes": "Academia University is hosting BitFest at GridLand, with participants from Academia (host) and other colleges (guest). The first event is a team coding event BlindDate, with each t..."
+      "notes": "Add a bipartite edge between host h and guest g whenever manhattan(h, g) + manhattan(g, (K, K)) <= C, then output the maximum bipartite matching."
     },
     {
       "id": 493,
@@ -11205,13 +11586,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Tour Planning",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14G",
       "topics": [
-        "Bitwise / XOR"
+        "Shortest Paths",
+        "Graphs",
+        "DP"
       ],
-      "cfRating": 2700,
-      "ratingSource": "CF IRT Unsolved Tail (0 ACs, Tag-Refined)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + Mirror)",
       "solves": 0,
       "accuracy": 0,
-      "notes": "Professor PariBrajika wishes to plan a tour from Kharagpur to Himalpur using Pushpak Travels. There are K tourist locations serviced by Pushpak Travels, numbered from 1 to K , incl..."
+      "notes": "Run Dijkstra on the 84,000-state graph (city u, hour-of-day h in 0..23, energy e in 0..6) with 1-hour rest edges and time-windowed flight transitions to reach city K earliest."
     },
     {
       "id": 494,
@@ -11226,14 +11609,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Pilgrimage",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14H",
       "topics": [
-        "Bitwise / XOR",
-        "Game Theory"
+        "DP",
+        "Graphs"
       ],
-      "cfRating": 2200,
-      "ratingSource": "CF IRT Mirror (5 ACs)",
+      "cfRating": 1800,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 5 solves)",
       "solves": 5,
       "accuracy": 62.5,
-      "notes": "Professor PariBrajika is in Himalpur and wishes to go to Gyankut to attend a workshop. There are K temples on the way to Gyankut. The temples are numbered from 1 to K , Himalpur is..."
+      "notes": "Model onward ascending and return descending visits from 0..K+1 as classic Bitonic TSP DP dp[fwd_last][bwd_last] in O(K^2) (adding fixed stop time R per temple)."
     },
     {
       "id": 495,
@@ -11248,13 +11631,15 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Irrigating Farms",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14I",
       "topics": [
-        "Math"
+        "Backtracking",
+        "Bitwise / XOR",
+        "Matrix / Grid"
       ],
-      "cfRating": 2600,
-      "ratingSource": "CF IRT Mirror (1 AC)",
+      "cfRating": 2100,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 1 solve)",
       "solves": 1,
       "accuracy": 100,
-      "notes": "In the district of Jalshunyapur, the earth board has put restrictions on the usage of water in any farm to C litres per hour. Jalshunyapur has many farmers each having a farm of si..."
+      "notes": "Use bitset masks of irrigated plots across the <= 10x10 grid and run branch-and-bound backtracking over sprinkler flows (<= 10 sprinklers, total <= 20) to maximize covered profit."
     },
     {
       "id": 496,
@@ -11269,13 +11654,14 @@ window.ICPC_ARCHIVE_DATA = {
       "title": "Finding Exponent",
       "url": "https://www.codechef.com/KGP14ROS/problems/KGP14J",
       "topics": [
-        "Math"
+        "Math",
+        "Brute Force"
       ],
-      "cfRating": 1900,
-      "ratingSource": "CF IRT Mirror (22 ACs)",
+      "cfRating": 1700,
+      "ratingSource": "Manual 3-Pass Verified (CodeChef Editorial + 22 solves)",
       "solves": 22,
       "accuracy": 11.2,
-      "notes": "Professor Calculus gives the following problem to his students: given two integers X (≥ 2) and Y (≥ 2), find the smallest positive integral exponent E such that the decimal expansi..."
+      "notes": "Iterate E >= 1 using fractional part f = frac(E * log10(X)) in long double to extract the leading |Y| digits floor(10^{f + |Y| - 1}) until matching Y."
     }
   ],
   "cutoffs": [

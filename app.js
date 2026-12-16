@@ -14,6 +14,7 @@
   const STORAGE_KEY_NOTES = "icpc_india_notes_v1";
   const STORAGE_KEY_PRESETS = "icpc_india_presets_v1";
   const STORAGE_KEY_UI = "icpc_india_ui_v1";
+  const STORAGE_KEY_STUDY = "icpc_india_study_v1";
 
   const $ = (id) => document.getElementById(id);
 
@@ -547,6 +548,7 @@
     }
     if (tabName === "progression") renderProgression();
     if (tabName === "analytics") renderAnalytics();
+    if (tabName === "study") renderStudyMaterial();
   }
 
   // ---------------------------------------------------------------------------
@@ -3248,10 +3250,886 @@
       switchTab("progression");
     } else if (e.key === "5") {
       switchTab("analytics");
+    } else if (e.key === "6") {
+      switchTab("study");
     } else if (e.key === "?") {
       toggleShortcutsModal();
     }
   });
+
+  // ---------------------------------------------------------------------------
+  // Tab 6: Study Material & Interactive Number Theory Labs
+  // ---------------------------------------------------------------------------
+  const STUDY_DATA = window.ICPC_STUDY_DATA || { topics: [] };
+  let studyState = readJson(STORAGE_KEY_STUDY, {
+    activeTopicId: "basic-number-theory",
+    activeModule: "ALL",
+    completedLectures: [],
+    quizAnswers: {},
+  });
+  let studySearchQuery = "";
+  let studyExpandedSet = new Set([1]);
+  let activeLabName = "modexp";
+  let sieveLabState = null;
+
+  function saveStudyState() {
+    writeJson(STORAGE_KEY_STUDY, studyState);
+  }
+
+  function getActiveStudyTopic() {
+    const topics = STUDY_DATA.topics || [];
+    return topics.find((t) => t.id === studyState.activeTopicId) || topics[0] || null;
+  }
+
+  function renderStudyMaterial() {
+    const topic = getActiveStudyTopic();
+    if (!topic) return;
+    $("badgeStudy").textContent = String((STUDY_DATA.topics || []).length);
+
+    // 1. Topic Library Selector Pills
+    $("studyTopicsGrid").innerHTML = (STUDY_DATA.topics || []).map((t) => {
+      const done = t.lectures.filter((l) => (studyState.completedLectures || []).includes(`${t.id}:${l.order}`)).length;
+      const active = t.id === topic.id;
+      return `
+        <button type="button" class="study-topic-pill ${active ? "active" : ""}" data-study-topic="${escapeHtml(t.id)}">
+          <span class="study-topic-name">${escapeHtml(t.title)}</span>
+          <span class="study-topic-meta">${done}/${t.lectures.length} lectures · ${escapeHtml(t.totalDuration)}</span>
+        </button>`;
+    }).join("");
+    $("studyTopicsGrid").querySelectorAll("[data-study-topic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        studyState.activeTopicId = btn.dataset.studyTopic;
+        studyState.activeModule = "ALL";
+        saveStudyState();
+        renderStudyMaterial();
+      });
+    });
+
+    // 2. Hero Card with Progress & Practice Archive CTA
+    const completedSet = new Set(studyState.completedLectures || []);
+    const doneCount = topic.lectures.filter((l) => completedSet.has(`${topic.id}:${l.order}`)).length;
+    const pct = topic.lectures.length ? Math.round((doneCount / topic.lectures.length) * 100) : 0;
+    const archiveCount = DATA.problems.filter((p) => p.topics.some((t) => topic.relatedArchiveTopics.includes(t))).length;
+
+    $("studyHeroCard").innerHTML = `
+      <div class="study-hero-main">
+        <div class="study-hero-badges">
+          <span class="badge badge-regional">${escapeHtml(topic.instructor)} CP Course</span>
+          <span class="badge">${topic.lectureCount} Lectures</span>
+          <span class="badge">${escapeHtml(topic.totalDuration)} Total</span>
+        </div>
+        <h3>${escapeHtml(topic.title)} — ${escapeHtml(topic.subtitle)}</h3>
+        <p>${escapeHtml(topic.overview)}</p>
+        <div class="study-hero-actions">
+          <a class="btn btn-primary btn-sm" href="${safeUrl(topic.playlistUrl)}" target="_blank" rel="noopener noreferrer">Watch Full YouTube Playlist ↗</a>
+          <button type="button" class="btn btn-sm" id="studyPracticeArchiveBtn">Practice ${archiveCount} Matching Archive Problems →</button>
+        </div>
+      </div>
+      <div class="study-hero-progress">
+        <div class="study-progress-head">
+          <span>Course Mastery</span>
+          <strong>${doneCount} / ${topic.lectures.length} (${pct}%)</strong>
+        </div>
+        <div class="study-progress-bar"><div style="width:${pct}%"></div></div>
+        <div class="study-hero-tags">
+          ${topic.relatedArchiveTopics.map((t) => `<button type="button" class="topic-chip" data-study-jump-topic="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("")}
+        </div>
+      </div>
+    `;
+
+    $("studyPracticeArchiveBtn").addEventListener("click", () => {
+      selectedTopics = new Set(topic.relatedArchiveTopics.filter((t) => topicFreq[t]));
+      excludedTopics.clear();
+      topicLogic = "OR";
+      document.querySelectorAll("[data-topic-logic]").forEach((b) => b.classList.toggle("active", b.dataset.topicLogic === "OR"));
+      renderTopicPills();
+      switchTab("problems");
+      currentPage = 1;
+      renderProblems();
+    });
+
+    $("studyHeroCard").querySelectorAll("[data-study-jump-topic]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedTopics.clear();
+        excludedTopics.clear();
+        if (topicFreq[btn.dataset.studyJumpTopic]) selectedTopics.add(btn.dataset.studyJumpTopic);
+        renderTopicPills();
+        switchTab("problems");
+        currentPage = 1;
+        renderProblems();
+      });
+    });
+
+    // 3. Module Filter Pills
+    $("studyModulePills").innerHTML = topic.modules.map((m) => {
+      const cnt = m.id === "ALL" ? topic.lectures.length : topic.lectures.filter((l) => l.module === m.id).length;
+      const active = (studyState.activeModule || "ALL") === m.id;
+      return `<button type="button" class="pill-btn ${active ? "active" : ""}" data-study-mod="${escapeHtml(m.id)}">${escapeHtml(m.label)} (${cnt})</button>`;
+    }).join("");
+    $("studyModulePills").querySelectorAll("[data-study-mod]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        studyState.activeModule = btn.dataset.studyMod;
+        saveStudyState();
+        renderStudyMaterial();
+      });
+    });
+
+    // 4. Filter Lectures & Render Cards
+    const q = studySearchQuery.trim().toLowerCase();
+    const filteredLectures = topic.lectures.filter((l) => {
+      if ((studyState.activeModule || "ALL") !== "ALL" && l.module !== studyState.activeModule) return false;
+      if (!q) return true;
+      const hay = [
+        l.ep, l.title, l.summary, l.pitfalls, l.complexity,
+        ...l.keyPoints, ...l.formulas, ...(l.practice || []).map((x) => x.label),
+      ].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (!filteredLectures.length) {
+      $("studyLecturesContainer").innerHTML = `<div class="empty-state">No lectures match "${escapeHtml(studySearchQuery)}". Clear the search or switch modules.</div>`;
+    } else {
+      const modTitleMap = Object.fromEntries(topic.modules.map((m) => [m.id, m.label]));
+      $("studyLecturesContainer").innerHTML = filteredLectures.map((l) => {
+        const key = `${topic.id}:${l.order}`;
+        const isDone = completedSet.has(key);
+        const isExpanded = studyExpandedSet.has(l.order);
+        const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(l.videoId)}&list=${encodeURIComponent(topic.playlistId)}`;
+        return `
+          <article class="lecture-card ${isDone ? "lecture-done" : ""} ${isExpanded ? "lecture-open" : ""}" data-lec-order="${l.order}">
+            <div class="lecture-header">
+              <label class="lecture-check-wrap" title="Mark lecture as mastered">
+                <input type="checkbox" class="lecture-check" data-lec-check="${l.order}" ${isDone ? "checked" : ""} />
+              </label>
+              <button type="button" class="lecture-toggle-btn" data-lec-toggle="${l.order}" aria-expanded="${isExpanded}">
+                <span class="lecture-order">#${l.order}</span>
+                <span class="badge lecture-ep">${escapeHtml(l.ep)}</span>
+                <span class="lecture-title-main">${escapeHtml(l.title)}</span>
+                <span class="lecture-meta-right">
+                  <span class="lecture-mod-tag">${escapeHtml(modTitleMap[l.module] || l.module)}</span>
+                  <span class="lecture-dur">${escapeHtml(l.duration)}</span>
+                  <span class="lecture-chevron">${isExpanded ? "▾" : "▸"}</span>
+                </span>
+              </button>
+              <a class="btn btn-sm btn-ghost lecture-yt-link" href="${safeUrl(watchUrl)}" target="_blank" rel="noopener noreferrer" title="Open video on YouTube">YT ↗</a>
+            </div>
+            <p class="lecture-summary">${escapeHtml(l.summary)}</p>
+            <div class="lecture-body" ${isExpanded ? "" : "hidden"}>
+              <div class="lecture-grid">
+                <div class="lecture-block">
+                  <h4>Key Takeaways &amp; Derivations</h4>
+                  <ul class="lecture-points">
+                    ${l.keyPoints.map((pt) => `<li>${escapeHtml(pt)}</li>`).join("")}
+                  </ul>
+                  <div class="lecture-pitfall">
+                    <strong>Common Pitfall:</strong> ${escapeHtml(l.pitfalls)}
+                  </div>
+                </div>
+                <div class="lecture-block">
+                  <h4>Core Formulas &amp; Complexity</h4>
+                  <div class="formula-stack">
+                    ${l.formulas.map((f) => `<div class="formula-box"><code>${escapeHtml(f)}</code></div>`).join("")}
+                  </div>
+                  <div class="lecture-complexity">
+                    <span>Complexity:</span> <strong>${escapeHtml(l.complexity)}</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="lecture-code-wrap">
+                <div class="lecture-code-head">
+                  <span>C++ Reference Template (${escapeHtml(l.ep)})</span>
+                  <button type="button" class="btn btn-sm btn-ghost copy-code-btn" data-copy-lec="${l.order}">Copy Code</button>
+                </div>
+                <pre class="lecture-code"><code>${escapeHtml(l.code)}</code></pre>
+              </div>
+              ${(l.practice && l.practice.length) ? `
+                <div class="lecture-practice-row">
+                  <span>Practice Problem(s):</span>
+                  ${l.practice.map((pr) => `<a class="pill-btn lecture-practice-link" href="${safeUrl(pr.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pr.label)} ↗</a>`).join("")}
+                </div>
+              ` : ""}
+            </div>
+          </article>`;
+      }).join("");
+
+      $("studyLecturesContainer").querySelectorAll("[data-lec-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const ord = Number(btn.dataset.lecToggle);
+          if (studyExpandedSet.has(ord)) studyExpandedSet.delete(ord);
+          else studyExpandedSet.add(ord);
+          renderStudyMaterial();
+        });
+      });
+
+      $("studyLecturesContainer").querySelectorAll("[data-lec-check]").forEach((chk) => {
+        chk.addEventListener("change", () => {
+          const key = `${topic.id}:${chk.dataset.lecCheck}`;
+          const set = new Set(studyState.completedLectures || []);
+          if (chk.checked) set.add(key);
+          else set.delete(key);
+          studyState.completedLectures = [...set];
+          saveStudyState();
+          renderStudyMaterial();
+        });
+      });
+
+      $("studyLecturesContainer").querySelectorAll("[data-copy-lec]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const ord = Number(btn.dataset.copyLec);
+          const lec = topic.lectures.find((x) => x.order === ord);
+          if (!lec) return;
+          navigator.clipboard?.writeText(lec.code).then(() => {
+            showToast(`Copied C++ snippet for ${lec.ep}`);
+          }).catch(() => {
+            showToast("Copy unavailable in this context.");
+          });
+        });
+      });
+    }
+
+    renderStudyQuiz(topic);
+  }
+
+  function renderStudyQuiz(topic) {
+    const box = $("studyQuizSection");
+    if (!box || box.hidden) return;
+    const answers = studyState.quizAnswers || {};
+    let correct = 0;
+    let answered = 0;
+    topic.quiz.forEach((q) => {
+      if (answers[q.id] !== undefined) {
+        answered++;
+        if (answers[q.id] === q.answer) correct++;
+      }
+    });
+    box.innerHTML = `
+      <div class="study-quiz-head">
+        <div>
+          <h3>Self-Check Concept Quiz</h3>
+          <p class="lab-hint">Verify edge cases from EP 11 &amp; EP 47–66 (${answered}/${topic.quiz.length} answered · ${correct} correct).</p>
+        </div>
+        <button type="button" class="btn btn-sm btn-ghost" id="studyQuizResetBtn">Reset Quiz</button>
+      </div>
+      <div class="study-quiz-grid">
+        ${topic.quiz.map((q, qi) => {
+          const picked = answers[q.id];
+          const hasPicked = picked !== undefined;
+          return `
+            <div class="quiz-item">
+              <div class="quiz-q-top">
+                <span class="badge">${escapeHtml(q.ep)}</span>
+                <strong>Q${qi + 1}. ${escapeHtml(q.question)}</strong>
+              </div>
+              <div class="quiz-options">
+                ${q.options.map((opt, oi) => {
+                  let cls = "quiz-opt";
+                  if (hasPicked) {
+                    if (oi === q.answer) cls += " quiz-opt-correct";
+                    else if (oi === picked) cls += " quiz-opt-wrong";
+                  }
+                  return `<button type="button" class="${cls}" data-quiz-id="${escapeHtml(q.id)}" data-quiz-opt="${oi}">${escapeHtml(opt)}</button>`;
+                }).join("")}
+              </div>
+              ${hasPicked ? `<div class="quiz-expl ${picked === q.answer ? "ok" : "bad"}">${escapeHtml(q.explanation)}</div>` : ""}
+            </div>`;
+        }).join("")}
+      </div>
+    `;
+    box.querySelector("#studyQuizResetBtn")?.addEventListener("click", () => {
+      studyState.quizAnswers = {};
+      saveStudyState();
+      renderStudyQuiz(topic);
+    });
+    box.querySelectorAll("[data-quiz-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        studyState.quizAnswers = { ...(studyState.quizAnswers || {}), [btn.dataset.quizId]: Number(btn.dataset.quizOpt) };
+        saveStudyState();
+        renderStudyQuiz(topic);
+      });
+    });
+  }
+
+  // ---- Interactive Number Theory Labs Helpers ----
+  function bigGcd(a, b) {
+    a = a < 0n ? -a : a;
+    b = b < 0n ? -b : b;
+    while (b !== 0n) {
+      const t = a % b;
+      a = b;
+      b = t;
+    }
+    return a;
+  }
+
+  function bigExtGcd(a, b) {
+    if (b === 0n) return { g: a, x: 1n, y: 0n };
+    const sub = bigExtGcd(b, a % b);
+    return { g: sub.g, x: sub.y, y: sub.x - (a / b) * sub.y };
+  }
+
+  function bigModPow(base, exp, mod) {
+    if (mod <= 1n) return 0n;
+    let res = 1n;
+    let a = ((base % mod) + mod) % mod;
+    let b = exp;
+    while (b > 0n) {
+      if (b & 1n) res = (res * a) % mod;
+      a = (a * a) % mod;
+      b >>= 1n;
+    }
+    return res;
+  }
+
+  function bigIsPrime(n) {
+    if (n < 2n) return false;
+    if (n === 2n || n === 3n) return true;
+    if (n % 2n === 0n || n % 3n === 0n) return false;
+    for (let i = 5n; i * i <= n; i += 6n) {
+      if (n % i === 0n || n % (i + 2n) === 0n) return false;
+    }
+    return true;
+  }
+
+  function bigTotient(n) {
+    if (n <= 0n) return 0n;
+    let res = n;
+    let temp = n;
+    for (let i = 2n; i * i <= temp; i++) {
+      if (temp % i === 0n) {
+        while (temp % i === 0n) temp /= i;
+        res -= res / i;
+      }
+    }
+    if (temp > 1n) res -= res / temp;
+    return res;
+  }
+
+  function updateLabModExp() {
+    let a = BigInt(Math.max(0, Math.floor(Number($("labModA").value) || 0)));
+    let b = BigInt(Math.max(0, Math.floor(Number($("labModB").value) || 0)));
+    let m = BigInt(Math.max(2, Math.floor(Number($("labModM").value) || 2)));
+    const powVal = bigModPow(a, b, m);
+    const g = bigGcd(a, m);
+    const phi = m <= 1000000000000n ? bigTotient(m) : null;
+    const isP = m <= 1000000000000n ? bigIsPrime(m) : false;
+
+    let invText = "Does not exist (gcd ≠ 1)";
+    if (g === 1n) {
+      const eg = bigExtGcd(((a % m) + m) % m, m);
+      const inv = ((eg.x % m) + m) % m;
+      invText = `${inv} (${isP ? "Fermat a^(M−2) & ExtGCD" : "ExtGCD"})`;
+    }
+
+    $("labModSummary").innerHTML = `
+      <div class="lab-stat"><span>aᵇ mod M</span><strong>${powVal}</strong></div>
+      <div class="lab-stat"><span>gcd(a, M)</span><strong>${g}</strong></div>
+      <div class="lab-stat"><span>φ(M) (ETF)</span><strong>${phi !== null ? phi : "Large M"} ${isP ? "(Prime)" : ""}</strong></div>
+      <div class="lab-stat"><span>a⁻¹ mod M (MMI)</span><strong>${invText}</strong></div>
+    `;
+
+    // Trace loop up to 54 bits
+    const rows = [];
+    let curA = ((a % m) + m) % m;
+    let remB = b;
+    let ans = 1n % m;
+    let bitIdx = 0;
+    if (remB === 0n) {
+      rows.push({ bitIdx: 0, bit: 0, curA, used: false, ans });
+    } else {
+      while (remB > 0n && bitIdx < 60) {
+        const bit = Number(remB & 1n);
+        if (bit) ans = (ans * curA) % m;
+        rows.push({ bitIdx, bit, curA, used: bit === 1, ans });
+        curA = (curA * curA) % m;
+        remB >>= 1n;
+        bitIdx++;
+      }
+    }
+    $("labModTrace").innerHTML = `
+      <table class="lab-trace-table">
+        <thead><tr><th>Bit k (2ᵏ)</th><th>(b &gt;&gt; k) &amp; 1</th><th>a^(2ᵏ) mod M</th><th>Action</th><th>Running ans</th></tr></thead>
+        <tbody>
+          ${rows.map((r) => `
+            <tr class="${r.used ? "trace-hit" : ""}">
+              <td>2^${r.bitIdx}</td>
+              <td><code>${r.bit}</code></td>
+              <td><code>${r.curA}</code></td>
+              <td>${r.used ? "Multiply ans" : "Skip"}</td>
+              <td><strong>${r.ans}</strong></td>
+            </tr>`).join("")}
+        </tbody>
+      </table>
+    `;
+  }
+
+  function updateLabNcr() {
+    const n = Math.max(0, Math.min(1000, Math.floor(Number($("labNcrN").value) || 0)));
+    const r = Math.max(0, Math.min(1000, Math.floor(Number($("labNcrR").value) || 0)));
+    const p = BigInt(Math.max(2, Math.floor(Number($("labNcrP").value) || 2)));
+    const out = $("labNcrOutput");
+    if (r > n) {
+      out.innerHTML = `<div class="lab-stat"><span>C(${n}, ${r}) mod ${p}</span><strong>0 (since r &gt; n)</strong></div>`;
+      return;
+    }
+    let num = 1n, denR = 1n, denNR = 1n;
+    for (let i = 1; i <= n; i++) {
+      num = (num * BigInt(i)) % p;
+      if (i === r) denR = num;
+      if (i === n - r) denNR = num;
+    }
+    const den = (denR * denNR) % p;
+    const g = bigGcd(den, p);
+    if (g !== 1n) {
+      out.innerHTML = `<div class="lab-stat"><span>Error</span><strong>den = ${den} is not coprime to M = ${p} (use prime M or Lucas/CRT)</strong></div>`;
+      return;
+    }
+    const isP = bigIsPrime(p);
+    const invDen = isP ? bigModPow(den, p - 2n, p) : ((bigExtGcd(den, p).x % p) + p) % p;
+    const ans = (num * invDen) % p;
+    out.innerHTML = `
+      <div class="lab-result-grid">
+        <div class="lab-stat"><span>${n}! mod ${p}</span><strong>${num}</strong></div>
+        <div class="lab-stat"><span>den = (${r}!·${n - r}!) mod ${p}</span><strong>${den}</strong></div>
+        <div class="lab-stat"><span>den⁻¹ mod ${p}</span><strong>${invDen}</strong></div>
+        <div class="lab-stat"><span>C(${n}, ${r}) mod ${p}</span><strong>${ans}</strong></div>
+      </div>
+      <div class="formula-box"><code>C(${n}, ${r}) = ${num} × ${invDen} ≡ ${ans} (mod ${p})</code></div>
+    `;
+  }
+
+  function updateLabBits() {
+    let x = Math.max(0, Math.min(65535, Math.floor(Number($("labBitX").value) || 0)));
+    let y = Math.max(0, Math.min(65535, Math.floor(Number($("labBitY").value) || 0)));
+    let bi = Math.max(0, Math.min(15, Math.floor(Number($("labBitI").value) || 0)));
+    $("labBitX").value = x;
+
+    const strip = [];
+    let pop = 0;
+    for (let pos = 15; pos >= 0; pos--) {
+      const bit = (x >> pos) & 1;
+      if (bit) pop++;
+      strip.push(`
+        <button type="button" class="bit-cell ${bit ? "bit-on" : ""} ${pos === bi ? "bit-target" : ""}" data-bit-pos="${pos}" title="Bit ${pos} (2^${pos} = ${1 << pos})">
+          <span class="bit-idx">${pos}</span>
+          <strong class="bit-val">${bit}</strong>
+        </button>`);
+    }
+    $("labBitStrip").innerHTML = strip.join("");
+    $("labBitStrip").querySelectorAll("[data-bit-pos]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const pos = Number(btn.dataset.bitPos);
+        $("labBitX").value = x ^ (1 << pos);
+        $("labBitI").value = pos;
+        updateLabBits();
+      });
+    });
+
+    const isPow2 = x > 0 && (x & (x - 1)) === 0;
+    const binStr = x.toString(2).padStart(16, "0").replace(/(.{4})/g, "$1 ").trim();
+    $("labBitStats").innerHTML = `
+      <div class="lab-stat"><span>Binary (16-bit)</span><strong><code>${binStr}</code></strong></div>
+      <div class="lab-stat"><span>Hex / Popcount</span><strong>0x${x.toString(16).toUpperCase().padStart(4, "0")} · ${pop} set bits</strong></div>
+      <div class="lab-stat"><span>Parity / Power of 2</span><strong>${(x & 1) ? "Odd" : "Even"} · ${isPow2 ? "Yes (2^k)" : "No"}</strong></div>
+      <div class="lab-stat"><span>X &amp; Y / X | Y / X ^ Y</span><strong>${x & y} / ${x | y} / ${x ^ y}</strong></div>
+    `;
+
+    // ASCII Case Flipper
+    const rawCh = ($("labAsciiChar").value || "A").charAt(0);
+    const code = rawCh.charCodeAt(0);
+    const lowerCh = String.fromCharCode(code | 32);
+    const upperCh = String.fromCharCode(code & ~32);
+    const togCh = String.fromCharCode(code ^ 32);
+    $("labAsciiResult").innerHTML = `
+      <code>'${escapeHtml(rawCh)}' (${code} = ${code.toString(2).padStart(8, "0")})</code> →
+      Lower: <strong>'${escapeHtml(lowerCh)}'</strong> (<code>c | ' '</code>) ·
+      Upper: <strong>'${escapeHtml(upperCh)}'</strong> (<code>c &amp; '_'</code>) ·
+      Toggle: <strong>'${escapeHtml(togCh)}'</strong> (<code>c ^ 32</code>)
+    `;
+
+    // Subset Bitmask Grid {A, B, C, D}
+    const items = ["A", "B", "C", "D"];
+    const selMask = Number($("labSubMask").value) || 0;
+    $("labSubMaskVal").textContent = `${selMask} (${selMask.toString(2).padStart(4, "0")}₂)`;
+    const cards = [];
+    for (let mask = 0; mask < 16; mask++) {
+      const sub = items.filter((_, idx) => (mask >> idx) & 1);
+      cards.push(`
+        <button type="button" class="subset-card ${mask === selMask ? "active" : ""}" data-sub-mask="${mask}">
+          <code>${mask.toString(2).padStart(4, "0")}</code>
+          <span>{${sub.length ? sub.join(", ") : "∅"}}</span>
+        </button>`);
+    }
+    $("labSubsetGrid").innerHTML = cards.join("");
+    $("labSubsetGrid").querySelectorAll("[data-sub-mask]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $("labSubMask").value = btn.dataset.subMask;
+        updateLabBits();
+      });
+    });
+  }
+
+  function initSieveState(limit) {
+    const N = Math.max(10, Math.min(100, limit));
+    sieveLabState = {
+      limit: N,
+      isPrime: Array(N + 1).fill(true),
+      lpf: Array(N + 1).fill(0),
+      hpf: Array(N + 1).fill(0),
+      nextCand: 2,
+      lastPrime: null,
+      lastCrossed: new Set(),
+      done: false,
+    };
+    sieveLabState.isPrime[0] = false;
+    sieveLabState.isPrime[1] = false;
+    sieveLabState.lpf[1] = 1;
+    sieveLabState.hpf[1] = 1;
+  }
+
+  function stepSievePrime() {
+    if (!sieveLabState) initSieveState(Number($("labSieveN").value) || 60);
+    const st = sieveLabState;
+    if (st.done) return false;
+    while (st.nextCand <= st.limit && !st.isPrime[st.nextCand]) st.nextCand++;
+    if (st.nextCand > st.limit) {
+      st.done = true;
+      return false;
+    }
+    const p = st.nextCand;
+    st.lastPrime = p;
+    st.lastCrossed = new Set();
+    for (let j = p; j <= st.limit; j += p) {
+      if (st.lpf[j] === 0) st.lpf[j] = p;
+      st.hpf[j] = p;
+      if (j !== p && st.isPrime[j]) {
+        st.isPrime[j] = false;
+        st.lastCrossed.add(j);
+      }
+    }
+    st.nextCand++;
+    // Check if any unmarked prime > p has p'*p' <= limit or remains unmarked
+    let rem = false;
+    for (let k = st.nextCand; k <= st.limit; k++) {
+      if (st.isPrime[k] && k * k <= st.limit) { rem = true; break; }
+    }
+    if (!rem) {
+      for (let k = st.nextCand; k <= st.limit; k++) {
+        if (st.isPrime[k]) {
+          for (let j = k; j <= st.limit; j += k) {
+            if (st.lpf[j] === 0) st.lpf[j] = k;
+            st.hpf[j] = k;
+          }
+        }
+      }
+      st.done = true;
+    }
+    return true;
+  }
+
+  function renderSieveGrid() {
+    if (!sieveLabState) initSieveState(Number($("labSieveN").value) || 60);
+    const st = sieveLabState;
+    const primes = [];
+    for (let i = 2; i <= st.limit; i++) if (st.isPrime[i]) primes.push(i);
+    $("labSieveStatus").innerHTML = st.done
+      ? `Sieve complete up to <strong>${st.limit}</strong>: <strong>${primes.length}</strong> primes found.`
+      : (st.lastPrime
+        ? `Processed prime <strong>${st.lastPrime}</strong> (crossed ${st.lastCrossed.size} multiples, updated LPF/HPF). Click "Step Next Prime" to continue.`
+        : `Ready to sieve up to <strong>${st.limit}</strong>. Click "Step Next Prime" or "Run Full Sieve".`);
+
+    const cells = [];
+    for (let i = 2; i <= st.limit; i++) {
+      let cls = "sieve-cell";
+      if (!st.isPrime[i]) cls += " sieve-comp";
+      else if (st.done || (st.lastPrime && i <= st.lastPrime)) cls += " sieve-prime";
+      if (i === st.lastPrime) cls += " sieve-active-p";
+      if (st.lastCrossed.has(i)) cls += " sieve-just-crossed";
+      const sub = st.lpf[i] ? `${st.lpf[i]}/${st.hpf[i]}` : "·";
+      cells.push(`
+        <button type="button" class="${cls}" data-sieve-num="${i}" title="Num ${i} | LPF=${st.lpf[i] || '?'} | HPF=${st.hpf[i] || '?'} (click to factorize)">
+          <strong>${i}</strong>
+          <span>${sub}</span>
+        </button>`);
+    }
+    $("labSieveGrid").innerHTML = cells.join("");
+    $("labSieveGrid").querySelectorAll("[data-sieve-num]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $("labFactX").value = btn.dataset.sieveNum;
+        updateLabFactorizer();
+      });
+    });
+  }
+
+  function updateLabFactorizer() {
+    let x = Math.max(1, Math.min(1000000000, Math.floor(Number($("labFactX").value) || 1)));
+    $("labFactX").value = x;
+    if (x === 1) {
+      $("labFactOutput").innerHTML = `
+        <div class="lab-result-grid">
+          <div class="lab-stat"><span>Classification</span><strong>Unit (Neither prime nor composite)</strong></div>
+          <div class="lab-stat"><span>τ(1) / σ(1) / φ(1)</span><strong>1 / 1 / 1</strong></div>
+        </div>`;
+      return;
+    }
+    let tmp = x;
+    const factors = [];
+    for (let i = 2; i * i <= tmp; i++) {
+      if (tmp % i === 0) {
+        let e = 0;
+        while (tmp % i === 0) { e++; tmp /= i; }
+        factors.push({ p: i, e });
+      }
+    }
+    if (tmp > 1) factors.push({ p: tmp, e: 1 });
+
+    let tau = 1;
+    let sigma = 1n;
+    let phi = BigInt(x);
+    for (const { p, e } of factors) {
+      tau *= (e + 1);
+      const bp = BigInt(p);
+      sigma *= (bp ** BigInt(e + 1) - 1n) / (bp - 1n);
+      phi -= phi / bp;
+    }
+    const isP = factors.length === 1 && factors[0].e === 1;
+    const pfStr = factors.map(({ p, e }) => (e > 1 ? `${p}^${e}` : `${p}`)).join(" × ");
+
+    // Enumerate divisors up to sqrt(x)
+    const small = [], large = [];
+    for (let i = 1; i * i <= x; i++) {
+      if (x % i === 0) {
+        small.push(i);
+        if (x / i !== i) large.push(x / i);
+      }
+    }
+    const divs = [...small, ...large.reverse()];
+    const divPreview = divs.length <= 48
+      ? divs.join(", ")
+      : `${divs.slice(0, 24).join(", ")} … ${divs.slice(-12).join(", ")}`;
+
+    $("labFactOutput").innerHTML = `
+      <div class="lab-result-grid">
+        <div class="lab-stat"><span>Prime Factorization</span><strong><code>${pfStr}</code> ${isP ? "(PRIME)" : ""}</strong></div>
+        <div class="lab-stat"><span>Divisor Count τ(${x})</span><strong>${tau}</strong></div>
+        <div class="lab-stat"><span>Sum of Divisors σ(${x})</span><strong>${sigma}</strong></div>
+        <div class="lab-stat"><span>Euler Totient φ(${x})</span><strong>${phi}</strong></div>
+      </div>
+      <div class="lab-divs-box">
+        <span>All ${divs.length} Divisors:</span>
+        <code>${divPreview}</code>
+      </div>
+    `;
+  }
+
+  function updateLabGcdPie() {
+    // Part A: Euclid GCD
+    const a0 = BigInt(Math.max(0, Math.floor(Number($("labGcdA").value) || 0)));
+    const b0 = BigInt(Math.max(0, Math.floor(Number($("labGcdB").value) || 0)));
+    const steps = [];
+    let a = a0, b = b0;
+    while (b !== 0n && steps.length < 40) {
+      steps.push({ a, b, q: a / b, r: a % b });
+      const nxt = a % b;
+      a = b;
+      b = nxt;
+    }
+    const g = a;
+    const lcm = (a0 === 0n || b0 === 0n) ? 0n : (a0 / g) * b0;
+    const eg = bigExtGcd(a0, b0);
+
+    $("labGcdOutput").innerHTML = `
+      <div class="lab-result-grid">
+        <div class="lab-stat"><span>gcd(${a0}, ${b0})</span><strong>${g}</strong></div>
+        <div class="lab-stat"><span>lcm(${a0}, ${b0})</span><strong>${lcm}</strong></div>
+        <div class="lab-stat"><span>Reduced Fraction</span><strong>${g > 0n ? `${a0 / g} / ${b0 / g}` : "N/A"}</strong></div>
+        <div class="lab-stat"><span>Bézout Identity</span><strong>${a0}·(${eg.x}) + ${b0}·(${eg.y}) = ${eg.g}</strong></div>
+      </div>
+      <div class="lab-trace-table-wrap">
+        <table class="lab-trace-table">
+          <thead><tr><th>Step</th><th>State gcd(a, b)</th><th>Division a = q·b + r</th><th>Next Call</th></tr></thead>
+          <tbody>
+            ${steps.map((s, idx) => `
+              <tr>
+                <td>#${idx + 1}</td>
+                <td><code>gcd(${s.a}, ${s.b})</code></td>
+                <td><code>${s.a} = ${s.q} × ${s.b} + ${s.r}</code></td>
+                <td><code>gcd(${s.b}, ${s.r})</code></td>
+              </tr>`).join("")}
+            <tr class="trace-hit"><td>Base</td><td><code>gcd(${g}, 0)</code></td><td colspan="2"><strong>Returns ${g}</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    `;
+
+    // Part B: Inclusion-Exclusion (PIE)
+    const N = BigInt(Math.max(1, Math.floor(Number($("labPieN").value) || 1)));
+    const rawDivs = ($("labPieDivs").value || "2,3,5")
+      .split(",")
+      .map((s) => Math.floor(Number(s.trim())))
+      .filter((n) => Number.isFinite(n) && n >= 1);
+    const divs = [...new Set(rawDivs)].slice(0, 4).map((d) => BigInt(d));
+    if (!divs.length) {
+      $("labPieOutput").innerHTML = `<div class="empty-state">Enter 1 to 4 positive integers separated by commas.</div>`;
+      return;
+    }
+    const k = divs.length;
+    const totalMasks = 1 << k;
+    let total = 0n;
+    const termRows = [];
+    for (let mask = 1; mask < totalMasks; mask++) {
+      const sub = [];
+      let subLcm = 1n;
+      let bits = 0;
+      for (let i = 0; i < k; i++) {
+        if ((mask >> i) & 1) {
+          bits++;
+          sub.push(divs[i]);
+          subLcm = (subLcm / bigGcd(subLcm, divs[i])) * divs[i];
+        }
+      }
+      const cnt = N / subLcm;
+      const sign = (bits % 2 === 1) ? 1n : -1n;
+      total += sign * cnt;
+      termRows.push({ sign: bits % 2 === 1 ? "+" : "−", sub: sub.join(", "), subLcm, cnt, signed: sign * cnt });
+    }
+    $("labPieOutput").innerHTML = `
+      <div class="lab-result-grid">
+        <div class="lab-stat"><span>Multiples in [1, ${N}]</span><strong>${total}</strong></div>
+        <div class="lab-stat"><span>Coprime / Not Divisible</span><strong>${N - total}</strong></div>
+      </div>
+      <div class="lab-trace-table-wrap">
+        <table class="lab-trace-table">
+          <thead><tr><th>Sign</th><th>Subset</th><th>LCM(Subset)</th><th>⌊N / LCM⌋</th></tr></thead>
+          <tbody>
+            ${termRows.map((t) => `
+              <tr class="${t.sign === "+" ? "trace-hit" : ""}">
+                <td><strong>${t.sign}</strong></td>
+                <td><code>{${t.sub}}</code></td>
+                <td><code>${t.subLcm}</code></td>
+                <td><strong>${t.signed}</strong></td>
+              </tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  function wireStudyMaterialControls() {
+    // Lab tabs
+    document.querySelectorAll(".lab-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeLabName = btn.dataset.lab;
+        document.querySelectorAll(".lab-tab-btn").forEach((b) => b.classList.toggle("active", b.dataset.lab === activeLabName));
+        document.querySelectorAll(".lab-panel").forEach((p) => p.classList.toggle("active", p.id === `lab-${activeLabName}`));
+      });
+    });
+
+    // Lab 1 bindings
+    ["labModA", "labModB", "labModM"].forEach((id) => $(id).addEventListener("input", updateLabModExp));
+    document.querySelectorAll(".lab-mod-preset").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $("labModM").value = btn.dataset.m;
+        updateLabModExp();
+      });
+    });
+    ["labNcrN", "labNcrR", "labNcrP"].forEach((id) => $(id).addEventListener("input", updateLabNcr));
+
+    // Lab 2 bindings
+    ["labBitX", "labBitY", "labBitI", "labAsciiChar", "labSubMask"].forEach((id) => $(id).addEventListener("input", updateLabBits));
+    $("labBitSetBtn").addEventListener("click", () => {
+      const x = Number($("labBitX").value) || 0;
+      const i = Math.max(0, Math.min(15, Number($("labBitI").value) || 0));
+      $("labBitX").value = x | (1 << i);
+      updateLabBits();
+    });
+    $("labBitUnsetBtn").addEventListener("click", () => {
+      const x = Number($("labBitX").value) || 0;
+      const i = Math.max(0, Math.min(15, Number($("labBitI").value) || 0));
+      $("labBitX").value = x & ~(1 << i);
+      updateLabBits();
+    });
+    $("labBitToggleBtn").addEventListener("click", () => {
+      const x = Number($("labBitX").value) || 0;
+      const i = Math.max(0, Math.min(15, Number($("labBitI").value) || 0));
+      $("labBitX").value = x ^ (1 << i);
+      updateLabBits();
+    });
+    $("labBitClearLsbBtn").addEventListener("click", () => {
+      const x = Number($("labBitX").value) || 0;
+      const i = Math.max(0, Math.min(15, Number($("labBitI").value) || 0));
+      $("labBitX").value = x & ~((1 << (i + 1)) - 1);
+      updateLabBits();
+    });
+    $("labBitClearMsbBtn").addEventListener("click", () => {
+      const x = Number($("labBitX").value) || 0;
+      const i = Math.max(0, Math.min(15, Number($("labBitI").value) || 0));
+      $("labBitX").value = x & ((1 << (i + 1)) - 1);
+      updateLabBits();
+    });
+
+    // Lab 3 bindings
+    $("labSieveN").addEventListener("change", () => {
+      initSieveState(Number($("labSieveN").value) || 60);
+      renderSieveGrid();
+    });
+    $("labSieveStepBtn").addEventListener("click", () => {
+      stepSievePrime();
+      renderSieveGrid();
+    });
+    $("labSieveAllBtn").addEventListener("click", () => {
+      while (stepSievePrime()) {}
+      renderSieveGrid();
+    });
+    $("labSieveResetBtn").addEventListener("click", () => {
+      initSieveState(Number($("labSieveN").value) || 60);
+      renderSieveGrid();
+    });
+    $("labFactX").addEventListener("input", updateLabFactorizer);
+
+    // Lab 4 bindings
+    ["labGcdA", "labGcdB", "labPieN", "labPieDivs"].forEach((id) => $(id).addEventListener("input", updateLabGcdPie));
+
+    // Lecture Search & Expand/Collapse & Quiz
+    $("studySearchInput").addEventListener("input", (e) => {
+      studySearchQuery = e.target.value;
+      $("clearStudySearchBtn").hidden = !studySearchQuery;
+      renderStudyMaterial();
+    });
+    $("clearStudySearchBtn").addEventListener("click", () => {
+      studySearchQuery = "";
+      $("studySearchInput").value = "";
+      $("clearStudySearchBtn").hidden = true;
+      renderStudyMaterial();
+    });
+    $("studyExpandAllBtn").addEventListener("click", () => {
+      const topic = getActiveStudyTopic();
+      if (topic) topic.lectures.forEach((l) => studyExpandedSet.add(l.order));
+      renderStudyMaterial();
+    });
+    $("studyCollapseAllBtn").addEventListener("click", () => {
+      studyExpandedSet.clear();
+      renderStudyMaterial();
+    });
+    $("studyQuizToggleBtn").addEventListener("click", () => {
+      const box = $("studyQuizSection");
+      box.hidden = !box.hidden;
+      $("studyQuizToggleBtn").textContent = box.hidden ? "Self-Check Quiz (6)" : "Hide Quiz";
+      if (!box.hidden) {
+        const topic = getActiveStudyTopic();
+        if (topic) renderStudyQuiz(topic);
+      }
+    });
+
+    // Initial render of interactive lab widgets
+    updateLabModExp();
+    updateLabNcr();
+    updateLabBits();
+    initSieveState(Number($("labSieveN").value) || 60);
+    while (stepSievePrime()) {}
+    renderSieveGrid();
+    updateLabFactorizer();
+    updateLabGcdPie();
+  }
 
   // ---------------------------------------------------------------------------
   // Initial Boot
@@ -3267,4 +4145,6 @@
   renderCutoffs();
   renderProgression();
   renderAnalytics();
+  wireStudyMaterialControls();
+  renderStudyMaterial();
 })();
