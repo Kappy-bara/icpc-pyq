@@ -480,7 +480,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 800,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
       "notes": "Delete length-3 mixed subsequences: O(1) formula n - 3*min(n/3, c0, c1) when both 0 and 1 exist."
@@ -504,10 +504,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Math"
       ],
       "cfRating": 1600,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "Color 2 tree edges black to maximize hit pairs: minimize sum of squared component sizes via DFS + set."
+      "notes": "Color 2 tree edges black to maximize hit pairs: minimize sum of squared component sizes over nested and disjoint edge splits via DFS + set."
     },
     {
       "id": 19,
@@ -527,7 +527,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation"
       ],
       "cfRating": 1700,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
       "notes": "Swap or a_i := 2a_j - a_i: preserve g=gcd(diffs), multiset mod 2g, plus n=1/n=2 edge cases."
@@ -551,10 +551,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation"
       ],
       "cfRating": 1800,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "Sum of pairing distances parity equals # odd-subtree edges; reattach leaf to adjacent vertex to flip parity."
+      "notes": "Achievable pairing sums span [L, R] stepping by 2 with L = # odd-subtree edges; if k is valid, reattach a leaf to its neighbor's neighbor to flip L's parity."
     },
     {
       "id": 21,
@@ -574,7 +574,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation"
       ],
       "cfRating": 1000,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
       "notes": "x red & y green balls, flip on green: pure O(1) parity on y mod 4 (0 if y=0 or y%4=0, 1 if y odd, 2 if y%4=2)."
@@ -598,10 +598,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Data Structures"
       ],
       "cfRating": 1700,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "Min ops decrementing distinct values equals max(v + count(>=v) - 1); maintain with lazy segtree."
+      "notes": "Min ops decrementing distinct values equals max(v + count(>=v) - 1); maintain with point-update segment tree over compressed values."
     },
     {
       "id": 23,
@@ -622,7 +622,7 @@ window.ICPC_ARCHIVE_DATA = {
         "Observation"
       ],
       "cfRating": 1900,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
       "notes": "Interval coloring M = max depth; check m=M-2, M-1, M and count subsets |s|<=2 covering depth-M/M-1 points."
@@ -645,11 +645,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Observation"
       ],
-      "cfRating": 2200,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "cfRating": 2100,
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "Super-decreasing cone basis u_i = v_i - sum_{j>i} v_j reduces to prefix condition DP clamped at m."
+      "notes": "Super-decreasing cone extreme rays give prefix carry C_{k+1} = 2*C_k + (a_k - b_k) >= 0, clamped at m-1 in O(n*m^2) DP."
     },
     {
       "id": 25,
@@ -669,10 +669,10 @@ window.ICPC_ARCHIVE_DATA = {
         "Ad-Hoc"
       ],
       "cfRating": 800,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "Not varied iff subsequence contains a duplicate (otherwise x=-1 makes all |b_i-x| distinct)."
+      "notes": "Not varied iff subsequence contains a duplicate (otherwise x=0 makes all |b_i-x| distinct)."
     },
     {
       "id": 26,
@@ -692,11 +692,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Observation"
       ],
-      "cfRating": 2500,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "cfRating": 2200,
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "Complete graph w(x,y)=x*y*xor(x..y); mod-4 prefix XOR structure + O(1) MST sum and small-n cases."
+      "notes": "Complete graph w(x,y)=x*y*xor(x..y); prefXor mod 4 creates two 0-weight components bridged by (1,5)=5 plus <=2 tail nodes in O(1)."
     },
     {
       "id": 27,
@@ -716,11 +716,11 @@ window.ICPC_ARCHIVE_DATA = {
         "Math",
         "Observation"
       ],
-      "cfRating": 2100,
-      "ratingSource": "Manual Verified (PDF + 309-team Ranklist)",
+      "cfRating": 1700,
+      "ratingSource": "Manual Intrinsic CF Calibration (PDF Statement Analysis)",
       "solves": null,
       "accuracy": null,
-      "notes": "10^100-bit +1 and bit reshuffle: <=3 ops if pc(y)<=pc(x)+1, else careful popcount-gain casework."
+      "notes": "Reshuffling preserves popcount while +1 adds <=1 bit or collapses trailing 1s; O(1) parity/popcount casework checks x==y, pc(x)>=pc(y), y-x, and alternating shuffle+1."
     },
     {
       "id": 28,
